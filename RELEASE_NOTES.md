@@ -19,3 +19,5 @@ If you can test on another PC or contribute a fix, please send a report. The goa
 **Мой результат.** Intel Core i5-11400F, RTX 5060 8 ГБ и 32 ГБ ОЗУ. Сборку гонял на ADATA SU630 и Samsung T7. В мире было **10–15 FPS без генерации**, и частота кадров плавала. В проверочном запуске режим DLSS 2× показал около **31 FPS на выходе** при **16 FPS рендера**.
 
 Буду рад замерам на другом железе и правкам к исходникам. Хочу вместе довести этот профиль до **30 FPS рендера** и сохранить нормальные текстуры, HUD и звук. [Исходники и инструкция](https://github.com/GenryTheFox0/Project-IV)
+
+[Telegram](https://t.me/neoteamgenrythefox) · [Discord команды GenryTheFox (Project 2099)](https://discord.gg/2Yy45gJap3)

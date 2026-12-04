@@ -4,6 +4,8 @@
 
 [English](README.md) · [Wiki](https://github.com/GenryTheFox0/Project-IV/wiki)
 
+[Telegram](https://t.me/neoteamgenrythefox) · [Discord команды GenryTheFox (сервер Project 2099)](https://discord.gg/2Yy45gJap3)
+
 Project IV — открытая экспериментальная сборка слоя совместимости Windows x64 для своего Xbox Series-билда GTA VI версии 1.0.2.1. Выкладываю первую сборку в помощь тем, кто пытается запустить игру на обычном ПК. Если у тебя найдётся время проверить её на другом железе или посмотреть исходники, это поможет дожать **30 кадров в секунду с рендером самой игры**.
 
 ## Как запустить

@@ -4,6 +4,8 @@
 
 [Русский](README.ru.md) · [Wiki](https://github.com/GenryTheFox0/Project-IV/wiki) · [Downloads](https://github.com/GenryTheFox0/Project-IV/releases)
 
+[Telegram](https://t.me/neoteamgenrythefox) · [Team GenryTheFox Discord (Project 2099 server)](https://discord.gg/2Yy45gJap3)
+
 Project IV is an experimental, open-source Windows x64 compatibility build for a user-supplied Xbox Series copy of GTA VI, version 1.0.2.1. I'm sharing the first community preview to help people trying to get it running on everyday hardware. Testing on other PCs and looking at the source will help us reach **30 rendered FPS** with a readable HUD, clean textures and stable audio.
 
 ## Play

@@ -8,3 +8,5 @@ Project IV is an open-source experimental Windows compatibility build for a user
 - [Русская инструкция](Русская-инструкция)
 
 [Source code](https://github.com/GenryTheFox0/Project-IV) · [Downloads](https://github.com/GenryTheFox0/Project-IV/releases)
+
+[Telegram](https://t.me/neoteamgenrythefox) · [Team GenryTheFox Discord (Project 2099 server)](https://discord.gg/2Yy45gJap3)
