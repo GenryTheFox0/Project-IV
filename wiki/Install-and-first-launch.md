@@ -4,7 +4,7 @@ The preview was tested on Windows 11 x64 with an NVIDIA RTX GPU. The launcher us
 
 ## Windows Setup
 
-<img src="https://raw.githubusercontent.com/GenryTheFox0/Project-IV/main/assets/installer-preview-3.png" alt="Project IV Setup with the game, destination, package and shortcut cards" width="880">
+<img src="https://raw.githubusercontent.com/GenryTheFox0/Project-IV/main/assets/installer-preview-4.png" alt="Project IV Setup with the game, destination, package and shortcut cards" width="880">
 
 1. Download `Project-IV-Setup` from Releases. **RU / EN** at the top changes the installer language. [Releases](https://github.com/GenryTheFox0/Project-IV/releases)
 2. Choose a drive and a folder for Project IV. The destination card shows space needed for extraction and any remaining download. A new folder or an empty folder is fine.

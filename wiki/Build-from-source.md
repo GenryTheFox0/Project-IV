@@ -14,7 +14,7 @@ Pop-Location
 The output contains the portable ZIP, standalone Setup EXE, and `SHA256SUMS.txt`. To test the same installer engine without creating a shortcut, use `--extract` with a disposable directory.
 
 ```powershell
-.\dist\Project-IV-Setup-0.1.0-preview.3.exe --extract 'E:\Test\Project IV'
+.\dist\Project-IV-Setup-0.1.0-preview.4.exe --extract 'E:\Test\Project IV'
 ```
 
 An Xbox build is used for local play testing. Keep it outside the source checkout and the package. Run the installed launcher through its normal entry point with your own files. [First launch guide](Install-and-first-launch)

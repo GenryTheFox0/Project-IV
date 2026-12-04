@@ -1,8 +1,8 @@
-## Project IV `0.1.0-preview.3`
+## Project IV `0.1.0-preview.4`
 
 ### English
 
-The installer now uses the Project 2099 Beta 5 layout adapted to Project IV. The small Setup downloads its version's ZIP from GitHub with progress and resume support. It also accepts the matching ZIP beside the EXE or through the package picker. Setup checks SHA-256 before extraction and carries over `State` and `Music` on update. The previous installation remains available beside the updated one.
+The installer now uses the Project 2099 Beta 5 layout adapted to Project IV. The small Setup downloads its version's ZIP from GitHub with progress and resume support. A Windows downloader fallback handles HTTPS connection errors with the system proxy. Setup also accepts the matching ZIP beside the EXE or through the package picker. It checks SHA-256 before extraction and carries over `State` and `Music` on update. The previous installation remains available beside the updated one.
 
 Download Setup or the portable ZIP, open `Project IV.exe`, and point it to your own Xbox Series 1.0.2.1 folder. The original November 22 launcher layout now has one supported run profile, a language selector, keyboard and mouse, gamepad or native DualSense, and optional DLSS frame generation. The launcher navigation and controls switch between English and Russian. [Installation and controls](https://github.com/GenryTheFox0/Project-IV/wiki)
 
@@ -12,7 +12,7 @@ If you can test on another PC or contribute a fix, please send a report. The goa
 
 ### Русский
 
-Установщик переделан по интерфейсу Project 2099 Beta 5 с оформлением Project IV. Небольшой Setup скачивает ZIP этой версии с GitHub с прогрессом и докачкой. Для офлайна можно положить ZIP рядом с EXE или указать его вручную. Перед распаковкой проверяется SHA-256. При обновлении `State` и `Music` переходят в новую установку, предыдущую копию можно открыть из окна завершения.
+Установщик переделан по интерфейсу Project 2099 Beta 5 с оформлением Project IV. Небольшой Setup скачивает ZIP этой версии с GitHub с прогрессом и докачкой. При ошибке HTTPS Setup пробует штатный загрузчик Windows с системным прокси. Для офлайна можно положить ZIP рядом с EXE или указать его вручную. Перед распаковкой проверяется SHA-256. При обновлении `State` и `Music` переходят в новую установку, предыдущую копию можно открыть из окна завершения.
 
 **Установка.** Скачай Setup или ZIP, открой `Project IV.exe` и укажи свою папку Xbox Series 1.0.2.1. В лаунчере есть русский и английский интерфейс, язык игры, клавиатура и мышь, геймпад, DualSense и необязательная генерация кадров.
 

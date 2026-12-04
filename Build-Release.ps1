@@ -1,7 +1,7 @@
 param(
     [Parameter(Mandatory)][string]$RuntimeExe,
     [string]$Output = (Join-Path $PSScriptRoot 'dist'),
-    [ValidatePattern('^[0-9][a-zA-Z0-9.-]*$')][string]$Version = '0.1.0-preview.3',
+    [ValidatePattern('^[0-9][a-zA-Z0-9.-]*$')][string]$Version = '0.1.0-preview.4',
     [uri]$PayloadBaseUrl = 'https://github.com/GenryTheFox0/Project-IV/releases/download/'
 )
 
