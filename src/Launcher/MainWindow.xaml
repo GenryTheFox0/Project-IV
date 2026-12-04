@@ -3,8 +3,8 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:shell="clr-namespace:System.Windows.Shell;assembly=PresentationFramework"
         xmlns:web="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
-        Icon="Assets/ProjectIV.ico" Title="Project IV" Width="1200" Height="760"
-        MinWidth="760" MinHeight="540" UseLayoutRounding="True" Background="#0C0816"
+        Icon="Web/media/avatar.png" Title="Project IV" Width="1370" Height="810"
+        MinWidth="800" MinHeight="570" UseLayoutRounding="True" Background="#0C0816"
         WindowStyle="None" ResizeMode="CanResize" WindowStartupLocation="CenterScreen">
     <shell:WindowChrome.WindowChrome>
         <shell:WindowChrome CaptionHeight="0" GlassFrameThickness="0" ResizeBorderThickness="6"

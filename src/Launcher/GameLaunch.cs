@@ -19,6 +19,8 @@ internal sealed class GameLaunch(LauncherStore store)
     public string RuntimePath => Path.Combine(AppContext.BaseDirectory, "Runtime", "victory.exe");
     public string Home => Path.Combine(store.DirectoryPath, "game-home");
     public string LastRunLog => Path.Combine(store.DirectoryPath, "runtime-last.log");
+    public string BindingsPath => Path.Combine(store.DirectoryPath, "bindings.ini");
+    private string DefaultBindings => Path.Combine(AppContext.BaseDirectory, "Runtime", "bindings.ini");
     public string Streamline => Path.Combine(Home, "nvidia-sdk", "Streamline", "bin", "x64");
     public bool SdkReady => StreamlineFiles.All(file => File.Exists(Path.Combine(Streamline, file)));
 
@@ -66,11 +68,12 @@ internal sealed class GameLaunch(LauncherStore store)
         Languages(directory).FirstOrDefault(language => language.Code.Equals(locale, StringComparison.OrdinalIgnoreCase))?.Code
         ?? throw new ArgumentException("Выбранный язык отсутствует в манифесте Xbox-билда.");
 
-    public ProcessStartInfo Plan(string directory, string locale, int multiplier)
+    public ProcessStartInfo Plan(string directory, string locale, int multiplier, string controls = "auto", bool mouseCapture = true)
     {
         if (!File.Exists(RuntimePath)) throw new FileNotFoundException("Отсутствует Runtime\\victory.exe.");
         if (!HasBuild(directory)) throw new ArgumentException("Выбери папку с game_scarlett_master.exe и appdata0.rpf.");
         if (multiplier != 0 && (multiplier < 2 || multiplier > 6)) throw new ArgumentException("FG должен быть выключен или задан от 2× до 6×.");
+        if (controls is not ("auto" or "keyboard" or "gamepad" or "dualsense")) throw new ArgumentException("Unknown controller profile.");
         locale = ValidateLocale(directory, locale);
         var process = Command("play", Path.GetFullPath(Path.Combine(directory, TitleFile)), "--res", "1080",
             "--dlss", "dlaa", "--fg-type", "dlss", "--fps", "30");
@@ -87,9 +90,19 @@ internal sealed class GameLaunch(LauncherStore store)
             if (setting.Length != 0) Set(process, setting);
 
         Set(process, "VICTORY_FIRST_START_PRELOAD=0");
-        Set(process, "VICTORY_MNK_BINDINGS=" + Path.Combine(AppContext.BaseDirectory, "Runtime", "bindings.ini"));
+        Set(process, "VICTORY_CONTROLS=" + controls);
+        Set(process, "VICTORY_MOUSE_CAPTURE=" + (mouseCapture ? "1" : "0"));
+        Set(process, "VICTORY_MNK_BINDINGS=" + (File.Exists(BindingsPath) ? BindingsPath : DefaultBindings));
         if (locale.Length != 0) Set(process, "VICTORY_GAME_LOCALE=" + locale);
         return process;
+    }
+
+    public void PrepareBindings()
+    {
+        Directory.CreateDirectory(store.DirectoryPath);
+        if (File.Exists(BindingsPath)) return;
+        try { File.Copy(DefaultBindings, BindingsPath); }
+        catch (IOException) when (File.Exists(BindingsPath)) { }
     }
 
     private static void Set(ProcessStartInfo process, string setting)

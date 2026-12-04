@@ -1,0 +1,5 @@
+- [Home](Home)
+- [Install and first launch](Install-and-first-launch)
+- [Settings and controls](Settings-and-controls)
+- [Performance and reports](Performance-and-reports)
+- [Русская инструкция](Русская-инструкция)

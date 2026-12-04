@@ -1,7 +1,7 @@
 param(
     [Parameter(Mandatory)][string]$RuntimeExe,
     [string]$Output = (Join-Path $PSScriptRoot 'dist'),
-    [ValidatePattern('^[0-9][a-zA-Z0-9.-]*$')][string]$Version = '0.1.0-preview.1'
+    [ValidatePattern('^[0-9][a-zA-Z0-9.-]*$')][string]$Version = '0.1.0-preview.2'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -23,7 +23,7 @@ $runtimePath = Join-Path $portable 'Runtime'
 Copy-Item -LiteralPath $runtime -Destination (Join-Path $runtimePath 'victory.exe')
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'src\bindings.ini') -Destination $runtimePath
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'src\Launcher\Assets\ProjectIV.ico') -Destination (Join-Path $portable 'ProjectIV.ico')
-foreach ($file in 'README.md', 'LICENSE', 'THIRD-PARTY.md') {
+foreach ($file in 'README.md', 'README.ru.md', 'LICENSE', 'THIRD-PARTY.md') {
     Copy-Item -LiteralPath (Join-Path $PSScriptRoot $file) -Destination $portable
 }
 

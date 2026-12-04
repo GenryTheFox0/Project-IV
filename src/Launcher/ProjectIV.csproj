@@ -14,7 +14,7 @@
     <DebugType>none</DebugType>
   </PropertyGroup>
   <ItemGroup>
-    <Resource Include="Assets\ProjectIV.ico" />
+    <Resource Include="Web\media\avatar.png" />
     <EmbeddedResource Include="Web\**\*" LogicalName="cinema/%(RecursiveDir)%(Filename)%(Extension)" />
     <EmbeddedResource Include="..\profile-1080.txt" LogicalName="profile-1080.txt" />
   </ItemGroup>

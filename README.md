@@ -2,44 +2,42 @@
 
 # Project IV
 
-Project IV — открытая экспериментальная сборка слоя совместимости Windows x64 для своего Xbox Series-билда GTA VI версии 1.0.2.1. Выкладываю первую сборку в помощь тем, кто пытается запустить игру на обычном ПК. Если у тебя найдётся время проверить её на другом железе или посмотреть исходники, это поможет дожать **30 кадров в секунду с рендером самой игры**.
+[Русский](README.ru.md) · [Wiki](https://github.com/GenryTheFox0/Project-IV/wiki) · [Downloads](https://github.com/GenryTheFox0/Project-IV/releases)
 
-## Как запустить
+Project IV is an experimental, open-source Windows x64 compatibility build for a user-supplied Xbox Series copy of GTA VI, version 1.0.2.1. I'm sharing the first community preview to help people trying to get it running on everyday hardware. Testing on other PCs and looking at the source will help us reach **30 rendered FPS** with a readable HUD, clean textures and stable audio.
 
-1. Скачай `Project-IV-Setup` со страницы релизов. Установщик распакует `Project IV.exe` и рантайм `Runtime\victory.exe`. Для запуска без установщика есть одноимённый ZIP. [Релизы Project IV](https://github.com/GenryTheFox0/Project-IV/releases)
-2. Открой лаунчер и укажи свою папку Xbox Series 1.0.2.1 с `game_scarlett_master.exe` и `appdata0.rpf`. Лаунчер подключит установленный рантайм к этой папке при запуске. Xbox-билд приобретается и хранится отдельно.
-3. Нажми **Установить DLSS из NVIDIA SDK**, если кнопка видна. Лаунчер скачает библиотеки с GitHub NVIDIA в свою папку. Для интерфейса лаунчера нужен Microsoft Edge WebView2. [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)
-4. Выбери язык игры и нажми **Играть**. Список берётся из манифеста выбранного Xbox-билда. Переводы и озвучку предоставляет этот же билд. Смена языка применяется при следующем запуске. При первом запуске подготовка шейдеров может занять время.
+## Play
 
-Первый профиль запуска рассчитан на Windows 11 и NVIDIA RTX. Он запускает Series X при 1920×1080 с DLAA. Генерация кадров выключена по умолчанию. На поддерживаемых видеокарте и драйвере в лаунчере можно запросить **2×–6×**. Счётчик `FPS` показывает частоту рендера, `FG` — частоту вывода с генерацией.
+1. Download the Windows installer or portable ZIP. Both provide `Project IV.exe` and `Runtime\victory.exe`. [Project IV releases](https://github.com/GenryTheFox0/Project-IV/releases)
+2. Open the launcher and choose your Xbox Series folder containing `game_scarlett_master.exe` and `appdata0.rpf`. The launcher starts its runtime against the files in that folder. Each player supplies their own game files.
+3. Use **Install DLSS** on the Build tab to get the libraries from NVIDIA. The launcher UI uses Microsoft Edge WebView2. [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)
+4. Open **Settings** to choose the game language, controls and frame generation. Press **Play** when ready. The first run may spend time building shaders.
 
-Сохранения, настройки и кэш лежат в `State` внутри папки установки. При смене версии эту папку можно перенести. Кнопка **Журналы** открывает её для отчёта. В пакете есть лаунчер, рантайм и оформление Project IV. Саундтрек в лаунчере воспроизводится через официальный плеер Bandcamp или из выбранного пользователем аудиофайла.
+The preview targets Windows 11 with NVIDIA RTX. The current profile runs Series X at 1920 × 1080 with DLAA. Frame generation is optional and starts off. The installer contains the launcher, runtime and Project IV artwork. The Media tab uses the artist's Bandcamp player or a local audio file you choose. The home screen restores the original November 22 launcher layout. It uses official online clips or the classic `media` and `cast` folders you provide under Settings.
 
-## Как это работает на моём ПК
+Use the **RU / EN** switch to change the launcher interface. Game language choices come from your Xbox package manifest. The input menu offers Auto, keyboard and mouse, gamepad, and native DualSense / DualSense Edge. Saves, settings, bindings and the shader cache live under `State` in the installation folder. [Settings and controls](https://github.com/GenryTheFox0/Project-IV/wiki/Settings-and-controls)
 
-| Компонент | Тестовая машина |
+## Our test PC
+
+| Component | Test system |
 | --- | --- |
-| Процессор | Intel Core i5-11400F |
-| Видеокарта | GeForce RTX 5060, 8 ГБ |
-| Память | 32 ГБ ОЗУ |
-| Накопители | ADATA SU630 и Samsung Portable SSD T7 |
+| CPU | Intel Core i5-11400F |
+| GPU | GeForce RTX 5060, 8 GB |
+| RAM | 32 GB |
+| Storage tested | ADATA SU630 and Samsung Portable SSD T7 |
 
-На моей машине в открытом мире обычно было **10–15 FPS без генерации**, с заметными перепадами по сценам. В одном запуске с DLSS 2× счётчик показывал около **31 FPS на выходе** при **16 FPS рендера**. Эти цифры относятся к моему железу и конкретным прогонам. Цель проекта — рабочие 30 FPS рендера с нормальной картинкой и управлением.
+Open-world rendering varied around **10–15 FPS without frame generation**. In one DLSS 2× run, the counter showed **about 31 displayed FPS from 16 rendered FPS**. These are observations from this test PC. If you have a different setup, send the scene, hardware and FPS with FG off. [Issue tracker](https://github.com/GenryTheFox0/Project-IV/issues)
 
-Если тестируешь сборку, укажи процессор, видеокарту, объём ОЗУ, накопитель, сцену и включён ли FG. При проблеме приложи относящийся к ней журнал и, по возможности, шаги для повтора. [Задачи Project IV](https://github.com/GenryTheFox0/Project-IV/issues)
+## Credits
 
-## На чьей работе основана сборка
+- **VIctory** by Marvisak and contributors provided the loader, Xbox runtime services, D3D12 backend and shader translation. [VIctory](https://github.com/Marvisak/VIctory)
+- **foxhound** by readmet3xt-lab and **VIctory-NVIDIA** by trustno1-coder and contributors developed the NVIDIA line with DLSS and Streamline. [foxhound](https://github.com/readmet3xt-lab/foxhound) · [VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA)
+- **VIctory-SandBar** by SandBar-developer and contributors is the runtime base for this release. Its memory work builds on earlier community contributions documented upstream, including Belobug's work and the approach explored in VIctory-xmem. [VIctory-SandBar](https://github.com/SandBar-developer/VIctory-SandBar)
+- **Project IV** by GenryTheFox adds the E06 native 1080p and HUD changes, frame preparation, texture and audio work, and the launcher and installer. The launcher layout grew out of the author's Solaris project. Darner and TUFF were used for comparison during development.
 
-- **VIctory** от Marvisak и участников проекта — загрузчик, реализация системных вызовов Xbox, графический слой и перевод шейдеров. [VIctory](https://github.com/Marvisak/VIctory)
-- **foxhound** от readmet3xt-lab и **VIctory-NVIDIA** от trustno1-coder и участников — ветка NVIDIA с интеграцией DLSS и Streamline, на которой вырос SandBar. [foxhound](https://github.com/readmet3xt-lab/foxhound) · [VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA)
-- **VIctory-SandBar** от SandBar-developer и участников — база этого релиза, включая работу с памятью и ReBAR. Его авторы также указали вклад Belobug и вдохновение от VIctory-xmem. [VIctory-SandBar](https://github.com/SandBar-developer/VIctory-SandBar)
-- **Project IV** от GenryTheFox — правки E06 для Series X 1080p и правильного HUD, подготовка кадров, работа с текстурами и звуком, лаунчер и установщик. Darner и TUFF использовались в сравнениях во время разработки.
+## Build from source
 
-## Исходники
-
-В `runtime/` лежит соответствующий релизу исходный код рантайма. Лаунчер и установщик находятся в `src/`. Исходные уведомления и лицензии сохранены. [Лицензия GPL-3.0](LICENSE) · [Сторонние компоненты](THIRD-PARTY.md)
-
-Для сборки рантайма нужны Rust из `runtime/rust-toolchain.toml` и Visual Studio Build Tools с C++. Для лаунчера нужен .NET 9 SDK, для установщика используется компилятор .NET Framework на Windows.
+The `runtime/` folder contains the source corresponding to the released runtime. Launcher and installer code is under `src/`. Use the Rust version in `runtime/rust-toolchain.toml`, Visual Studio Build Tools with C++, and the .NET 9 SDK. [License](LICENSE) · [Third-party notices](THIRD-PARTY.md)
 
 ```powershell
 Push-Location runtime

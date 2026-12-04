@@ -3,63 +3,190 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; media-src blob:; frame-src https://bandcamp.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://www.rockstargames.com https://media-rockstargames-com.akamaized.net; font-src 'self'; media-src 'self' blob: https://www.rockstargames.com https://media-rockstargames-com.akamaized.net; frame-src https://bandcamp.com; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Project IV</title>
   <link rel="stylesheet" href="fonts/fonts.css">
   <link rel="stylesheet" href="cinema.css">
-  <script defer src="cinema.js"></script>
+  <script defer src="local-files.js"></script><script defer src="cinema.js"></script>
 </head>
-<body>
-  <header class="top">
-    <div class="brand"><img src="media/avatar.png" alt=""><span>PROJECT <b>IV</b></span></div>
-    <div class="window-buttons">
-      <button type="button" data-action="min" aria-label="Свернуть">−</button>
-      <button type="button" data-action="max" aria-label="Развернуть или восстановить">□</button>
-      <button type="button" data-action="close" aria-label="Закрыть">×</button>
-    </div>
-  </header>
-  <main>
-    <img class="cover" src="media/cover.png" alt="Иллюстрация Project IV">
-    <section class="launch-panel" aria-label="Запуск">
-      <h1>Запуск</h1>
-      <div class="build">
-        <div><label>Папка Xbox Series</label><p id="path">Укажи свою сборку 1.0.2.1</p></div>
-        <button type="button" class="quiet" data-action="build">Выбрать</button>
+<body data-scene="duo" data-page="home">
+  <div class="backdrop" aria-hidden="true">
+    <img id="poster" src="media/duo.jpg" alt="">
+    <video id="screenA" muted playsinline preload="auto"></video>
+    <video id="screenB" muted playsinline preload="auto"></video>
+    <div class="film-tint"></div><div class="vignette"></div>
+  </div>
+  <div class="edge-light" aria-hidden="true"></div><div id="sweep" aria-hidden="true"></div>
+  <audio id="score" preload="auto"></audio>
+
+  <div id="app">
+    <header class="top">
+      <div class="brand"><img src="media/logo-vi.png" alt=""><span>PROJECT <b>IV</b></span></div>
+      <nav aria-label="Разделы лаунчера">
+        <button data-page-to="home" class="nav-item active" data-en="Home">Главная</button>
+        <button data-page-to="heroes" class="nav-item" data-en="Characters">Герои</button>
+        <button data-page-to="builds" class="nav-item" data-en="Build">Сборка</button>
+        <button data-page-to="settings" class="nav-item" data-en="Settings">Настройки</button>
+        <button data-page-to="media" class="nav-item" data-en="Media">Медиа</button>
+      </nav>
+      <div class="window-buttons">
+        <button id="languageToggle" class="win" type="button" title="Interface language">EN</button>
+        <button id="winMin" class="win" aria-label="Свернуть" title="Свернуть"><i class="min-symbol"></i></button>
+        <button id="winMax" class="win" aria-label="Развернуть или восстановить" title="Развернуть или восстановить"><i class="max-symbol"></i></button>
+        <button id="winClose" class="win close" aria-label="Закрыть лаунчер" title="Закрыть"><i class="close-symbol"></i></button>
       </div>
-      <div class="choices">
-        <label>Язык игры<select id="locale"><option value="">Как в Windows</option></select></label>
-        <label>Генерация кадров<select id="multiplier">
-          <option value="0">Выключена</option><option value="2">DLSS 2×</option>
-          <option value="3">DLSS 3×</option><option value="4">DLSS 4×</option>
-          <option value="5">DLSS 5×</option><option value="6">DLSS 6×</option>
-        </select></label>
-      </div>
-      <button type="button" id="play" class="launch" data-action="play" disabled>Играть</button>
-      <button type="button" id="sdk" class="quiet" data-action="sdk" hidden>Установить DLSS из NVIDIA SDK</button>
-      <p class="notice" id="notice" role="status" aria-live="polite"></p>
-    </section>
-  </main>
-  <footer class="dock">
-    <div class="music">
-      <div><strong>Flower in a Hurricane</strong><small id="music-name">Justice · Tame Impala · SZA · King Gizzard &amp; The Lizard Wizard</small></div>
-      <button type="button" id="track-player" class="quiet" aria-expanded="false">Слушать на Bandcamp</button>
-      <button type="button" class="quiet" data-link="track" title="Открыть страницу Justice">Трек ↗</button>
-      <button type="button" id="music" class="quiet" data-action="music">Выбрать аудиофайл</button>
-      <button type="button" id="localAudio" class="quiet" data-action="localAudio" hidden>Слушать файл</button>
-      <audio id="score" controls preload="none" hidden></audio>
-      <div id="artist-player" hidden></div>
-    </div>
-    <div class="footer-links">
-      <button type="button" class="quiet" data-action="logs">Журналы</button>
-      <details class="support">
-        <summary>Поддержать проект</summary>
-        <div class="support-links">
-          <button type="button" class="quiet" data-link="donationalerts">DonationAlerts ↗</button>
-          <button type="button" class="quiet" data-link="donatepay">DonatePay ↗</button>
-          <button type="button" class="quiet" data-link="patreon">Patreon ↗</button>
+    </header>
+
+    <main>
+      <div id="characterStage" class="character-stage" aria-hidden="true">
+        <div id="posterName" class="poster-name">JASON &amp; LUCIA</div>
+        <div class="character-halo"></div>
+        <div class="figure-stack">
+          <img id="figureA" class="figure visible" src="cast/duo.png" alt="">
+          <img id="figureB" class="figure" alt="">
         </div>
-      </details>
-    </div>
-  </footer>
+      </div>
+      <section id="home" class="page home current" aria-label="Главная">
+        <div class="home-left">
+          <div class="eyebrow"><i></i> РЕКОМПИЛЯЦИЯ ДЛЯ WINDOWS</div>
+          <img class="game-logo" src="media/logo.png" alt="Grand Theft Auto VI">
+          <button class="profile-shortcut" data-page-to="builds">
+            <span id="statusLamp" class="lamp"></span><span id="homeProfile">Series X · 1080p</span>
+            <span class="divider">/</span><span id="homeStatus">Выбрать Xbox-билд</span><span class="chev">›</span>
+          </button>
+          <div class="action-row">
+            <button class="launch" id="play"><span class="play-shape"></span><span id="playText">Выбрать Xbox-билд</span><kbd>Enter</kbd></button>
+            <button class="glass-button trailer-open"><span class="film-icon"></span> <span data-en="Trailer">Трейлер</span></button>
+          </div>
+        </div>
+        <div class="scene-caption">
+          <div class="caption-label"><span class="ticker"></span><span id="sceneMeta">СЦЕНА 01 / 03</span></div>
+          <h1 id="sceneTitle">Люсия <em>и</em> Джейсон</h1>
+          <p id="homeBio" class="home-bio"></p>
+          <div class="scene-actions">
+            <button class="hero-link" data-page-to="heroes">Досье героев <span>↗</span></button>
+            <button class="round" data-step="-1" title="Предыдущая сцена" aria-label="Предыдущая сцена">‹</button>
+            <button class="round" data-step="1" title="Следующая сцена" aria-label="Следующая сцена">›</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="heroes" class="page heroes" aria-label="Герои" hidden>
+        <div class="bio">
+          <div class="eyebrow"><i></i> ДОСЬЕ ЛЕОНИДЫ <span id="castIndex"></span></div>
+          <h1 id="bioName"></h1>
+          <p id="bioText"></p>
+          <div class="action-row">
+            <button class="launch small" id="heroNext">Следующий герой <span>→</span></button>
+            <button class="glass-button trailer-open"><span class="film-icon"></span> Трейлер</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="builds" class="page settings-page" aria-label="Сборки" hidden>
+        <div class="sheet build-sheet">
+          <div class="sheet-heading"><div class="eyebrow"><i></i> DIRECT3D 12 · SERIES X · 1080P</div><h1 data-en="Xbox build">Сборка Xbox</h1></div>
+          <form id="buildForm">
+            <label for="work" data-en="Your Xbox Series 1.0.2.1 folder">Папка твоего Xbox Series 1.0.2.1</label>
+            <div class="field-row"><input id="work" type="text" readonly placeholder="game_scarlett_master.exe · appdata0.rpf"><button type="button" id="pickWork" class="field-btn" data-en="Browse…">Обзор…</button></div>
+            <div class="form-actions"><button type="submit" class="launch small" data-en="Play">Играть</button>
+              <button type="button" class="glass-button" id="installDlss" data-en="Install DLSS">Установить DLSS</button>
+              <button type="button" class="glass-button" id="folder" data-en="Open game folder">Папка сборки</button>
+              <button type="button" class="text-button" id="log" data-en="Logs ↗">Журнал ↗</button></div>
+          </form>
+        </div>
+      </section>
+
+      <section id="settings" class="page settings-page" aria-label="Настройки" hidden>
+        <div class="sheet media-sheet">
+          <div class="sheet-heading"><h1 data-en="Settings">Настройки</h1></div>
+          <div class="media-grid">
+            <div class="settings-block">
+              <h2 data-en="Game">Игра</h2>
+              <label for="gameLocale" data-en="Game language">Язык игры</label><select id="gameLocale"></select>
+              <label for="frameGeneration" data-en="Frame generation">Генерация кадров</label><select id="frameGeneration"><option value="0" data-en="Off">Выкл.</option><option value="2">DLSS 2×</option><option value="3">DLSS 3×</option><option value="4">DLSS 4×</option><option value="5">DLSS 5×</option><option value="6">DLSS 6×</option></select>
+              <button id="classicMedia" class="text-button" data-en="Classic media folder…">Папка исходных сцен…</button>
+            </div>
+            <div class="settings-block">
+              <h2 data-en="Controls">Управление</h2>
+              <label for="gameControls" data-en="Input device">Режим ввода</label><select id="gameControls"><option value="auto" data-en="Auto">Авто</option><option value="keyboard" data-en="Keyboard and mouse">Клавиатура и мышь</option><option value="gamepad" data-en="Gamepad">Геймпад</option><option value="dualsense" data-en="DualSense / Edge (native)">DualSense / Edge напрямую</option></select>
+              <label class="switch"><input id="captureMouse" type="checkbox"><span></span><b data-en="Capture the mouse">Захват мыши</b></label>
+              <button id="bindings" class="text-button" data-en="Edit key bindings">Настроить клавиши</button>
+            </div>
+          </div>
+          <div class="source-row"><button class="text-button" data-project-link="wiki">Wiki ↗</button>
+            <details class="support"><summary data-en="Support Project IV">Поддержать проект</summary>
+              <div class="compact-actions"><button class="text-button" data-project-link="donationalerts">DonationAlerts ↗</button><button class="text-button" data-project-link="donatepay">DonatePay ↗</button><button class="text-button" data-project-link="patreon">Patreon ↗</button></div>
+            </details></div>
+        </div>
+      </section>
+
+      <section id="media" class="page settings-page" aria-label="Медиа" hidden>
+        <div class="sheet media-sheet">
+          <div class="sheet-heading"><div class="eyebrow"><i></i> ОФОРМЛЕНИЕ</div><h1>Кино и звук</h1></div>
+          <div class="media-grid">
+            <div class="settings-block">
+              <h2>Видеофон</h2>
+              <p id="bgLabel" class="subtext"></p>
+              <div class="compact-actions"><button class="field-btn" id="pickBg">Свой файл…</button><button class="text-button" id="resetBg">К сценам</button></div>
+              <label class="switch"><input id="motion" type="checkbox"><span></span> Движение фона</label>
+              <label class="switch"><input id="autoScene" type="checkbox"><span></span> Автосмена сцен</label>
+              <label class="switch"><input id="introToggle" type="checkbox"><span></span> Заставка при старте</label>
+              <button class="text-button" id="replayIntro">Повторить заставку ↺</button>
+            </div>
+            <div class="settings-block">
+              <h2>Саундтрек</h2>
+              <p id="sourceLabel" class="subtext"></p>
+              <div class="compact-actions"><button class="field-btn" id="studioOpen" data-en="Justice on Bandcamp">Плеер Justice</button><button class="text-button" id="artistDownload" data-en="Official download ↗">Официальное скачивание ↗</button></div>
+              <div class="compact-actions"><button class="text-button" id="pickMusic">Своя дорожка…</button><button class="text-button" id="setCue">Запомнить точку входа</button></div>
+              <label for="volume" class="volume-label">Громкость <b id="volumeText">30%</b></label>
+              <input id="volume" type="range" min="0" max="100" step="1" value="30">
+              <label class="switch"><input id="sfx" type="checkbox"><span></span> Звуки интерфейса</label>
+            </div>
+          </div>
+          <div class="source-row"><button class="text-button" id="originVideo">Видео · Rockstar Games ↗</button>
+            <button class="text-button" id="photo">Снимок окна <kbd>F12</kbd></button></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="deck">
+      <div class="scene-deck">
+        <div class="deck-label"><span class="dash"></span><span id="deckLabel">СЦЕНЫ</span></div>
+        <div class="scene-cards" aria-label="Видеосцены">
+          <button data-scene-to="duo" class="scene-card chosen" style="--thumb:url('media/duo.jpg')"><span>Вместе</span><i></i></button>
+          <button data-scene-to="lucia" class="scene-card" style="--thumb:url('media/lucia.jpg')"><span>Люсия</span><i></i></button>
+          <button data-scene-to="jason" class="scene-card" style="--thumb:url('media/jason.jpg')"><span>Джейсон</span><i></i></button>
+        </div>
+        <div id="castStrip" class="cast-strip" aria-label="Досье персонажей"></div>
+      </div>
+      <div class="radio">
+        <button class="cover-button" id="coverButton" aria-label="Открыть плеер Justice" title="Студийная запись Justice"><img src="media/justice-cover.jpg" alt="Обложка сингла Justice"></button>
+        <div class="radio-info">
+          <div class="radio-top"><span id="radioKind">JUSTICE · BANDCAMP</span><span id="equalizer" aria-hidden="true"></span></div>
+          <div id="trackTitle">Flower in a Hurricane</div>
+          <div class="seek-row"><input type="range" aria-label="Позиция дорожки" id="seek" min="0" max="1000" value="0"><span id="time">0:00</span></div>
+        </div>
+        <button id="musicToggle" class="music-toggle" aria-label="Воспроизведение музыки" title="Воспроизведение или пауза"><span></span></button>
+      </div>
+    </footer>
+  </div>
+
+  <aside class="studio-drawer" id="studio" aria-label="Официальный плеер Justice" hidden>
+    <div class="drawer-head"><div><small>BANDCAMP · JUSTICE</small><h2>Студийная запись</h2></div><button class="round" id="studioClose" aria-label="Закрыть плеер">×</button></div>
+    <div id="studioFrame"></div>
+    <p>Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard</p>
+    <button id="artistSite" class="text-button">На странице исполнителя ↗</button>
+  </aside>
+  <div id="theater" role="dialog" aria-label="Официальный трейлер" aria-modal="true" hidden>
+    <video id="theaterVideo" playsinline controls preload="none"></video>
+    <button id="theaterClose" class="glass-button">Закрыть <kbd>Esc</kbd></button>
+  </div>
+  <div id="intro" aria-label="Заставка Grand Theft Auto VI">
+    <div class="intro-aurora"></div>
+    <div class="intro-art"><img class="intro-vi" src="media/logo-vi.png" alt=""><img class="intro-type" src="media/logo-type.png" alt="Grand Theft Auto VI"></div>
+    <button id="introSkip">Пропустить <kbd>Esc</kbd></button>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

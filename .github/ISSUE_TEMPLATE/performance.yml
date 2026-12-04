@@ -1,0 +1,18 @@
+name: Performance report
+description: Share a gameplay measurement from your PC
+title: "[Performance] "
+body:
+  - type: textarea
+    id: setup
+    attributes:
+      label: Hardware and release
+      placeholder: CPU, GPU and VRAM, RAM, Windows version, SSD, Project IV release
+    validations:
+      required: true
+  - type: textarea
+    id: measurement
+    attributes:
+      label: Scene and frame rate
+      description: Give the rendered FPS with frame generation off and mention whether the shader cache had warmed up.
+    validations:
+      required: true
