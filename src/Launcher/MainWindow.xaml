@@ -1,0 +1,19 @@
+<Window x:Class="ProjectVI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:shell="clr-namespace:System.Windows.Shell;assembly=PresentationFramework"
+        xmlns:web="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
+        Icon="Assets/ProjectIV.ico" Title="Project IV" Width="1200" Height="760"
+        MinWidth="760" MinHeight="540" UseLayoutRounding="True" Background="#0C0816"
+        WindowStyle="None" ResizeMode="CanResize" WindowStartupLocation="CenterScreen">
+    <shell:WindowChrome.WindowChrome>
+        <shell:WindowChrome CaptionHeight="0" GlassFrameThickness="0" ResizeBorderThickness="6"
+                            CornerRadius="0" UseAeroCaptionButtons="False"/>
+    </shell:WindowChrome.WindowChrome>
+    <Grid>
+        <TextBlock x:Name="StartupStatus" HorizontalAlignment="Center" VerticalAlignment="Center"
+                   MaxWidth="640" TextWrapping="Wrap" TextAlignment="Center" FontSize="18"
+                   FontFamily="Segoe UI" Foreground="#F2C8E7" Text="Project IV"/>
+        <web:WebView2 x:Name="Browser" />
+    </Grid>
+</Window>

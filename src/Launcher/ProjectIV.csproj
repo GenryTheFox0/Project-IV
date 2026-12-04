@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>Project IV</AssemblyName>
+    <RootNamespace>ProjectVI</RootNamespace>
+    <ApplicationIcon>Assets\ProjectIV.ico</ApplicationIcon>
+    <Product>Project IV Launcher</Product>
+    <Company>GenryTheFox</Company>
+    <Version>0.1.0</Version>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Assets\ProjectIV.ico" />
+    <EmbeddedResource Include="Web\**\*" LogicalName="cinema/%(RecursiveDir)%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\profile-1080.txt" LogicalName="profile-1080.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4370.26" />
+  </ItemGroup>
+</Project>

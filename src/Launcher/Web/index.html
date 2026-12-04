@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; media-src blob:; frame-src https://bandcamp.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Project IV</title>
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="cinema.css">
+  <script defer src="cinema.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><img src="media/avatar.png" alt=""><span>PROJECT <b>IV</b></span></div>
+    <div class="window-buttons">
+      <button type="button" data-action="min" aria-label="Свернуть">−</button>
+      <button type="button" data-action="max" aria-label="Развернуть или восстановить">□</button>
+      <button type="button" data-action="close" aria-label="Закрыть">×</button>
+    </div>
+  </header>
+  <main>
+    <img class="cover" src="media/cover.png" alt="Иллюстрация Project IV">
+    <section class="launch-panel" aria-label="Запуск">
+      <h1>Запуск</h1>
+      <div class="build">
+        <div><label>Папка Xbox Series</label><p id="path">Укажи свою сборку 1.0.2.1</p></div>
+        <button type="button" class="quiet" data-action="build">Выбрать</button>
+      </div>
+      <div class="choices">
+        <label>Язык игры<select id="locale"><option value="">Как в Windows</option></select></label>
+        <label>Генерация кадров<select id="multiplier">
+          <option value="0">Выключена</option><option value="2">DLSS 2×</option>
+          <option value="3">DLSS 3×</option><option value="4">DLSS 4×</option>
+          <option value="5">DLSS 5×</option><option value="6">DLSS 6×</option>
+        </select></label>
+      </div>
+      <button type="button" id="play" class="launch" data-action="play" disabled>Играть</button>
+      <button type="button" id="sdk" class="quiet" data-action="sdk" hidden>Установить DLSS из NVIDIA SDK</button>
+      <p class="notice" id="notice" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer class="dock">
+    <div class="music">
+      <div><strong>Flower in a Hurricane</strong><small id="music-name">Justice · Tame Impala · SZA · King Gizzard &amp; The Lizard Wizard</small></div>
+      <button type="button" id="track-player" class="quiet" aria-expanded="false">Слушать на Bandcamp</button>
+      <button type="button" class="quiet" data-link="track" title="Открыть страницу Justice">Трек ↗</button>
+      <button type="button" id="music" class="quiet" data-action="music">Выбрать аудиофайл</button>
+      <button type="button" id="localAudio" class="quiet" data-action="localAudio" hidden>Слушать файл</button>
+      <audio id="score" controls preload="none" hidden></audio>
+      <div id="artist-player" hidden></div>
+    </div>
+    <div class="footer-links">
+      <button type="button" class="quiet" data-action="logs">Журналы</button>
+      <details class="support">
+        <summary>Поддержать проект</summary>
+        <div class="support-links">
+          <button type="button" class="quiet" data-link="donationalerts">DonationAlerts ↗</button>
+          <button type="button" class="quiet" data-link="donatepay">DonatePay ↗</button>
+          <button type="button" class="quiet" data-link="patreon">Patreon ↗</button>
+        </div>
+      </details>
+    </div>
+  </footer>
+</body>
+</html>
