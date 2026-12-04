@@ -10,14 +10,14 @@ Project IV is an experimental, open-source Windows x64 compatibility build for a
 
 ## Play
 
-1. Download the Windows installer or portable ZIP. Both provide `Project IV.exe` and `Runtime\victory.exe`. [Project IV releases](https://github.com/GenryTheFox0/Project-IV/releases)
-2. Open the launcher and choose your Xbox Series folder containing `game_scarlett_master.exe` and `appdata0.rpf`. The launcher starts its runtime against the files in that folder. Each player supplies their own game files.
+1. Download Setup and choose where to install Project IV. Setup downloads and verifies the matching Project IV ZIP. For offline installation, put the ZIP for that release beside Setup or select it in the package card. You can also extract it to use the portable launcher. [Project IV releases](https://github.com/GenryTheFox0/Project-IV/releases)
+2. Open `Project IV.exe`. If you skipped the game folder, choose it under **Build**. The folder should contain `game_scarlett_master.exe` and `appdata0.rpf`. The launcher runs `Runtime\victory.exe` against that folder.
 3. Use **Install DLSS** on the Build tab to get the libraries from NVIDIA. The launcher UI uses Microsoft Edge WebView2. [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)
 4. Open **Settings** to choose the game language, controls and frame generation. Press **Play** when ready. The first run may spend time building shaders.
 
-The preview targets Windows 11 with NVIDIA RTX. The current profile runs Series X at 1920 × 1080 with DLAA. Frame generation is optional and starts off. The installer contains the launcher, runtime and Project IV artwork. The Media tab uses the artist's Bandcamp player or a local audio file you choose. The home screen restores the original November 22 launcher layout. It uses official online clips or the classic `media` and `cast` folders you provide under Settings.
+The preview targets Windows 11 with NVIDIA RTX. The current profile runs Series X at 1920 × 1080 with DLAA. Frame generation is optional and starts off. The Project IV ZIP contains the launcher, runtime and Project IV artwork. The Media tab uses the artist's Bandcamp player or a local audio file you choose. The home screen restores the original November 22 launcher layout. It uses official online clips or the classic `media` and `cast` folders you provide under Settings.
 
-Use the **RU / EN** switch to change the launcher interface. Game language choices come from your Xbox package manifest. The input menu offers Auto, keyboard and mouse, gamepad, and native DualSense / DualSense Edge. Saves, settings, bindings and the shader cache live under `State` in the installation folder. [Settings and controls](https://github.com/GenryTheFox0/Project-IV/wiki/Settings-and-controls)
+Use the **RU / EN** switch to change the launcher interface. Game language choices come from your Xbox package manifest. The input menu offers Auto, keyboard and mouse, gamepad, and native DualSense / DualSense Edge. Setup can update an existing Project IV folder while carrying over `State` and `Music`. [Updates, settings and controls](https://github.com/GenryTheFox0/Project-IV/wiki)
 
 ## Our test PC
 

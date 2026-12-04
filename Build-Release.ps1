@@ -1,7 +1,8 @@
 param(
     [Parameter(Mandatory)][string]$RuntimeExe,
     [string]$Output = (Join-Path $PSScriptRoot 'dist'),
-    [ValidatePattern('^[0-9][a-zA-Z0-9.-]*$')][string]$Version = '0.1.0-preview.2'
+    [ValidatePattern('^[0-9][a-zA-Z0-9.-]*$')][string]$Version = '0.1.0-preview.3',
+    [uri]$PayloadBaseUrl = 'https://github.com/GenryTheFox0/Project-IV/releases/download/'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -17,6 +18,9 @@ $project = Join-Path $PSScriptRoot 'src\Launcher\ProjectIV.csproj'
 dotnet publish $project -c Release -r win-x64 --self-contained true -o $portable `
     -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true
 if ($LASTEXITCODE -ne 0) { throw 'Launcher build failed.' }
+foreach ($file in Get-ChildItem -LiteralPath $portable -Filter 'Microsoft.Web.WebView2.*.xml' -File) {
+    Remove-Item -LiteralPath $file.FullName
+}
 
 $runtimePath = Join-Path $portable 'Runtime'
 [void][IO.Directory]::CreateDirectory($runtimePath)
@@ -26,6 +30,7 @@ Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'src\Launcher\Assets\ProjectIV.i
 foreach ($file in 'README.md', 'README.ru.md', 'LICENSE', 'THIRD-PARTY.md') {
     Copy-Item -LiteralPath (Join-Path $PSScriptRoot $file) -Destination $portable
 }
+Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'licenses') -Destination $portable -Recurse
 
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 $zip = Join-Path $destination ($name + '.zip')
@@ -33,12 +38,30 @@ $zip = Join-Path $destination ($name + '.zip')
 $setup = Join-Path $destination "Project-IV-Setup-$Version.exe"
 $compiler = Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
 $icon = Join-Path $PSScriptRoot 'src\Launcher\Assets\ProjectIV.ico'
+$cover = Join-Path $PSScriptRoot 'assets\cover.png'
+$installerLicense = Join-Path $PSScriptRoot 'licenses\Project2099-Installer-BSD-3-Clause.txt'
 $source = Join-Path $PSScriptRoot 'src\Installer.cs'
-& $compiler /nologo /target:winexe /platform:x64 /optimize+ /utf8output `
-    /reference:System.Drawing.dll /reference:System.Windows.Forms.dll `
-    /reference:System.IO.Compression.dll /reference:System.IO.Compression.FileSystem.dll `
-    "/win32icon:$icon" "/resource:$zip,ProjectIV.Payload" "/out:$setup" $source
-if ($LASTEXITCODE -ne 0) { throw 'Installer build failed.' }
+$packageSource = Join-Path $PSScriptRoot 'src\InstallPackage.cs'
+$manifest = Join-Path $destination ('.package-' + [Guid]::NewGuid().ToString('N') + '.txt')
+$payloadName = Split-Path -Leaf $zip
+$payloadUrl = [uri]($PayloadBaseUrl.AbsoluteUri.TrimEnd('/') + "/v$Version/$payloadName")
+if ($payloadUrl.Scheme -ne 'https' -and !($payloadUrl.IsLoopback -and $payloadUrl.Scheme -eq 'http')) { throw 'Payload downloads require HTTPS.' }
+$expandedBytes = (Get-ChildItem -LiteralPath $portable -Recurse -File | Measure-Object Length -Sum).Sum
+$framework = Split-Path -Parent $compiler
+try {
+    [IO.File]::WriteAllLines($manifest, @($Version, (Get-FileHash -LiteralPath $zip).Hash, $payloadName,
+        [string](Get-Item -LiteralPath $zip).Length, [string][long]$expandedBytes, $payloadUrl.AbsoluteUri), [Text.Encoding]::ASCII)
+    & $compiler /nologo /target:winexe /platform:x64 /optimize+ /utf8output `
+        /reference:System.Drawing.dll /reference:System.Windows.Forms.dll /reference:Microsoft.CSharp.dll `
+        /reference:System.IO.Compression.dll /reference:System.Web.Extensions.dll /reference:System.Net.Http.dll `
+        "/reference:$framework\WPF\PresentationFramework.dll" "/reference:$framework\WPF\PresentationCore.dll" `
+        "/reference:$framework\WPF\WindowsBase.dll" "/reference:$framework\System.Xaml.dll" `
+        "/win32icon:$icon" "/resource:$cover,ProjectIV.Cover" "/resource:$manifest,ProjectIV.Package" "/resource:$installerLicense,ProjectIV.InstallerLicense" `
+        "/out:$setup" $source $packageSource (Join-Path $PSScriptRoot 'src\PayloadDownload.cs')
+    if ($LASTEXITCODE -ne 0) { throw 'Installer build failed.' }
+} finally {
+    if (Test-Path -LiteralPath $manifest -PathType Leaf) { Remove-Item -LiteralPath $manifest }
+}
 
 Get-FileHash -LiteralPath $setup, $zip, (Join-Path $runtimePath 'victory.exe') |
     ForEach-Object { "{0}  {1}" -f $_.Hash.ToLowerInvariant(), (Split-Path -Leaf $_.Path) } |

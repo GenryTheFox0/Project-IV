@@ -1,8 +1,8 @@
-## Project IV `0.1.0-preview.2`
+## Project IV `0.1.0-preview.3`
 
 ### English
 
-I'm sharing the first open Project IV preview to help people testing GTA VI on everyday Windows PCs. It builds on VIctory, foxhound, VIctory-NVIDIA and SandBar, with Project IV's E06 changes for the Series X 1080p profile, a multilingual launcher and a Windows installer.
+The installer now uses the Project 2099 Beta 5 layout adapted to Project IV. The small Setup downloads its version's ZIP from GitHub with progress and resume support. It also accepts the matching ZIP beside the EXE or through the package picker. Setup checks SHA-256 before extraction and carries over `State` and `Music` on update. The previous installation remains available beside the updated one.
 
 Download Setup or the portable ZIP, open `Project IV.exe`, and point it to your own Xbox Series 1.0.2.1 folder. The original November 22 launcher layout now has one supported run profile, a language selector, keyboard and mouse, gamepad or native DualSense, and optional DLSS frame generation. The launcher navigation and controls switch between English and Russian. [Installation and controls](https://github.com/GenryTheFox0/Project-IV/wiki)
 
@@ -12,7 +12,7 @@ If you can test on another PC or contribute a fix, please send a report. The goa
 
 ### Русский
 
-Выкладываю первую открытую сборку в помощь тем, кто возится с запуском GTA VI на Windows. Project IV вырос из VIctory, foxhound, ветки VIctory-NVIDIA и SandBar. В этой версии я собрал рабочий профиль Series X 1080p с правками E06, отдельным лаунчером и установщиком.
+Установщик переделан по интерфейсу Project 2099 Beta 5 с оформлением Project IV. Небольшой Setup скачивает ZIP этой версии с GitHub с прогрессом и докачкой. Для офлайна можно положить ZIP рядом с EXE или указать его вручную. Перед распаковкой проверяется SHA-256. При обновлении `State` и `Music` переходят в новую установку, предыдущую копию можно открыть из окна завершения.
 
 **Установка.** Скачай Setup или ZIP, открой `Project IV.exe` и укажи свою папку Xbox Series 1.0.2.1. В лаунчере есть русский и английский интерфейс, язык игры, клавиатура и мышь, геймпад, DualSense и необязательная генерация кадров.
 

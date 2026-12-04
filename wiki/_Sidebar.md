@@ -1,5 +1,7 @@
 - [Home](Home)
 - [Install and first launch](Install-and-first-launch)
 - [Settings and controls](Settings-and-controls)
+- [Troubleshooting](Troubleshooting)
 - [Performance and reports](Performance-and-reports)
+- [Build from source](Build-from-source)
 - [Русская инструкция](Русская-инструкция)
