@@ -1,0 +1,26 @@
+101 ICON "ProjectIV.ico"
+1 VERSIONINFO
+ FILEVERSION 0,6,3,12
+ PRODUCTVERSION 0,6,3,12
+ FILEOS 0x40004
+ FILETYPE 0x1
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "CompanyName", "NeoTeam / GenryTheFox\0"
+   VALUE "FileDescription", "Project IV Runtime\0"
+   VALUE "ProductName", "Project IV Prime\0"
+   VALUE "FileVersion", "0.6.3.12\0"
+   VALUE "ProductVersion", "0.6.3.12\0"
+   VALUE "InternalName", "Project IV Runtime\0"
+   VALUE "OriginalFilename", "vodka.exe\0"
+   VALUE "Comments", "IV30 based on VODKA 0.6.3, CNF Larp and VIctory. GPL-3.0-or-later.\0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x409, 1200
+ END
+END

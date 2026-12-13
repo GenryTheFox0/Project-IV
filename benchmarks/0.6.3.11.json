@@ -1,0 +1,2088 @@
+{
+  "build": "0.6.3.11",
+  "log_sha256": "7f3eee7d8f0a9ffd80824be8335d4c453c928ff9b3b338e36134db8a98c3fd38",
+  "exit": 0,
+  "errors": 0,
+  "render_pairs": [
+    [
+      "1920x1080",
+      "1920x1080"
+    ]
+  ],
+  "native_1080_fg_off_at_start": true,
+  "all_counted_foreground_frames": {
+    "windows": 164,
+    "frames": 11629,
+    "seconds": 494.502,
+    "fps": 23.52,
+    "within_33ms_pct": 11.73,
+    "over_50ms": 1777,
+    "max_ms": 167.567
+  },
+  "legacy_clean_windows": {
+    "windows": 54,
+    "frames": 5239,
+    "seconds": 218.384,
+    "fps": 23.99,
+    "within_33ms_pct": 11.51,
+    "over_50ms": 640,
+    "max_ms": 145.066
+  },
+  "legacy_all_valid_windows": {
+    "windows": 54,
+    "frames": 5239,
+    "seconds": 218.384,
+    "fps": 23.99,
+    "within_33ms_pct": 11.51,
+    "over_50ms": 640,
+    "max_ms": 145.066
+  },
+  "legacy_over_budget_windows": 14,
+  "geometry_mib_live_and_reference": [
+    [
+      735,
+      776
+    ],
+    [
+      801,
+      836
+    ],
+    [
+      869,
+      892
+    ],
+    [
+      868,
+      900
+    ],
+    [
+      787,
+      852
+    ],
+    [
+      774,
+      844
+    ],
+    [
+      782,
+      848
+    ],
+    [
+      783,
+      844
+    ],
+    [
+      875,
+      912
+    ],
+    [
+      779,
+      856
+    ],
+    [
+      817,
+      872
+    ],
+    [
+      816,
+      876
+    ],
+    [
+      784,
+      856
+    ],
+    [
+      803,
+      860
+    ],
+    [
+      795,
+      852
+    ],
+    [
+      840,
+      876
+    ],
+    [
+      840,
+      880
+    ],
+    [
+      845,
+      880
+    ],
+    [
+      852,
+      880
+    ],
+    [
+      904,
+      928
+    ],
+    [
+      902,
+      932
+    ],
+    [
+      890,
+      928
+    ],
+    [
+      894,
+      928
+    ]
+  ],
+  "counters": {
+    "sparse_refused": 0,
+    "released_early_mb": 3785,
+    "ahead_requests": 126
+  },
+  "worker_trials": [
+    {
+      "pairs": 6,
+      "deferred": true
+    },
+    {
+      "pairs": 6,
+      "deferred": true
+    },
+    {
+      "pairs": 5,
+      "deferred": true
+    },
+    {
+      "pairs": 5,
+      "deferred": true
+    },
+    {
+      "pairs": 5,
+      "deferred": true
+    },
+    {
+      "pairs": 6,
+      "deferred": true
+    },
+    {
+      "pairs": 6,
+      "deferred": true
+    },
+    {
+      "pairs": 4,
+      "deferred": true
+    },
+    {
+      "pairs": 6,
+      "deferred": true
+    }
+  ],
+  "frame_groups": [
+    {
+      "frames": 60,
+      "elapsed_us": 2205104,
+      "draws": 3669,
+      "within_33ms": 21,
+      "over_50ms": 4,
+      "max_us": 68112
+    },
+    {
+      "frames": 69,
+      "elapsed_us": 2403118,
+      "draws": 3507,
+      "within_33ms": 32,
+      "over_50ms": 1,
+      "max_us": 55040
+    },
+    {
+      "frames": 73,
+      "elapsed_us": 3484280,
+      "draws": 6167,
+      "within_33ms": 5,
+      "over_50ms": 24,
+      "max_us": 89570
+    },
+    {
+      "frames": 83,
+      "elapsed_us": 4003735,
+      "draws": 7374,
+      "within_33ms": 6,
+      "over_50ms": 34,
+      "max_us": 151214
+    },
+    {
+      "frames": 98,
+      "elapsed_us": 4088506,
+      "draws": 6062,
+      "within_33ms": 10,
+      "over_50ms": 15,
+      "max_us": 58684
+    },
+    {
+      "frames": 107,
+      "elapsed_us": 4103401,
+      "draws": 6061,
+      "within_33ms": 14,
+      "over_50ms": 5,
+      "max_us": 81513
+    },
+    {
+      "frames": 107,
+      "elapsed_us": 4046174,
+      "draws": 6716,
+      "within_33ms": 13,
+      "over_50ms": 0,
+      "max_us": 48614
+    },
+    {
+      "frames": 97,
+      "elapsed_us": 4030649,
+      "draws": 7167,
+      "within_33ms": 15,
+      "over_50ms": 7,
+      "max_us": 145066
+    },
+    {
+      "frames": 93,
+      "elapsed_us": 4062698,
+      "draws": 7534,
+      "within_33ms": 7,
+      "over_50ms": 13,
+      "max_us": 81021
+    },
+    {
+      "frames": 90,
+      "elapsed_us": 4058248,
+      "draws": 7982,
+      "within_33ms": 3,
+      "over_50ms": 10,
+      "max_us": 98838
+    },
+    {
+      "frames": 90,
+      "elapsed_us": 4003546,
+      "draws": 8211,
+      "within_33ms": 7,
+      "over_50ms": 19,
+      "max_us": 96437
+    },
+    {
+      "frames": 83,
+      "elapsed_us": 4066706,
+      "draws": 8548,
+      "within_33ms": 3,
+      "over_50ms": 25,
+      "max_us": 145475
+    },
+    {
+      "frames": 91,
+      "elapsed_us": 4116863,
+      "draws": 7296,
+      "within_33ms": 3,
+      "over_50ms": 21,
+      "max_us": 60078
+    },
+    {
+      "frames": 90,
+      "elapsed_us": 4081679,
+      "draws": 8470,
+      "within_33ms": 1,
+      "over_50ms": 17,
+      "max_us": 62784
+    },
+    {
+      "frames": 30,
+      "elapsed_us": 1360555,
+      "draws": 7861,
+      "within_33ms": 0,
+      "over_50ms": 1,
+      "max_us": 53682
+    },
+    {
+      "frames": 63,
+      "elapsed_us": 2904279,
+      "draws": 7750,
+      "within_33ms": 3,
+      "over_50ms": 19,
+      "max_us": 67546
+    },
+    {
+      "frames": 81,
+      "elapsed_us": 4093337,
+      "draws": 9083,
+      "within_33ms": 0,
+      "over_50ms": 39,
+      "max_us": 99689
+    },
+    {
+      "frames": 75,
+      "elapsed_us": 4072751,
+      "draws": 9274,
+      "within_33ms": 4,
+      "over_50ms": 43,
+      "max_us": 126597
+    },
+    {
+      "frames": 81,
+      "elapsed_us": 4021189,
+      "draws": 9551,
+      "within_33ms": 3,
+      "over_50ms": 32,
+      "max_us": 84154
+    },
+    {
+      "frames": 11,
+      "elapsed_us": 504020,
+      "draws": 9148,
+      "within_33ms": 0,
+      "over_50ms": 2,
+      "max_us": 54525
+    },
+    {
+      "frames": 5,
+      "elapsed_us": 173405,
+      "draws": 7274,
+      "within_33ms": 2,
+      "over_50ms": 0,
+      "max_us": 49817
+    },
+    {
+      "frames": 4,
+      "elapsed_us": 190123,
+      "draws": 9078,
+      "within_33ms": 0,
+      "over_50ms": 2,
+      "max_us": 56251
+    },
+    {
+      "frames": 49,
+      "elapsed_us": 2335210,
+      "draws": 8877,
+      "within_33ms": 3,
+      "over_50ms": 18,
+      "max_us": 68809
+    },
+    {
+      "frames": 74,
+      "elapsed_us": 4044480,
+      "draws": 8590,
+      "within_33ms": 1,
+      "over_50ms": 39,
+      "max_us": 137771
+    },
+    {
+      "frames": 87,
+      "elapsed_us": 3986170,
+      "draws": 7472,
+      "within_33ms": 3,
+      "over_50ms": 29,
+      "max_us": 65477
+    },
+    {
+      "frames": 100,
+      "elapsed_us": 4044181,
+      "draws": 8026,
+      "within_33ms": 9,
+      "over_50ms": 6,
+      "max_us": 69541
+    },
+    {
+      "frames": 103,
+      "elapsed_us": 4048386,
+      "draws": 7252,
+      "within_33ms": 9,
+      "over_50ms": 5,
+      "max_us": 90873
+    },
+    {
+      "frames": 97,
+      "elapsed_us": 3810795,
+      "draws": 5333,
+      "within_33ms": 23,
+      "over_50ms": 7,
+      "max_us": 116772
+    },
+    {
+      "frames": 78,
+      "elapsed_us": 3443626,
+      "draws": 6639,
+      "within_33ms": 9,
+      "over_50ms": 15,
+      "max_us": 94364
+    },
+    {
+      "frames": 93,
+      "elapsed_us": 4018114,
+      "draws": 7955,
+      "within_33ms": 4,
+      "over_50ms": 5,
+      "max_us": 77086
+    },
+    {
+      "frames": 88,
+      "elapsed_us": 4035983,
+      "draws": 7649,
+      "within_33ms": 2,
+      "over_50ms": 15,
+      "max_us": 72206
+    },
+    {
+      "frames": 94,
+      "elapsed_us": 3949963,
+      "draws": 5736,
+      "within_33ms": 5,
+      "over_50ms": 6,
+      "max_us": 88963
+    },
+    {
+      "frames": 97,
+      "elapsed_us": 4001935,
+      "draws": 6212,
+      "within_33ms": 6,
+      "over_50ms": 5,
+      "max_us": 78366
+    },
+    {
+      "frames": 72,
+      "elapsed_us": 2761613,
+      "draws": 6290,
+      "within_33ms": 19,
+      "over_50ms": 6,
+      "max_us": 79171
+    },
+    {
+      "frames": 5,
+      "elapsed_us": 155187,
+      "draws": 4956,
+      "within_33ms": 3,
+      "over_50ms": 0,
+      "max_us": 38811
+    },
+    {
+      "frames": 105,
+      "elapsed_us": 4038524,
+      "draws": 7424,
+      "within_33ms": 19,
+      "over_50ms": 4,
+      "max_us": 64015
+    },
+    {
+      "frames": 12,
+      "elapsed_us": 474489,
+      "draws": 7040,
+      "within_33ms": 2,
+      "over_50ms": 0,
+      "max_us": 46927
+    },
+    {
+      "frames": 7,
+      "elapsed_us": 252924,
+      "draws": 7483,
+      "within_33ms": 2,
+      "over_50ms": 1,
+      "max_us": 53305
+    },
+    {
+      "frames": 98,
+      "elapsed_us": 4117722,
+      "draws": 6525,
+      "within_33ms": 11,
+      "over_50ms": 21,
+      "max_us": 65717
+    },
+    {
+      "frames": 95,
+      "elapsed_us": 4026342,
+      "draws": 6486,
+      "within_33ms": 11,
+      "over_50ms": 19,
+      "max_us": 72268
+    },
+    {
+      "frames": 90,
+      "elapsed_us": 3857341,
+      "draws": 6095,
+      "within_33ms": 11,
+      "over_50ms": 19,
+      "max_us": 61846
+    },
+    {
+      "frames": 104,
+      "elapsed_us": 4011382,
+      "draws": 7422,
+      "within_33ms": 10,
+      "over_50ms": 4,
+      "max_us": 66784
+    },
+    {
+      "frames": 93,
+      "elapsed_us": 4055586,
+      "draws": 7588,
+      "within_33ms": 4,
+      "over_50ms": 15,
+      "max_us": 70408
+    },
+    {
+      "frames": 102,
+      "elapsed_us": 3950923,
+      "draws": 6660,
+      "within_33ms": 19,
+      "over_50ms": 10,
+      "max_us": 69038
+    },
+    {
+      "frames": 95,
+      "elapsed_us": 4004440,
+      "draws": 6338,
+      "within_33ms": 6,
+      "over_50ms": 11,
+      "max_us": 71966
+    },
+    {
+      "frames": 98,
+      "elapsed_us": 4019080,
+      "draws": 7524,
+      "within_33ms": 14,
+      "over_50ms": 8,
+      "max_us": 90178
+    },
+    {
+      "frames": 93,
+      "elapsed_us": 4036421,
+      "draws": 8136,
+      "within_33ms": 2,
+      "over_50ms": 10,
+      "max_us": 87381
+    },
+    {
+      "frames": 81,
+      "elapsed_us": 4004639,
+      "draws": 8182,
+      "within_33ms": 5,
+      "over_50ms": 25,
+      "max_us": 131328
+    },
+    {
+      "frames": 92,
+      "elapsed_us": 3942515,
+      "draws": 6822,
+      "within_33ms": 7,
+      "over_50ms": 10,
+      "max_us": 83228
+    },
+    {
+      "frames": 79,
+      "elapsed_us": 4037026,
+      "draws": 9026,
+      "within_33ms": 4,
+      "over_50ms": 26,
+      "max_us": 104033
+    },
+    {
+      "frames": 82,
+      "elapsed_us": 4010856,
+      "draws": 9576,
+      "within_33ms": 4,
+      "over_50ms": 31,
+      "max_us": 93656
+    },
+    {
+      "frames": 87,
+      "elapsed_us": 4061282,
+      "draws": 8152,
+      "within_33ms": 5,
+      "over_50ms": 26,
+      "max_us": 78950
+    },
+    {
+      "frames": 85,
+      "elapsed_us": 4127801,
+      "draws": 8493,
+      "within_33ms": 3,
+      "over_50ms": 30,
+      "max_us": 77773
+    },
+    {
+      "frames": 79,
+      "elapsed_us": 4023198,
+      "draws": 8208,
+      "within_33ms": 2,
+      "over_50ms": 23,
+      "max_us": 130780
+    },
+    {
+      "frames": 83,
+      "elapsed_us": 4010708,
+      "draws": 9567,
+      "within_33ms": 3,
+      "over_50ms": 29,
+      "max_us": 86777
+    },
+    {
+      "frames": 90,
+      "elapsed_us": 4107895,
+      "draws": 9056,
+      "within_33ms": 0,
+      "over_50ms": 10,
+      "max_us": 70567
+    },
+    {
+      "frames": 85,
+      "elapsed_us": 4102556,
+      "draws": 9060,
+      "within_33ms": 3,
+      "over_50ms": 33,
+      "max_us": 70329
+    },
+    {
+      "frames": 78,
+      "elapsed_us": 4037600,
+      "draws": 7765,
+      "within_33ms": 2,
+      "over_50ms": 43,
+      "max_us": 144553
+    },
+    {
+      "frames": 74,
+      "elapsed_us": 3968021,
+      "draws": 8760,
+      "within_33ms": 4,
+      "over_50ms": 41,
+      "max_us": 113210
+    },
+    {
+      "frames": 84,
+      "elapsed_us": 4026852,
+      "draws": 7927,
+      "within_33ms": 4,
+      "over_50ms": 16,
+      "max_us": 167567
+    },
+    {
+      "frames": 88,
+      "elapsed_us": 4050783,
+      "draws": 9073,
+      "within_33ms": 1,
+      "over_50ms": 12,
+      "max_us": 54345
+    },
+    {
+      "frames": 93,
+      "elapsed_us": 4058627,
+      "draws": 7367,
+      "within_33ms": 5,
+      "over_50ms": 6,
+      "max_us": 53462
+    },
+    {
+      "frames": 96,
+      "elapsed_us": 4023909,
+      "draws": 6056,
+      "within_33ms": 4,
+      "over_50ms": 11,
+      "max_us": 64479
+    },
+    {
+      "frames": 95,
+      "elapsed_us": 4006539,
+      "draws": 6285,
+      "within_33ms": 3,
+      "over_50ms": 7,
+      "max_us": 83006
+    },
+    {
+      "frames": 88,
+      "elapsed_us": 3403309,
+      "draws": 5480,
+      "within_33ms": 17,
+      "over_50ms": 8,
+      "max_us": 58685
+    },
+    {
+      "frames": 27,
+      "elapsed_us": 1127680,
+      "draws": 7759,
+      "within_33ms": 0,
+      "over_50ms": 2,
+      "max_us": 54239
+    },
+    {
+      "frames": 8,
+      "elapsed_us": 246674,
+      "draws": 7283,
+      "within_33ms": 3,
+      "over_50ms": 0,
+      "max_us": 36023
+    },
+    {
+      "frames": 84,
+      "elapsed_us": 3191432,
+      "draws": 7027,
+      "within_33ms": 8,
+      "over_50ms": 5,
+      "max_us": 73104
+    },
+    {
+      "frames": 103,
+      "elapsed_us": 4055051,
+      "draws": 7144,
+      "within_33ms": 19,
+      "over_50ms": 13,
+      "max_us": 75666
+    },
+    {
+      "frames": 94,
+      "elapsed_us": 4069048,
+      "draws": 8190,
+      "within_33ms": 6,
+      "over_50ms": 13,
+      "max_us": 76633
+    },
+    {
+      "frames": 97,
+      "elapsed_us": 4096470,
+      "draws": 7493,
+      "within_33ms": 5,
+      "over_50ms": 3,
+      "max_us": 53391
+    },
+    {
+      "frames": 82,
+      "elapsed_us": 4008730,
+      "draws": 9215,
+      "within_33ms": 5,
+      "over_50ms": 32,
+      "max_us": 72487
+    },
+    {
+      "frames": 71,
+      "elapsed_us": 3925442,
+      "draws": 8215,
+      "within_33ms": 2,
+      "over_50ms": 39,
+      "max_us": 156311
+    },
+    {
+      "frames": 92,
+      "elapsed_us": 3981120,
+      "draws": 5510,
+      "within_33ms": 12,
+      "over_50ms": 17,
+      "max_us": 58028
+    },
+    {
+      "frames": 105,
+      "elapsed_us": 3942031,
+      "draws": 3642,
+      "within_33ms": 19,
+      "over_50ms": 2,
+      "max_us": 50402
+    },
+    {
+      "frames": 104,
+      "elapsed_us": 3848281,
+      "draws": 4414,
+      "within_33ms": 24,
+      "over_50ms": 4,
+      "max_us": 57306
+    },
+    {
+      "frames": 101,
+      "elapsed_us": 3890946,
+      "draws": 4237,
+      "within_33ms": 12,
+      "over_50ms": 5,
+      "max_us": 69858
+    },
+    {
+      "frames": 116,
+      "elapsed_us": 4073048,
+      "draws": 3342,
+      "within_33ms": 35,
+      "over_50ms": 0,
+      "max_us": 47589
+    },
+    {
+      "frames": 112,
+      "elapsed_us": 3943379,
+      "draws": 3515,
+      "within_33ms": 36,
+      "over_50ms": 1,
+      "max_us": 91316
+    },
+    {
+      "frames": 124,
+      "elapsed_us": 4037235,
+      "draws": 3521,
+      "within_33ms": 79,
+      "over_50ms": 0,
+      "max_us": 40790
+    },
+    {
+      "frames": 124,
+      "elapsed_us": 4026981,
+      "draws": 3528,
+      "within_33ms": 78,
+      "over_50ms": 0,
+      "max_us": 42250
+    },
+    {
+      "frames": 107,
+      "elapsed_us": 3937570,
+      "draws": 4696,
+      "within_33ms": 42,
+      "over_50ms": 6,
+      "max_us": 91815
+    },
+    {
+      "frames": 76,
+      "elapsed_us": 4029227,
+      "draws": 10092,
+      "within_33ms": 3,
+      "over_50ms": 39,
+      "max_us": 107020
+    },
+    {
+      "frames": 78,
+      "elapsed_us": 3993114,
+      "draws": 10241,
+      "within_33ms": 2,
+      "over_50ms": 41,
+      "max_us": 92547
+    },
+    {
+      "frames": 72,
+      "elapsed_us": 3332379,
+      "draws": 8335,
+      "within_33ms": 2,
+      "over_50ms": 19,
+      "max_us": 76396
+    },
+    {
+      "frames": 5,
+      "elapsed_us": 153131,
+      "draws": 5219,
+      "within_33ms": 3,
+      "over_50ms": 0,
+      "max_us": 40036
+    },
+    {
+      "frames": 96,
+      "elapsed_us": 3457612,
+      "draws": 4257,
+      "within_33ms": 40,
+      "over_50ms": 6,
+      "max_us": 64675
+    },
+    {
+      "frames": 63,
+      "elapsed_us": 2373732,
+      "draws": 5403,
+      "within_33ms": 29,
+      "over_50ms": 6,
+      "max_us": 82473
+    },
+    {
+      "frames": 82,
+      "elapsed_us": 3539785,
+      "draws": 7405,
+      "within_33ms": 7,
+      "over_50ms": 13,
+      "max_us": 94243
+    },
+    {
+      "frames": 6,
+      "elapsed_us": 222606,
+      "draws": 7223,
+      "within_33ms": 2,
+      "over_50ms": 1,
+      "max_us": 56524
+    },
+    {
+      "frames": 105,
+      "elapsed_us": 4090137,
+      "draws": 7823,
+      "within_33ms": 12,
+      "over_50ms": 6,
+      "max_us": 52533
+    },
+    {
+      "frames": 72,
+      "elapsed_us": 2708403,
+      "draws": 6190,
+      "within_33ms": 17,
+      "over_50ms": 3,
+      "max_us": 54937
+    },
+    {
+      "frames": 25,
+      "elapsed_us": 774395,
+      "draws": 6268,
+      "within_33ms": 20,
+      "over_50ms": 0,
+      "max_us": 42487
+    },
+    {
+      "frames": 90,
+      "elapsed_us": 3074751,
+      "draws": 6457,
+      "within_33ms": 44,
+      "over_50ms": 1,
+      "max_us": 54182
+    },
+    {
+      "frames": 108,
+      "elapsed_us": 3988820,
+      "draws": 6310,
+      "within_33ms": 24,
+      "over_50ms": 3,
+      "max_us": 58219
+    },
+    {
+      "frames": 108,
+      "elapsed_us": 4045544,
+      "draws": 6244,
+      "within_33ms": 22,
+      "over_50ms": 2,
+      "max_us": 52109
+    },
+    {
+      "frames": 114,
+      "elapsed_us": 4075698,
+      "draws": 6207,
+      "within_33ms": 21,
+      "over_50ms": 1,
+      "max_us": 52878
+    },
+    {
+      "frames": 112,
+      "elapsed_us": 4046945,
+      "draws": 6214,
+      "within_33ms": 11,
+      "over_50ms": 1,
+      "max_us": 52726
+    },
+    {
+      "frames": 111,
+      "elapsed_us": 4075515,
+      "draws": 6223,
+      "within_33ms": 14,
+      "over_50ms": 0,
+      "max_us": 43148
+    },
+    {
+      "frames": 112,
+      "elapsed_us": 4104518,
+      "draws": 6212,
+      "within_33ms": 17,
+      "over_50ms": 1,
+      "max_us": 72181
+    },
+    {
+      "frames": 100,
+      "elapsed_us": 3798322,
+      "draws": 5719,
+      "within_33ms": 12,
+      "over_50ms": 5,
+      "max_us": 79551
+    },
+    {
+      "frames": 90,
+      "elapsed_us": 3814028,
+      "draws": 4723,
+      "within_33ms": 17,
+      "over_50ms": 15,
+      "max_us": 97817
+    },
+    {
+      "frames": 15,
+      "elapsed_us": 637289,
+      "draws": 3995,
+      "within_33ms": 0,
+      "over_50ms": 2,
+      "max_us": 60533
+    },
+    {
+      "frames": 35,
+      "elapsed_us": 1210482,
+      "draws": 4020,
+      "within_33ms": 10,
+      "over_50ms": 0,
+      "max_us": 48242
+    },
+    {
+      "frames": 94,
+      "elapsed_us": 3478609,
+      "draws": 4575,
+      "within_33ms": 15,
+      "over_50ms": 3,
+      "max_us": 55042
+    },
+    {
+      "frames": 96,
+      "elapsed_us": 4013268,
+      "draws": 8583,
+      "within_33ms": 9,
+      "over_50ms": 8,
+      "max_us": 62337
+    },
+    {
+      "frames": 103,
+      "elapsed_us": 3981771,
+      "draws": 5742,
+      "within_33ms": 13,
+      "over_50ms": 5,
+      "max_us": 63097
+    },
+    {
+      "frames": 95,
+      "elapsed_us": 4005583,
+      "draws": 5653,
+      "within_33ms": 8,
+      "over_50ms": 12,
+      "max_us": 77438
+    },
+    {
+      "frames": 95,
+      "elapsed_us": 4040845,
+      "draws": 6742,
+      "within_33ms": 8,
+      "over_50ms": 14,
+      "max_us": 73892
+    },
+    {
+      "frames": 81,
+      "elapsed_us": 4077718,
+      "draws": 7550,
+      "within_33ms": 3,
+      "over_50ms": 41,
+      "max_us": 74363
+    },
+    {
+      "frames": 87,
+      "elapsed_us": 3979747,
+      "draws": 5455,
+      "within_33ms": 1,
+      "over_50ms": 15,
+      "max_us": 77936
+    },
+    {
+      "frames": 96,
+      "elapsed_us": 4110754,
+      "draws": 4196,
+      "within_33ms": 3,
+      "over_50ms": 8,
+      "max_us": 60830
+    },
+    {
+      "frames": 18,
+      "elapsed_us": 679253,
+      "draws": 3321,
+      "within_33ms": 1,
+      "over_50ms": 0,
+      "max_us": 44719
+    },
+    {
+      "frames": 34,
+      "elapsed_us": 1405866,
+      "draws": 4049,
+      "within_33ms": 7,
+      "over_50ms": 4,
+      "max_us": 97943
+    },
+    {
+      "frames": 73,
+      "elapsed_us": 3073565,
+      "draws": 4114,
+      "within_33ms": 0,
+      "over_50ms": 1,
+      "max_us": 56266
+    },
+    {
+      "frames": 95,
+      "elapsed_us": 3762800,
+      "draws": 3575,
+      "within_33ms": 4,
+      "over_50ms": 1,
+      "max_us": 57319
+    },
+    {
+      "frames": 56,
+      "elapsed_us": 2070435,
+      "draws": 3047,
+      "within_33ms": 8,
+      "over_50ms": 0,
+      "max_us": 43629
+    },
+    {
+      "frames": 32,
+      "elapsed_us": 1231804,
+      "draws": 3542,
+      "within_33ms": 5,
+      "over_50ms": 2,
+      "max_us": 53406
+    },
+    {
+      "frames": 21,
+      "elapsed_us": 909167,
+      "draws": 3920,
+      "within_33ms": 2,
+      "over_50ms": 3,
+      "max_us": 74839
+    },
+    {
+      "frames": 42,
+      "elapsed_us": 1493174,
+      "draws": 3653,
+      "within_33ms": 13,
+      "over_50ms": 1,
+      "max_us": 50234
+    },
+    {
+      "frames": 33,
+      "elapsed_us": 1248036,
+      "draws": 3554,
+      "within_33ms": 10,
+      "over_50ms": 4,
+      "max_us": 57317
+    },
+    {
+      "frames": 45,
+      "elapsed_us": 1993898,
+      "draws": 4875,
+      "within_33ms": 2,
+      "over_50ms": 4,
+      "max_us": 133055
+    },
+    {
+      "frames": 63,
+      "elapsed_us": 3047898,
+      "draws": 4972,
+      "within_33ms": 2,
+      "over_50ms": 17,
+      "max_us": 84199
+    },
+    {
+      "frames": 91,
+      "elapsed_us": 4012693,
+      "draws": 5734,
+      "within_33ms": 1,
+      "over_50ms": 7,
+      "max_us": 73576
+    },
+    {
+      "frames": 90,
+      "elapsed_us": 3478749,
+      "draws": 4165,
+      "within_33ms": 11,
+      "over_50ms": 3,
+      "max_us": 55899
+    },
+    {
+      "frames": 14,
+      "elapsed_us": 622644,
+      "draws": 4128,
+      "within_33ms": 1,
+      "over_50ms": 4,
+      "max_us": 74774
+    },
+    {
+      "frames": 31,
+      "elapsed_us": 1479415,
+      "draws": 5000,
+      "within_33ms": 3,
+      "over_50ms": 7,
+      "max_us": 112423
+    },
+    {
+      "frames": 73,
+      "elapsed_us": 2970158,
+      "draws": 4496,
+      "within_33ms": 8,
+      "over_50ms": 7,
+      "max_us": 69609
+    },
+    {
+      "frames": 22,
+      "elapsed_us": 1019498,
+      "draws": 4460,
+      "within_33ms": 1,
+      "over_50ms": 6,
+      "max_us": 67398
+    },
+    {
+      "frames": 5,
+      "elapsed_us": 283038,
+      "draws": 5005,
+      "within_33ms": 1,
+      "over_50ms": 3,
+      "max_us": 86594
+    },
+    {
+      "frames": 18,
+      "elapsed_us": 850882,
+      "draws": 4032,
+      "within_33ms": 3,
+      "over_50ms": 6,
+      "max_us": 97510
+    },
+    {
+      "frames": 66,
+      "elapsed_us": 3031945,
+      "draws": 5421,
+      "within_33ms": 5,
+      "over_50ms": 15,
+      "max_us": 93750
+    },
+    {
+      "frames": 65,
+      "elapsed_us": 2818607,
+      "draws": 4605,
+      "within_33ms": 7,
+      "over_50ms": 13,
+      "max_us": 76366
+    },
+    {
+      "frames": 23,
+      "elapsed_us": 950297,
+      "draws": 3563,
+      "within_33ms": 1,
+      "over_50ms": 1,
+      "max_us": 67329
+    },
+    {
+      "frames": 20,
+      "elapsed_us": 921049,
+      "draws": 4497,
+      "within_33ms": 1,
+      "over_50ms": 5,
+      "max_us": 91615
+    },
+    {
+      "frames": 72,
+      "elapsed_us": 2958549,
+      "draws": 3580,
+      "within_33ms": 7,
+      "over_50ms": 12,
+      "max_us": 66833
+    },
+    {
+      "frames": 32,
+      "elapsed_us": 1262872,
+      "draws": 3537,
+      "within_33ms": 6,
+      "over_50ms": 5,
+      "max_us": 75414
+    },
+    {
+      "frames": 55,
+      "elapsed_us": 2785774,
+      "draws": 5332,
+      "within_33ms": 2,
+      "over_50ms": 19,
+      "max_us": 163199
+    },
+    {
+      "frames": 92,
+      "elapsed_us": 3976659,
+      "draws": 4333,
+      "within_33ms": 1,
+      "over_50ms": 8,
+      "max_us": 60079
+    },
+    {
+      "frames": 18,
+      "elapsed_us": 786496,
+      "draws": 3554,
+      "within_33ms": 0,
+      "over_50ms": 1,
+      "max_us": 72608
+    },
+    {
+      "frames": 27,
+      "elapsed_us": 1446690,
+      "draws": 4014,
+      "within_33ms": 0,
+      "over_50ms": 9,
+      "max_us": 137545
+    },
+    {
+      "frames": 92,
+      "elapsed_us": 4152298,
+      "draws": 5798,
+      "within_33ms": 3,
+      "over_50ms": 16,
+      "max_us": 76896
+    },
+    {
+      "frames": 81,
+      "elapsed_us": 3880416,
+      "draws": 4861,
+      "within_33ms": 2,
+      "over_50ms": 17,
+      "max_us": 111925
+    },
+    {
+      "frames": 89,
+      "elapsed_us": 4061007,
+      "draws": 5669,
+      "within_33ms": 1,
+      "over_50ms": 17,
+      "max_us": 56768
+    },
+    {
+      "frames": 91,
+      "elapsed_us": 3961629,
+      "draws": 5104,
+      "within_33ms": 1,
+      "over_50ms": 9,
+      "max_us": 91944
+    },
+    {
+      "frames": 98,
+      "elapsed_us": 4076293,
+      "draws": 4743,
+      "within_33ms": 1,
+      "over_50ms": 2,
+      "max_us": 54995
+    },
+    {
+      "frames": 98,
+      "elapsed_us": 4066709,
+      "draws": 5040,
+      "within_33ms": 1,
+      "over_50ms": 2,
+      "max_us": 50550
+    },
+    {
+      "frames": 99,
+      "elapsed_us": 4079215,
+      "draws": 4697,
+      "within_33ms": 3,
+      "over_50ms": 2,
+      "max_us": 53496
+    },
+    {
+      "frames": 45,
+      "elapsed_us": 1761304,
+      "draws": 3714,
+      "within_33ms": 6,
+      "over_50ms": 3,
+      "max_us": 55813
+    },
+    {
+      "frames": 1,
+      "elapsed_us": 35181,
+      "draws": 3861,
+      "within_33ms": 0,
+      "over_50ms": 0,
+      "max_us": 35181
+    },
+    {
+      "frames": 6,
+      "elapsed_us": 248555,
+      "draws": 3548,
+      "within_33ms": 2,
+      "over_50ms": 1,
+      "max_us": 61089
+    },
+    {
+      "frames": 4,
+      "elapsed_us": 224580,
+      "draws": 4752,
+      "within_33ms": 0,
+      "over_50ms": 3,
+      "max_us": 76394
+    },
+    {
+      "frames": 31,
+      "elapsed_us": 1471274,
+      "draws": 4165,
+      "within_33ms": 1,
+      "over_50ms": 8,
+      "max_us": 97432
+    },
+    {
+      "frames": 83,
+      "elapsed_us": 3789693,
+      "draws": 4996,
+      "within_33ms": 3,
+      "over_50ms": 22,
+      "max_us": 83467
+    },
+    {
+      "frames": 52,
+      "elapsed_us": 2135511,
+      "draws": 3732,
+      "within_33ms": 5,
+      "over_50ms": 4,
+      "max_us": 66495
+    },
+    {
+      "frames": 6,
+      "elapsed_us": 242131,
+      "draws": 3559,
+      "within_33ms": 1,
+      "over_50ms": 0,
+      "max_us": 49845
+    },
+    {
+      "frames": 2,
+      "elapsed_us": 77075,
+      "draws": 3186,
+      "within_33ms": 0,
+      "over_50ms": 0,
+      "max_us": 41694
+    },
+    {
+      "frames": 63,
+      "elapsed_us": 2634766,
+      "draws": 4974,
+      "within_33ms": 9,
+      "over_50ms": 6,
+      "max_us": 79746
+    },
+    {
+      "frames": 82,
+      "elapsed_us": 3915929,
+      "draws": 6742,
+      "within_33ms": 1,
+      "over_50ms": 24,
+      "max_us": 74086
+    },
+    {
+      "frames": 83,
+      "elapsed_us": 4014591,
+      "draws": 5955,
+      "within_33ms": 0,
+      "over_50ms": 26,
+      "max_us": 74329
+    },
+    {
+      "frames": 39,
+      "elapsed_us": 1974069,
+      "draws": 4018,
+      "within_33ms": 1,
+      "over_50ms": 17,
+      "max_us": 92263
+    },
+    {
+      "frames": 9,
+      "elapsed_us": 526279,
+      "draws": 5031,
+      "within_33ms": 0,
+      "over_50ms": 6,
+      "max_us": 89594
+    },
+    {
+      "frames": 12,
+      "elapsed_us": 536164,
+      "draws": 4086,
+      "within_33ms": 0,
+      "over_50ms": 3,
+      "max_us": 56533
+    },
+    {
+      "frames": 15,
+      "elapsed_us": 870096,
+      "draws": 5105,
+      "within_33ms": 1,
+      "over_50ms": 10,
+      "max_us": 99610
+    }
+  ],
+  "legacy_windows": [
+    {
+      "frames": 98,
+      "draws": 6062,
+      "within_33ms": 10,
+      "over_50ms": 15,
+      "max_us": 58684,
+      "pacing_us": 0,
+      "vram_mib": 6268,
+      "budget_mib": 6853,
+      "elapsed_us": 4088444
+    },
+    {
+      "frames": 107,
+      "draws": 6716,
+      "within_33ms": 13,
+      "over_50ms": 0,
+      "max_us": 48614,
+      "pacing_us": 0,
+      "vram_mib": 6282,
+      "budget_mib": 6828,
+      "elapsed_us": 4046899
+    },
+    {
+      "frames": 97,
+      "draws": 7167,
+      "within_33ms": 15,
+      "over_50ms": 7,
+      "max_us": 145066,
+      "pacing_us": 0,
+      "vram_mib": 6299,
+      "budget_mib": 6853,
+      "elapsed_us": 4029913
+    },
+    {
+      "frames": 93,
+      "draws": 7534,
+      "within_33ms": 7,
+      "over_50ms": 13,
+      "max_us": 81021,
+      "pacing_us": 0,
+      "vram_mib": 6302,
+      "budget_mib": 6860,
+      "elapsed_us": 4062910
+    },
+    {
+      "frames": 90,
+      "draws": 8211,
+      "within_33ms": 7,
+      "over_50ms": 19,
+      "max_us": 96437,
+      "pacing_us": 0,
+      "vram_mib": 6398,
+      "budget_mib": 6817,
+      "elapsed_us": 4003559
+    },
+    {
+      "frames": 91,
+      "draws": 7296,
+      "within_33ms": 3,
+      "over_50ms": 21,
+      "max_us": 60078,
+      "pacing_us": 0,
+      "vram_mib": 6563,
+      "budget_mib": 6826,
+      "elapsed_us": 4117647
+    },
+    {
+      "frames": 90,
+      "draws": 8470,
+      "within_33ms": 1,
+      "over_50ms": 17,
+      "max_us": 62784,
+      "pacing_us": 0,
+      "vram_mib": 6537,
+      "budget_mib": 6826,
+      "elapsed_us": 4081633
+    },
+    {
+      "frames": 81,
+      "draws": 9083,
+      "within_33ms": 0,
+      "over_50ms": 39,
+      "max_us": 99689,
+      "pacing_us": 0,
+      "vram_mib": 6460,
+      "budget_mib": 6793,
+      "elapsed_us": 4092976
+    },
+    {
+      "frames": 75,
+      "draws": 9274,
+      "within_33ms": 4,
+      "over_50ms": 43,
+      "max_us": 126597,
+      "pacing_us": 0,
+      "vram_mib": 6489,
+      "budget_mib": 6793,
+      "elapsed_us": 4071661
+    },
+    {
+      "frames": 81,
+      "draws": 9551,
+      "within_33ms": 3,
+      "over_50ms": 32,
+      "max_us": 84154,
+      "pacing_us": 0,
+      "vram_mib": 6504,
+      "budget_mib": 6793,
+      "elapsed_us": 4021847
+    },
+    {
+      "frames": 87,
+      "draws": 7472,
+      "within_33ms": 3,
+      "over_50ms": 29,
+      "max_us": 65477,
+      "pacing_us": 0,
+      "vram_mib": 6388,
+      "budget_mib": 6785,
+      "elapsed_us": 3985341
+    },
+    {
+      "frames": 100,
+      "draws": 8026,
+      "within_33ms": 9,
+      "over_50ms": 6,
+      "max_us": 69541,
+      "pacing_us": 0,
+      "vram_mib": 6384,
+      "budget_mib": 6772,
+      "elapsed_us": 4043672
+    },
+    {
+      "frames": 88,
+      "draws": 7649,
+      "within_33ms": 2,
+      "over_50ms": 15,
+      "max_us": 72206,
+      "pacing_us": 0,
+      "vram_mib": 6559,
+      "budget_mib": 6842,
+      "elapsed_us": 4036697
+    },
+    {
+      "frames": 97,
+      "draws": 6212,
+      "within_33ms": 6,
+      "over_50ms": 5,
+      "max_us": 78366,
+      "pacing_us": 0,
+      "vram_mib": 6563,
+      "budget_mib": 6829,
+      "elapsed_us": 4001650
+    },
+    {
+      "frames": 105,
+      "draws": 7424,
+      "within_33ms": 19,
+      "over_50ms": 4,
+      "max_us": 64015,
+      "pacing_us": 0,
+      "vram_mib": 6583,
+      "budget_mib": 6791,
+      "elapsed_us": 4038462
+    },
+    {
+      "frames": 98,
+      "draws": 6525,
+      "within_33ms": 11,
+      "over_50ms": 21,
+      "max_us": 65717,
+      "pacing_us": 0,
+      "vram_mib": 6582,
+      "budget_mib": 6826,
+      "elapsed_us": 4117647
+    },
+    {
+      "frames": 95,
+      "draws": 6486,
+      "within_33ms": 11,
+      "over_50ms": 19,
+      "max_us": 72268,
+      "pacing_us": 0,
+      "vram_mib": 6599,
+      "budget_mib": 6826,
+      "elapsed_us": 4027130
+    },
+    {
+      "frames": 104,
+      "draws": 7422,
+      "within_33ms": 10,
+      "over_50ms": 4,
+      "max_us": 66784,
+      "pacing_us": 0,
+      "vram_mib": 6619,
+      "budget_mib": 6851,
+      "elapsed_us": 4010798
+    },
+    {
+      "frames": 93,
+      "draws": 7588,
+      "within_33ms": 4,
+      "over_50ms": 15,
+      "max_us": 70408,
+      "pacing_us": 0,
+      "vram_mib": 6634,
+      "budget_mib": 6826,
+      "elapsed_us": 4055822
+    },
+    {
+      "frames": 102,
+      "draws": 6660,
+      "within_33ms": 19,
+      "over_50ms": 10,
+      "max_us": 69038,
+      "pacing_us": 0,
+      "vram_mib": 6636,
+      "budget_mib": 6826,
+      "elapsed_us": 3950426
+    },
+    {
+      "frames": 92,
+      "draws": 6822,
+      "within_33ms": 7,
+      "over_50ms": 10,
+      "max_us": 83228,
+      "pacing_us": 0,
+      "vram_mib": 6497,
+      "budget_mib": 6826,
+      "elapsed_us": 3941731
+    },
+    {
+      "frames": 87,
+      "draws": 8152,
+      "within_33ms": 5,
+      "over_50ms": 26,
+      "max_us": 78950,
+      "pacing_us": 0,
+      "vram_mib": 6751,
+      "budget_mib": 6826,
+      "elapsed_us": 4061625
+    },
+    {
+      "frames": 85,
+      "draws": 8493,
+      "within_33ms": 3,
+      "over_50ms": 30,
+      "max_us": 77773,
+      "pacing_us": 0,
+      "vram_mib": 6766,
+      "budget_mib": 6826,
+      "elapsed_us": 4128218
+    },
+    {
+      "frames": 90,
+      "draws": 9056,
+      "within_33ms": 0,
+      "over_50ms": 10,
+      "max_us": 70567,
+      "pacing_us": 0,
+      "vram_mib": 6764,
+      "budget_mib": 6851,
+      "elapsed_us": 4107713
+    },
+    {
+      "frames": 85,
+      "draws": 9060,
+      "within_33ms": 3,
+      "over_50ms": 33,
+      "max_us": 70329,
+      "pacing_us": 0,
+      "vram_mib": 6764,
+      "budget_mib": 6876,
+      "elapsed_us": 4102317
+    },
+    {
+      "frames": 88,
+      "draws": 9073,
+      "within_33ms": 1,
+      "over_50ms": 12,
+      "max_us": 54345,
+      "pacing_us": 0,
+      "vram_mib": 6760,
+      "budget_mib": 6817,
+      "elapsed_us": 4051565
+    },
+    {
+      "frames": 93,
+      "draws": 7367,
+      "within_33ms": 5,
+      "over_50ms": 6,
+      "max_us": 53462,
+      "pacing_us": 0,
+      "vram_mib": 6824,
+      "budget_mib": 6817,
+      "elapsed_us": 4059363
+    },
+    {
+      "frames": 94,
+      "draws": 8190,
+      "within_33ms": 6,
+      "over_50ms": 13,
+      "max_us": 76633,
+      "pacing_us": 0,
+      "vram_mib": 6712,
+      "budget_mib": 6783,
+      "elapsed_us": 4069264
+    },
+    {
+      "frames": 97,
+      "draws": 7493,
+      "within_33ms": 5,
+      "over_50ms": 3,
+      "max_us": 53391,
+      "pacing_us": 0,
+      "vram_mib": 6672,
+      "budget_mib": 6775,
+      "elapsed_us": 4096284
+    },
+    {
+      "frames": 82,
+      "draws": 9215,
+      "within_33ms": 5,
+      "over_50ms": 32,
+      "max_us": 72487,
+      "pacing_us": 0,
+      "vram_mib": 6688,
+      "budget_mib": 6783,
+      "elapsed_us": 4007820
+    },
+    {
+      "frames": 105,
+      "draws": 3642,
+      "within_33ms": 19,
+      "over_50ms": 2,
+      "max_us": 50402,
+      "pacing_us": 0,
+      "vram_mib": 6714,
+      "budget_mib": 6783,
+      "elapsed_us": 3941441
+    },
+    {
+      "frames": 116,
+      "draws": 3342,
+      "within_33ms": 35,
+      "over_50ms": 0,
+      "max_us": 47589,
+      "pacing_us": 0,
+      "vram_mib": 6666,
+      "budget_mib": 6783,
+      "elapsed_us": 4073034
+    },
+    {
+      "frames": 112,
+      "draws": 3515,
+      "within_33ms": 36,
+      "over_50ms": 1,
+      "max_us": 91316,
+      "pacing_us": 0,
+      "vram_mib": 6665,
+      "budget_mib": 6808,
+      "elapsed_us": 3943662
+    },
+    {
+      "frames": 124,
+      "draws": 3521,
+      "within_33ms": 79,
+      "over_50ms": 0,
+      "max_us": 40790,
+      "pacing_us": 0,
+      "vram_mib": 6666,
+      "budget_mib": 6791,
+      "elapsed_us": 4037773
+    },
+    {
+      "frames": 124,
+      "draws": 3528,
+      "within_33ms": 78,
+      "over_50ms": 0,
+      "max_us": 42250,
+      "pacing_us": 0,
+      "vram_mib": 6665,
+      "budget_mib": 6808,
+      "elapsed_us": 4027282
+    },
+    {
+      "frames": 105,
+      "draws": 7823,
+      "within_33ms": 12,
+      "over_50ms": 6,
+      "max_us": 52533,
+      "pacing_us": 0,
+      "vram_mib": 6736,
+      "budget_mib": 6772,
+      "elapsed_us": 4090378
+    },
+    {
+      "frames": 108,
+      "draws": 6310,
+      "within_33ms": 24,
+      "over_50ms": 3,
+      "max_us": 58219,
+      "pacing_us": 0,
+      "vram_mib": 6734,
+      "budget_mib": 6812,
+      "elapsed_us": 3988183
+    },
+    {
+      "frames": 108,
+      "draws": 6244,
+      "within_33ms": 22,
+      "over_50ms": 2,
+      "max_us": 52109,
+      "pacing_us": 0,
+      "vram_mib": 6734,
+      "budget_mib": 6868,
+      "elapsed_us": 4044944
+    },
+    {
+      "frames": 114,
+      "draws": 6207,
+      "within_33ms": 21,
+      "over_50ms": 1,
+      "max_us": 52878,
+      "pacing_us": 0,
+      "vram_mib": 6734,
+      "budget_mib": 6868,
+      "elapsed_us": 4075795
+    },
+    {
+      "frames": 112,
+      "draws": 6214,
+      "within_33ms": 11,
+      "over_50ms": 1,
+      "max_us": 52726,
+      "pacing_us": 0,
+      "vram_mib": 6734,
+      "budget_mib": 6843,
+      "elapsed_us": 4046243
+    },
+    {
+      "frames": 111,
+      "draws": 6223,
+      "within_33ms": 14,
+      "over_50ms": 0,
+      "max_us": 43148,
+      "pacing_us": 0,
+      "vram_mib": 6734,
+      "budget_mib": 6834,
+      "elapsed_us": 4074890
+    },
+    {
+      "frames": 112,
+      "draws": 6212,
+      "within_33ms": 17,
+      "over_50ms": 1,
+      "max_us": 72181,
+      "pacing_us": 0,
+      "vram_mib": 6734,
+      "budget_mib": 6729,
+      "elapsed_us": 4104067
+    },
+    {
+      "frames": 96,
+      "draws": 8583,
+      "within_33ms": 9,
+      "over_50ms": 8,
+      "max_us": 62337,
+      "pacing_us": 0,
+      "vram_mib": 6900,
+      "budget_mib": 6785,
+      "elapsed_us": 4013378
+    },
+    {
+      "frames": 103,
+      "draws": 5742,
+      "within_33ms": 13,
+      "over_50ms": 5,
+      "max_us": 63097,
+      "pacing_us": 0,
+      "vram_mib": 6882,
+      "budget_mib": 6785,
+      "elapsed_us": 3981446
+    },
+    {
+      "frames": 87,
+      "draws": 5455,
+      "within_33ms": 1,
+      "over_50ms": 15,
+      "max_us": 77936,
+      "pacing_us": 0,
+      "vram_mib": 7015,
+      "budget_mib": 6817,
+      "elapsed_us": 3979872
+    },
+    {
+      "frames": 96,
+      "draws": 4196,
+      "within_33ms": 3,
+      "over_50ms": 8,
+      "max_us": 60830,
+      "pacing_us": 0,
+      "vram_mib": 7048,
+      "budget_mib": 6817,
+      "elapsed_us": 4111349
+    },
+    {
+      "frames": 91,
+      "draws": 5734,
+      "within_33ms": 1,
+      "over_50ms": 7,
+      "max_us": 73576,
+      "pacing_us": 0,
+      "vram_mib": 7179,
+      "budget_mib": 6868,
+      "elapsed_us": 4012346
+    },
+    {
+      "frames": 92,
+      "draws": 4333,
+      "within_33ms": 1,
+      "over_50ms": 8,
+      "max_us": 60079,
+      "pacing_us": 0,
+      "vram_mib": 7091,
+      "budget_mib": 6826,
+      "elapsed_us": 3977518
+    },
+    {
+      "frames": 92,
+      "draws": 5798,
+      "within_33ms": 3,
+      "over_50ms": 16,
+      "max_us": 76896,
+      "pacing_us": 0,
+      "vram_mib": 7254,
+      "budget_mib": 6826,
+      "elapsed_us": 4151625
+    },
+    {
+      "frames": 89,
+      "draws": 5669,
+      "within_33ms": 1,
+      "over_50ms": 17,
+      "max_us": 56768,
+      "pacing_us": 0,
+      "vram_mib": 7205,
+      "budget_mib": 6826,
+      "elapsed_us": 4060219
+    },
+    {
+      "frames": 98,
+      "draws": 4743,
+      "within_33ms": 1,
+      "over_50ms": 2,
+      "max_us": 54995,
+      "pacing_us": 0,
+      "vram_mib": 7247,
+      "budget_mib": 6876,
+      "elapsed_us": 4076539
+    },
+    {
+      "frames": 98,
+      "draws": 5040,
+      "within_33ms": 1,
+      "over_50ms": 2,
+      "max_us": 50550,
+      "pacing_us": 0,
+      "vram_mib": 7246,
+      "budget_mib": 6876,
+      "elapsed_us": 4066390
+    },
+    {
+      "frames": 99,
+      "draws": 4697,
+      "within_33ms": 3,
+      "over_50ms": 2,
+      "max_us": 53496,
+      "pacing_us": 0,
+      "vram_mib": 7278,
+      "budget_mib": 6851,
+      "elapsed_us": 4079110
+    },
+    {
+      "frames": 82,
+      "draws": 6742,
+      "within_33ms": 1,
+      "over_50ms": 24,
+      "max_us": 74086,
+      "pacing_us": 0,
+      "vram_mib": 7291,
+      "budget_mib": 6826,
+      "elapsed_us": 3915950
+    }
+  ]
+}

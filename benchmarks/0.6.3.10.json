@@ -1,0 +1,134 @@
+{
+  "build": "0.6.3.10",
+  "log_sha256": "0a68ae7b6549966821f81c5eddcec6b00e0ffebf5f656879ea5aea09dd880886",
+  "exit": 0,
+  "errors": 0,
+  "render_pairs": [
+    [
+      "1920x1080",
+      "1920x1080"
+    ]
+  ],
+  "native_1080_fg_off_at_start": true,
+  "all_counted_foreground_frames": null,
+  "legacy_clean_windows": {
+    "windows": 5,
+    "frames": 501,
+    "seconds": 20.295,
+    "fps": 24.69,
+    "within_33ms_pct": 12.18,
+    "over_50ms": 28,
+    "max_ms": 192.34
+  },
+  "legacy_all_valid_windows": {
+    "windows": 6,
+    "frames": 563,
+    "seconds": 24.295,
+    "fps": 23.17,
+    "within_33ms_pct": 10.83,
+    "over_50ms": 85,
+    "max_ms": 192.34
+  },
+  "legacy_over_budget_windows": 0,
+  "geometry_mib_live_and_reference": [
+    [
+      796,
+      808
+    ],
+    [
+      662,
+      736
+    ],
+    [
+      659,
+      716
+    ],
+    [
+      669,
+      704
+    ],
+    [
+      706,
+      728
+    ],
+    [
+      742,
+      764
+    ]
+  ],
+  "counters": {
+    "sparse_refused": 0,
+    "released_early_mb": 0,
+    "ahead_requests": 0
+  },
+  "worker_trials": [],
+  "frame_groups": [],
+  "legacy_windows": [
+    {
+      "frames": 62,
+      "draws": 5203,
+      "within_33ms": 0,
+      "over_50ms": 57,
+      "max_us": 67299,
+      "pacing_us": 43746,
+      "vram_mib": 6018,
+      "budget_mib": 6742,
+      "elapsed_us": 4000000
+    },
+    {
+      "frames": 96,
+      "draws": 6548,
+      "within_33ms": 2,
+      "over_50ms": 3,
+      "max_us": 89998,
+      "pacing_us": 0,
+      "vram_mib": 6253,
+      "budget_mib": 6812,
+      "elapsed_us": 4042105
+    },
+    {
+      "frames": 87,
+      "draws": 6555,
+      "within_33ms": 1,
+      "over_50ms": 11,
+      "max_us": 192340,
+      "pacing_us": 0,
+      "vram_mib": 6253,
+      "budget_mib": 6808,
+      "elapsed_us": 4071128
+    },
+    {
+      "frames": 105,
+      "draws": 7139,
+      "within_33ms": 18,
+      "over_50ms": 6,
+      "max_us": 63446,
+      "pacing_us": 0,
+      "vram_mib": 6301,
+      "budget_mib": 6791,
+      "elapsed_us": 4030710
+    },
+    {
+      "frames": 100,
+      "draws": 7724,
+      "within_33ms": 9,
+      "over_50ms": 6,
+      "max_us": 64444,
+      "pacing_us": 0,
+      "vram_mib": 6386,
+      "budget_mib": 6736,
+      "elapsed_us": 4108463
+    },
+    {
+      "frames": 113,
+      "draws": 4135,
+      "within_33ms": 31,
+      "over_50ms": 2,
+      "max_us": 57440,
+      "pacing_us": 0,
+      "vram_mib": 6368,
+      "budget_mib": 6780,
+      "elapsed_us": 4042934
+    }
+  ]
+}
