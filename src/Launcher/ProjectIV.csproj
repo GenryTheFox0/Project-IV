@@ -1,24 +1,27 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
+    <NuGetAudit>false</NuGetAudit>
     <TargetFramework>net9.0-windows</TargetFramework>
     <UseWPF>true</UseWPF>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <AssemblyName>Project IV</AssemblyName>
     <RootNamespace>ProjectVI</RootNamespace>
-    <ApplicationIcon>Assets\ProjectIV.ico</ApplicationIcon>
-    <Product>Project IV Launcher</Product>
+    <ApplicationIcon>Assets\Prime.ico</ApplicationIcon>
+    <Product>Project IV Prime</Product>
     <Company>GenryTheFox</Company>
-    <Version>0.1.0</Version>
+    <Version>3.2.0</Version>
     <DebugType>none</DebugType>
   </PropertyGroup>
   <ItemGroup>
+    <EmbeddedResource Include="Runtimes.json" LogicalName="runtimes.json" />
     <Resource Include="Web\media\avatar.png" />
-    <EmbeddedResource Include="Web\**\*" LogicalName="cinema/%(RecursiveDir)%(Filename)%(Extension)" />
-    <EmbeddedResource Include="..\profile-1080.txt" LogicalName="profile-1080.txt" />
+    <Resource Include="Web\media\city.jpg" />
+    <EmbeddedResource Include="Web\**\*" Exclude="Web\media\neon-icons-v1\**;Web\media\logo-type.png;Web\media\logo-vi.png;Web\media\leonida.png" LogicalName="cinema/%(RecursiveDir)%(Filename)%(Extension)" />
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4370.26" />
+    <PackageReference Include="NAudio.Wasapi" Version="2.2.1" />
   </ItemGroup>
 </Project>

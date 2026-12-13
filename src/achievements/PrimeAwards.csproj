@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup>
+  <OutputType>WinExe</OutputType>
+  <TargetFramework>net9.0-windows</TargetFramework>
+  <UseWPF>true</UseWPF>
+  <ImplicitUsings>enable</ImplicitUsings>
+  <Nullable>enable</Nullable>
+  <PublishSingleFile>true</PublishSingleFile>
+  <SelfContained>false</SelfContained>
+  <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+  <AssemblyName>Project IV Achievements</AssemblyName>
+  <ApplicationIcon>Assets\Prime.ico</ApplicationIcon>
+  <Version>2.1.0.0</Version>
+  <Company>NeoTeam / GenryTheFox</Company>
+  <NuGetAudit>false</NuGetAudit>
+ </PropertyGroup>
+ <ItemGroup><Content Include="Assets\**\*"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory><ExcludeFromSingleFile>true</ExcludeFromSingleFile></Content></ItemGroup>
+</Project>

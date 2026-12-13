@@ -67,7 +67,8 @@ internal sealed class InstallResult
 internal sealed class InstallPackage
 {
     internal const string LauncherFile = "Project IV.exe";
-    private const string RuntimeFile = "Runtime\\victory.exe";
+    private const string RuntimeFile = "Runtime\\vodka.exe";
+    private const string LegacyRuntime = "Runtime\\victory.exe";
     private const string Marker = ".project-iv-installed";
     private static readonly string[] Preserved = { "State", "Music" };
     private static readonly UTF8Encoding Utf8 = new UTF8Encoding(false);
@@ -168,7 +169,7 @@ internal sealed class InstallPackage
 
     private static bool IsProjectIv(string folder)
     {
-        return File.Exists(Path.Combine(folder, LauncherFile)) && File.Exists(Path.Combine(folder, RuntimeFile)) &&
+        return File.Exists(Path.Combine(folder, LauncherFile)) && (File.Exists(Path.Combine(folder, RuntimeFile)) || File.Exists(Path.Combine(folder, LegacyRuntime))) &&
             (File.Exists(Path.Combine(folder, Marker)) ||
              (File.Exists(Path.Combine(folder, "ProjectIV.ico")) && File.Exists(Path.Combine(folder, "Runtime", "bindings.ini"))));
     }
@@ -312,7 +313,12 @@ internal sealed class InstallPackage
             }
         }
 
-        if (!File.Exists(Path.Combine(target, LauncherFile)) || !File.Exists(Path.Combine(target, RuntimeFile)))
+        if (!File.Exists(Path.Combine(target, LauncherFile)) || !File.Exists(Path.Combine(target, RuntimeFile))
+            || !File.Exists(Path.Combine(target, "Project IV Mods.exe"))
+            || !File.Exists(Path.Combine(target, "Project IV Line.exe"))
+            || !File.Exists(Path.Combine(target, "Achievements 2.1","Project IV Achievements.exe"))
+            || !File.Exists(Path.Combine(target, "Achievements 2.1","Assets", "catalog.txt")) || !File.Exists(Path.Combine(target, "Runtime", "bindings.ini"))
+            || !Directory.Exists(Path.Combine(target, "Runtime", "shader-replace")))
             throw new InvalidDataException("The package must contain the launcher and runtime.");
     }
 
@@ -329,7 +335,7 @@ internal sealed class InstallPackage
 
     private static void RequireClosed(string target, bool english)
     {
-        foreach (var name in new[] { LauncherFile, RuntimeFile })
+        foreach (var name in new[] { LauncherFile, RuntimeFile, LegacyRuntime, "Project IV Mods.exe", "Project IV Line.exe", "Achievements 2.1\\Project IV Achievements.exe" })
         foreach (var process in Process.GetProcessesByName(Path.GetFileNameWithoutExtension(name)))
         using (process)
         {
@@ -356,13 +362,15 @@ internal sealed class InstallPackage
     {
         var directory = Path.Combine(target, "State");
         var file = Path.Combine(directory, "launcher.json");
-        if (File.Exists(file) && game.Length == 0) return;
+        
         Directory.CreateDirectory(directory);
         var json = new JavaScriptSerializer();
         var settings = File.Exists(file)
             ? json.Deserialize<Dictionary<string, object>>(File.ReadAllText(file))
             : new Dictionary<string, object> { { "UiLanguage", english ? "en" : "ru" } };
         if (settings == null) throw new InvalidDataException("Invalid launcher settings.");
+        settings["SetupLanguage"] = SetupLanguage.Code;
+        settings["UiLanguage"] = english ? "en" : "ru";
         if (game.Length > 0) settings["GameDirectory"] = game;
         var temporary = file + "." + Guid.NewGuid().ToString("N") + ".tmp";
         try
@@ -381,6 +389,6 @@ internal sealed class InstallPackage
 
     internal static string L(bool english, string russian, string translation)
     {
-        return english ? translation : russian;
+        return SetupLanguage.Translate(english,russian,translation);
     }
 }

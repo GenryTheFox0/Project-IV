@@ -1,0 +1,131 @@
+{
+  "officialMedia": "https://www.rockstargames.com/VI/media/videos",
+  "sources": {
+    "lucia": "https://www.rockstargames.com/VI/_next/static/media/Lucia_Caminos_Video_Clip.0g8.3fx84ixw..mp4",
+    "jason": "https://www.rockstargames.com/VI/_next/static/media/Jason_Duval_Video_Clip.10.gc09c9y-j9.mp4",
+    "trailer": "https://media-rockstargames-com.akamaized.net/VI/downloads/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+    "trailer-two": "https://media-rockstargames-com.akamaized.net/VI/downloads/videos/GTAVI_Trailer_2/GTAVI_Trailer_2.mp4",
+    "logo": "https://www.rockstargames.com/VI/_next/static/media/poster_logo.0m-7c805zusl7.png",
+    "type": "https://www.rockstargames.com/VI/_next/static/media/logo_gta.0_~y3s2ni8fbj.png",
+    "vi": "https://www.rockstargames.com/VI/_next/static/media/logo_vi.02gnpy7k4ozcz.png",
+    "studio": "https://bandcamp.com/EmbeddedPlayer/v=2/album=140357069/size=large/tracklist=false/artwork=small/",
+    "cover": "https://f4.bcbits.com/img/a0455170686_5.jpg"
+  },
+  "shots_in_seconds": {
+    "duo": [
+      [
+        "trailer-two",
+        87.65,
+        2.15
+      ],
+      [
+        "trailer",
+        26.55,
+        1.25
+      ],
+      [
+        "trailer-two",
+        95.45,
+        2.6
+      ],
+      [
+        "trailer",
+        40.76,
+        1.05
+      ],
+      [
+        "trailer-two",
+        121.95,
+        1.82
+      ],
+      [
+        "trailer-two",
+        65.45,
+        2.18
+      ]
+    ],
+    "lucia": [
+      [
+        "lucia",
+        0.04,
+        1.43
+      ],
+      [
+        "trailer-two",
+        62.7,
+        2.65
+      ],
+      [
+        "trailer",
+        26.55,
+        1.26
+      ],
+      [
+        "trailer-two",
+        95.45,
+        2.53
+      ],
+      [
+        "trailer-two",
+        114.0,
+        2.01
+      ]
+    ],
+    "jason": [
+      [
+        "trailer",
+        12.32,
+        1.65
+      ],
+      [
+        "trailer-two",
+        26.65,
+        4.55
+      ],
+      [
+        "trailer-two",
+        17.5,
+        1.85
+      ],
+      [
+        "jason",
+        0.03,
+        0.92
+      ],
+      [
+        "trailer-two",
+        140.92,
+        2.29
+      ]
+    ]
+  },
+  "trailer_hook_seconds": 30.22,
+  "music": "Local track selected from Music or a user file. Trailer audio, Bandcamp and YouTube are available in Media.",
+  "character_art": {
+    "jason_and_lucia_solo": "https://www.gtavice.net/images/jason-and-lucia-trailer-2-artwork-transparent-background",
+    "duo": "https://www.gtavice.net/images/gtavi-beach-artwork-jason-and-lucia-transparent-no-background",
+    "cal": "https://www.rockstargames.com/VI/_next/static/media/Hero_FG.0zlb-yol13~s9.png",
+    "boobie": "https://www.rockstargames.com/VI/_next/static/media/Hero_FG.0p~ee~e~y9.k2.png",
+    "drequan": "https://www.rockstargames.com/VI/_next/static/media/Hero_FG.0ez3jb7w2q39u.png",
+    "dimez": "https://www.rockstargames.com/VI/_next/static/media/Hero_FG.0wrnrybv1hq2h.png",
+    "raul": "https://www.rockstargames.com/VI/_next/static/media/Hero_FG.0h5t5_ma41g2r.png",
+    "brian": "https://www.rockstargames.com/VI/_next/static/media/Hero_FG.0iv3d_u4b75k6.png",
+    "lucia_solo_original": "https://www.gta6-creatorlab.com/media/store/full/characters/lucia-caminos-artwork-portrait.jpg"
+  },
+  "supporting_clips": {
+    "cal": "https://www.rockstargames.com/VI/_next/static/media/Cal_Hampton_Video_Clip.13-520tpb1vbq.mp4",
+    "boobie": "https://www.rockstargames.com/VI/_next/static/media/Boobie_Ike_Video_Clip.0yf7eprhr68rj.mp4",
+    "drequan": "https://www.rockstargames.com/VI/_next/static/media/DreQuan_Priest_Video_Clip.0g~ify.ccqpkj.mp4",
+    "dimez": "https://www.rockstargames.com/VI/_next/static/media/Real_Dimez_Video_Clip.0.cgr_26mspvm.mp4",
+    "raul": "https://www.rockstargames.com/VI/_next/static/media/Raul_Bautista_Video_Clip.0vg4g-gyqaksg.mp4",
+    "brian": "https://www.rockstargames.com/VI/_next/static/media/Brian_Heder_Video_Clip.0yy.ets6sso8~.mp4"
+  },
+  "screenshots": {
+    "gallery": "https://www.rockstargames.com/VI/media/screenshots",
+    "city": "Vice City 27",
+    "boulevard": "Vice City 22",
+    "airport": "Vice City 01",
+    "motel": "Port Gellhorn 01",
+    "keys": "Leonida Keys 01"
+  }
+}

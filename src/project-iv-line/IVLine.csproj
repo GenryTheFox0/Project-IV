@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <NuGetAudit>false</NuGetAudit>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable>
+    <Prime>..\Launcher</Prime>
+    <Mods>..\project-iv-mods</Mods>
+    <AssemblyName>Project IV Line</AssemblyName>
+    <Product>Project IV — IV Line</Product>
+    <Version>2.0.0</Version>
+    <ApplicationIcon>$(Prime)\Assets\Prime.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(Mods)\Runner.cs;$(Mods)\Library.cs;$(Prime)\VodkaProfile.cs;$(Prime)\LauncherStore.cs;$(Prime)\LocalMusic.cs;$(Prime)\SaveLibrary.cs;$(Prime)\RuntimeKit.cs;$(Prime)\DriverCheck.cs"/>
+    <EmbeddedResource Include="$(Prime)\Runtimes.json" LogicalName="runtimes.json"/>
+    <EmbeddedResource Include="$(Mods)\Packs\*" LogicalName="packs/%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

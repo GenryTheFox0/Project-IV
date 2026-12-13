@@ -1,30 +1,12 @@
-# Install and first launch
+## First launch
 
-The preview was tested on Windows 11 x64 with an NVIDIA RTX GPU. The launcher uses Microsoft Edge WebView2, and the first game launch needs NVIDIA's Streamline libraries. [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)
+1. Download **Project-IV-Setup-0.6.3.12.exe**. It finds the matching ZIP beside it or downloads the ZIP from GitHub and verifies its size and SHA-256. For a portable installation extract **Project-IV-0.6.3.12-win-x64.zip** to a writable folder.
+2. Setup offers Russian, English, German, French, Spanish and Brazilian Portuguese. Prime and its companion apps use their original Russian UI. Game text has its own language option. The included Windows builds carry .NET. Use a DirectX 12 GPU, an x86-64-v3 capable CPU and Microsoft Edge WebView2 Runtime.
+3. Open **Project IV.exe**. In **Файлы игры → Выбрать папку игры** (Game files → Choose game folder), select the folder with `game_scarlett_master.exe` and `appdata0.rpf` if you skipped this in Setup.
+4. Open **Система → Компоненты → Установить обязательные** (System → Components → Install required). The default profile uses Direct3D 12 Agility SDK, SDL3, DLSS and Streamline. Wait for **4 из 4**. Each row also accepts a local folder through **Из папки**. Optional packages have their own section.
+5. Press **Играть** to launch the story profile. Allow shader preparation to finish. You can also prepare shaders from **Система**. The first run may take substantially longer than a warm run.
 
-## Windows Setup
+## Updates
 
-<img src="https://raw.githubusercontent.com/GenryTheFox0/Project-IV/main/assets/installer-preview-4.png" alt="Project IV Setup with the game, destination, package and shortcut cards" width="880">
+Close all Project IV apps before updating. Setup preserves `State` and `Music` on recognized installations and keeps the previous program folder alongside. Use **Система → Перенести сейвы** for manual save imports. Keep a backup before moving progress. Story saves live in `State/PC/Play/data/7952987A/saves`, the cache in `State/PC/cache`, the primary log in `State/PC/Logs`, and mod profiles under `State/Mods/Play`. The gallery stores local progress in `State/PC/Achievements/profile-2.1.json`.
 
-1. Download `Project-IV-Setup` from Releases. **RU / EN** at the top changes the installer language. [Releases](https://github.com/GenryTheFox0/Project-IV/releases)
-2. Choose a drive and a folder for Project IV. The destination card shows space needed for extraction and any remaining download. A new folder or an empty folder is fine.
-3. Optionally select your own unpacked Xbox Series 1.0.2.1 folder. Setup looks for `game_scarlett_master.exe` and `appdata0.rpf`. If you select a parent folder in **Browse** and it contains exactly one matching subfolder, Setup selects that subfolder for you.
-4. Choose whether to create a desktop shortcut and open the launcher. Press **Install**. Setup downloads the versioned Project IV ZIP from GitHub, verifies its SHA-256, then unpacks it. Use the same install folder to resume an interrupted download.
-
-## Offline setup
-
-Place the matching Project IV ZIP next to Setup or use **Choose ZIP** in the package card. Setup applies the same SHA-256 check in both modes. The portable ZIP can also be extracted into its own folder without running Setup.
-
-## First play
-
-1. Start `Project IV.exe`. If you skipped the game path, select it under **Build**. The supplied Xbox folder can stay on another disk.
-2. Use **Install DLSS** if that button appears. It gets NVIDIA's libraries using the runtime's existing download command. [NVIDIA Streamline](https://github.com/NVIDIA-RTX/Streamline)
-3. Choose language and input under **Settings**. Press **Play**. The first run may stutter while shaders and pipelines are prepared. [Settings and controls](Settings-and-controls)
-
-The portable ZIP contains the same launcher and runtime. Extract it to its own folder and start from **First play**.
-
-## Updating
-
-Close the running game and launcher, open the new Setup, and point it at the installed Project IV folder. The button changes to **Update**. The installer unpacks the verified package before it replaces the previous files. `State` and `Music` move to the updated folder. The **Previous installation** button opens the program backup kept beside it.
-
-For a manual upgrade from the portable ZIP, extract into a new folder and copy `State` and `Music` from the old installation while the game is closed. `State` contains saves, launcher settings, bindings, logs and the shader cache.

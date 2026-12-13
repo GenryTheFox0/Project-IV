@@ -1,0 +1,730 @@
+[
+  {
+    "file": "src/Launcher/Assets/Afterglow.wav",
+    "sha256": "db02d990a918bb3a9aca423d9ef05f04e153064ddf1098d57ba2031d2f93e22e"
+  },
+  {
+    "file": "src/Launcher/Assets/Coast.png",
+    "sha256": "31b6e32e1e96b9979d47b01499203d13899fbd35d46191ee50e0245711efec29"
+  },
+  {
+    "file": "src/Launcher/Assets/Prime.ico",
+    "sha256": "d307c5c618efb4071047a5f86aa854f283c9c5f38595f0d6ad88fbd2b6c351ec"
+  },
+  {
+    "file": "src/Launcher/Assets/ProjectIV.ico",
+    "sha256": "7c811517eee81b2a160fcc4b8ae9b3d30211d2a4f8e899359a8e26828902c115"
+  },
+  {
+    "file": "src/Launcher/Assets/ProjectVI.ico",
+    "sha256": "491ab3ce271c1db470c536ebe3db481c56c62ff813581f5676cda7eead4dbb16"
+  },
+  {
+    "file": "src/Launcher/Assets/Switch.wav",
+    "sha256": "59b901dd0ed091dcf88c1c4ea0a2230060c9172e980f81a933280cf6cfbccb89"
+  },
+  {
+    "file": "src/Launcher/Web/cast/boobie.png",
+    "sha256": "88ddcc4324444e7e68e0665b69c00bb2b9f10f8f0ed70009de012f20167c7370"
+  },
+  {
+    "file": "src/Launcher/Web/cast/brian.png",
+    "sha256": "297cb7d992186f32bd12e5d9ac492eeb755755bba9d9726e7d3bd21379a33818"
+  },
+  {
+    "file": "src/Launcher/Web/cast/cal.png",
+    "sha256": "d9db25f3e901493e6e4d1df74e94258119848e91319ad803c64ff5f05aaaf4f2"
+  },
+  {
+    "file": "src/Launcher/Web/cast/dimez.png",
+    "sha256": "eb5b0460a5ff10f87a9f93aa3af6b3f850593e7b72cc13ad0b0cbe942b5779c4"
+  },
+  {
+    "file": "src/Launcher/Web/cast/drequan.png",
+    "sha256": "392482607fa1ee0b35ada2e248a81cea0f9e2c57be00c0e2e33e0322f446fd33"
+  },
+  {
+    "file": "src/Launcher/Web/cast/duo.png",
+    "sha256": "a0f09ee8199ca6a155b80eb9a2f09f72726126827d9d9fc45a1868a231141ca7"
+  },
+  {
+    "file": "src/Launcher/Web/cast/jason.png",
+    "sha256": "f68e48c6c9c8b403c9713bf3e5beed58d72ecea168644c02bb7d9ad428f6b882"
+  },
+  {
+    "file": "src/Launcher/Web/cast/lucia.png",
+    "sha256": "5dc5a457ccf2ff70f79ef824ebf3c52b2c12f8467d92cc214d78f8863ceabda9"
+  },
+  {
+    "file": "src/Launcher/Web/cast/raul.png",
+    "sha256": "7348cb94c918b6cb728a1a69737beec470dde50ae90444c93f8a4c40566f69aa"
+  },
+  {
+    "file": "src/Launcher/Web/fonts/barlow-condensed-latin.woff2",
+    "sha256": "59b48100622b2dea5b10bbf9e98d02eecf20ea8ae000821877f2d470ec16ee55"
+  },
+  {
+    "file": "src/Launcher/Web/fonts/Barlow-Condensed-OFL.txt",
+    "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+  },
+  {
+    "file": "src/Launcher/Web/fonts/fonts.css",
+    "sha256": "3df1d7d3791b28edfbdfd963ce84a5f718fb6ddb058e983941a0057f6eaf03e2"
+  },
+  {
+    "file": "src/Launcher/Web/fonts/icons.css",
+    "sha256": "983f28aefbff5facf82c00b2830c9cdb558d058f7405399da51afd43ebf8f7ce"
+  },
+  {
+    "file": "src/Launcher/Web/fonts/Lucide-LICENSE.txt",
+    "sha256": "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc"
+  },
+  {
+    "file": "src/Launcher/Web/fonts/lucide.woff2",
+    "sha256": "13eeef6c6c14534924fbf9273b06673c9f820948a1d7ad7e5f8646b1e069a91e"
+  },
+  {
+    "file": "src/Launcher/Web/fonts/rubik-cyrillic.woff2",
+    "sha256": "bdb2b33ab916e9e7b42edb61f8aea5f5dd83ad773d6ee4e9b55665daf8954ce8"
+  },
+  {
+    "file": "src/Launcher/Web/fonts/rubik-latin.woff2",
+    "sha256": "691cd1d9b4c0cdf31a1dcf04259c86f92c85e69f6622abab7964d81e36890691"
+  },
+  {
+    "file": "src/Launcher/Web/fonts/Rubik-OFL.txt",
+    "sha256": "472cbe7c25441df63e9c7864b43eb3c0f4b3df950c66a76224e6cfe1eae843fb"
+  },
+  {
+    "file": "src/Launcher/Web/journal.js",
+    "sha256": "f5b972b3bb15daa6098a51e3716a4109ea71fa246ae4c38e96ffc8732f46b00b"
+  },
+  {
+    "file": "src/Launcher/Web/media/airport.jpg",
+    "sha256": "733366c99d014885dcaa1295d0ae4f5927603680aaf6ef0076c8ccffe6254f84"
+  },
+  {
+    "file": "src/Launcher/Web/media/avatar.png",
+    "sha256": "12acdc3de93500ea8fac1059aba7190769dd26cd620a1e49c4437c04337a6ec5"
+  },
+  {
+    "file": "src/Launcher/Web/media/boobie.jpg",
+    "sha256": "1ee707f707fa17c259646412fb3f88416185d66b29f3bfbdcf10ce22a9101221"
+  },
+  {
+    "file": "src/Launcher/Web/media/boobie.webm",
+    "sha256": "ddb28b5e3383d177cf6ea0db6cab8cdd663c1265b8b9184b698b77c5b3d00a10"
+  },
+  {
+    "file": "src/Launcher/Web/media/boulevard.jpg",
+    "sha256": "993773bb658c0e2a54fb223c85ae2d7a05c5d7eca95fce48c3dd711863bbfd20"
+  },
+  {
+    "file": "src/Launcher/Web/media/brian.jpg",
+    "sha256": "9c54610f2033b31a8130692190fd8669115b94973d9d9f923c2969a08138cb6a"
+  },
+  {
+    "file": "src/Launcher/Web/media/brian.webm",
+    "sha256": "ac794980177957fc5cd75ecbc390d3ee7af290523cc2b79f2b280ae0fc39a26e"
+  },
+  {
+    "file": "src/Launcher/Web/media/cal.jpg",
+    "sha256": "4acb500b446c84027a65f34c1a25ea380b4ff502c4ccbe98f94639f8298f4515"
+  },
+  {
+    "file": "src/Launcher/Web/media/cal.webm",
+    "sha256": "6824d5a1422f3f272b88b4ef4eb1d25b72de5f297d6dfbfe2215863d96c37812"
+  },
+  {
+    "file": "src/Launcher/Web/media/city.jpg",
+    "sha256": "803cdfd3a0344287f3e4385571becd4ab93c00c3563b4915eead0f05a9c642ea"
+  },
+  {
+    "file": "src/Launcher/Web/media/dimez.jpg",
+    "sha256": "e6ca3685899b1d7264dd91e37daa62dd2f03d5d62a5b379da2a6af639e745f99"
+  },
+  {
+    "file": "src/Launcher/Web/media/dimez.webm",
+    "sha256": "14a12cbef70169882419aa0adf622a619043a89fbaad5583a1e9baa59eb2b35f"
+  },
+  {
+    "file": "src/Launcher/Web/media/drequan.jpg",
+    "sha256": "92ad6063cde780e80cfb7d12f231f468ff4efddfa85509e56a48acafda7bec14"
+  },
+  {
+    "file": "src/Launcher/Web/media/drequan.webm",
+    "sha256": "758aa181e78a5f5ca017252648221046050feb6574e088cfacfbbb8353f9ceaf"
+  },
+  {
+    "file": "src/Launcher/Web/media/duo.jpg",
+    "sha256": "ac6ad268c2452600526e0a494389625eb896134f5dea7a43cb27e816d97207c4"
+  },
+  {
+    "file": "src/Launcher/Web/media/duo.webm",
+    "sha256": "073bf56a4b3c76a20cff482da3effa93fa787f90ccbb250976768b4a6363cee4"
+  },
+  {
+    "file": "src/Launcher/Web/media/jason.jpg",
+    "sha256": "075d8bd66bfd9575edce0c5603985896eb2e52613d83691ded9b7649753dd4fb"
+  },
+  {
+    "file": "src/Launcher/Web/media/jason.webm",
+    "sha256": "72f7bee0004bc68b52aaf1952311e765e3826557e2644f9e138d6e5ee870b65a"
+  },
+  {
+    "file": "src/Launcher/Web/media/justice-cover.jpg",
+    "sha256": "e4ddcc6e87ed57134b01626bc77e258f251e5c60f58b27f698404f5752f03a8c"
+  },
+  {
+    "file": "src/Launcher/Web/media/keys.jpg",
+    "sha256": "274f51461fbaf47de705136e3f3c1f6ee2b4a14b55d483ac4a2109875d1f1f39"
+  },
+  {
+    "file": "src/Launcher/Web/media/launch-trailer.webm",
+    "sha256": "e8aeb11131c15c278b8bdb2152ebae956ecd8509b9665f7d7ba916831b15f0e9"
+  },
+  {
+    "file": "src/Launcher/Web/media/leonida.png",
+    "sha256": "cf7984db6049d4f5e95210a912fb456226f4efb9d7043c42ba7150d9c35dec8e"
+  },
+  {
+    "file": "src/Launcher/Web/media/logo-type.png",
+    "sha256": "e9f254f4c35618f928b749b38f6ae89d8bcd7fd932fa70fc957e55461e6aaea6"
+  },
+  {
+    "file": "src/Launcher/Web/media/logo-vi.png",
+    "sha256": "0dc6a5c740bf4a6c96e69c07aba7d124561c73b0ae4af853f8aaa6264aad9bb5"
+  },
+  {
+    "file": "src/Launcher/Web/media/logo.png",
+    "sha256": "5182c76201e378c5b5fc31af5560a79fcd79b60d74cb82ec7191485b605690d7"
+  },
+  {
+    "file": "src/Launcher/Web/media/lucia.jpg",
+    "sha256": "aca41b91e87f0c119b54b227543235448fa332df85975bafa52267bde7cb5edd"
+  },
+  {
+    "file": "src/Launcher/Web/media/lucia.webm",
+    "sha256": "f1fb1eddeffdd51cc3fdbab9b13007b0a59063b9d22520ced9fa4d282af4431f"
+  },
+  {
+    "file": "src/Launcher/Web/media/motel.jpg",
+    "sha256": "023c84dbd6bd20a23886f7e3aa940e3b3a6fd4784e3d26c02a72a747326bea70"
+  },
+  {
+    "file": "src/Launcher/Web/media/neon-icons-v1/builds.png",
+    "sha256": "50ce4e3c7cb0d900238448f84deecfd54a62a4d0ccf90d2b2b70b6a4468884ce"
+  },
+  {
+    "file": "src/Launcher/Web/media/neon-icons-v1/folder.png",
+    "sha256": "829a7fa35f6d99f1f1e8204839378ec1c8962cdb3bd46895c4783cef5c23a022"
+  },
+  {
+    "file": "src/Launcher/Web/media/neon-icons-v1/heroes.png",
+    "sha256": "2aff8e837d9e53d89ce349d7c4ef09b2887a11e23d4811d30f71e1837ba180e0"
+  },
+  {
+    "file": "src/Launcher/Web/media/neon-icons-v1/media.png",
+    "sha256": "1f3a00af24ac21b6720f039071f63caa8222b076b599db7d7bbd1f069c07efa3"
+  },
+  {
+    "file": "src/Launcher/Web/media/neon-icons-v1/play.png",
+    "sha256": "2419ff9a3955304a2081fe7419971be9797b4fc961f6a51559dc90e4b27c47a3"
+  },
+  {
+    "file": "src/Launcher/Web/media/neon-icons-v1/settings.png",
+    "sha256": "40dd96f0cbcd3b82b78fd259d29931bc5c7baada8f3a9ab3dffc910432dca10a"
+  },
+  {
+    "file": "src/Launcher/Web/media/neon.png",
+    "sha256": "3112e3bd06ea8764332998ae97de364098e9701c09ee260f50651607366639cd"
+  },
+  {
+    "file": "src/Launcher/Web/media/prime-intro.mp4",
+    "sha256": "1c53ea9a2097d9600547eb2cbd9896490589169af2881190ebb1f88335a08782"
+  },
+  {
+    "file": "src/Launcher/Web/media/project-iv.png",
+    "sha256": "082d497b4af8a348e151f36abf44abb4e6aedf74f7cd1517408e36a2d804118c"
+  },
+  {
+    "file": "src/Launcher/Web/media/raul.jpg",
+    "sha256": "81ab578706195c5f8afb482e62740c379db6c647001f62ffe504e21cb6b4130b"
+  },
+  {
+    "file": "src/Launcher/Web/media/raul.webm",
+    "sha256": "5ec3a00972687800b9bde38d1724137175190c8889250988b1a1ee81174add07"
+  },
+  {
+    "file": "src/Launcher/Web/solaris-motion.css",
+    "sha256": "7b358e0b4d0216a551931b859bbe04fdbaece050d0a1f7e3842c8499d8ac43bf"
+  },
+  {
+    "file": "src/Launcher/Web/solaris-motion.js",
+    "sha256": "b4259ce695692968b344ea43a12e6dd0c5933db909e24752affccacdce6dd6ac"
+  },
+  {
+    "file": "src/Launcher/Web/thumbs/airport.png",
+    "sha256": "ecf8a30a33b2c6a9dea877987e92568c336650d2a88bf0f661d447906cb54656"
+  },
+  {
+    "file": "src/Launcher/Web/thumbs/avatar.png",
+    "sha256": "0a5ddf0a17cb99a6722e5cb818974fff357c0db79661f9916f44789dc9f762b9"
+  },
+  {
+    "file": "src/Launcher/Web/thumbs/boobie.png",
+    "sha256": "a624db8c06d6bd478e2701ca854fa629e323f97b720fa4830ad39b8528860495"
+  },
+  {
+    "file": "src/Launcher/Web/thumbs/boulevard.png",
+    "sha256": "950739e5f7436f675350aa195c1dfb4f3816754f2422202385635c7d59ba857c"
+  },
+  {
+    "file": "src/Launcher/Web/thumbs/brand.png",
+    "sha256": "c2ead958ef2b1542d7c1177b2addda5fe3f3e9b74bde4fcd52973f1346fd2d62"
+  },
+  {
+    "file": "src/Launcher/Web/thumbs/brian.png",
+    "sha256": "d8aec55a94117ee853fe5c7bef8d36886afa39278fa67f6222e122ad27ceffcc"
+  },
+  {
+    "file": "src/Launcher/Web/thumbs/cal.png",
+    "sha256": "85e77a537210914792d1058609adb50ef79a8f7c1107c118f6c6759b6c9d7186"
+  },
+  {
+    "file": "src/Launcher/Web/thumbs/city.png",
+    "sha256": "ea4ecec1d20245cf03015b24d8da0aff1e787771df63a2f30fb683c416bc0501"
+  },
+  {
+    "file": "src/Launcher/Web/thumbs/dimez.png",
+    "sha256": "cb2fde7080001439b4e0a57f9d63163072f0c538f546333cab1544d5a36e9b00"
+  },
+  {
+    "file": "src/Launcher/Web/thumbs/drequan.png",
+    "sha256": "ea9285de6145c56530745a328e29584db099445179c7ba8eb45726f034a4335a"
+  },
+  {
+    "file": "src/Launcher/Web/thumbs/duo.png",
+    "sha256": "226b1efef91e959b10c71e193704f8b2991ff29f5fad7d39ec3fa972482157b7"
+  },
+  {
+    "file": "src/Launcher/Web/thumbs/jason.png",
+    "sha256": "6bb0f924b889aeadeabd6cb5809d07cdd3d9fda38f17bb0db2babb59d3f0446b"
+  },
+  {
+    "file": "src/Launcher/Web/thumbs/keys.png",
+    "sha256": "0805d6306045918bc580f16b7da197db3becd1d72a35e5fa5bef27fde261a9db"
+  },
+  {
+    "file": "src/Launcher/Web/thumbs/lucia.png",
+    "sha256": "52c4792eec58b48f2706ee9212e86d09231f967344a964d0fca4b0f30eb59ab7"
+  },
+  {
+    "file": "src/Launcher/Web/thumbs/motel.png",
+    "sha256": "6f101659134462ea796460b9ea083641aee17079c8917d976bc6d89ac5286010"
+  },
+  {
+    "file": "src/Launcher/Web/thumbs/raul.png",
+    "sha256": "c0f83427c34adccc4216d0f66ad13f747674f91a582378ea2f83758c41e757f8"
+  },
+  {
+    "file": "src/achievements/Assets/artwork.json",
+    "sha256": "0753e39f12eb3d36bbddc410357623bd0e9b57ea03d1a71d59dbbd20e9c73b52"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/actions.png",
+    "sha256": "3cf241fea794f68dc29d6a937c542218c27f3441ab3bcba648162023406fa54c"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/all.png",
+    "sha256": "b7e33d5eb1ea4b0ce649a511840129e24e0405a4b1824667758cf4c3b0c6ab84"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/andy.png",
+    "sha256": "c5b9179fc8a2a18bc7e43b41194f7740d0e2679da1b6130e4b39049d8f89df63"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/arcade.png",
+    "sha256": "c6064a8521b4acb011961bd06fe0f572e096573225cbc275cc2a3f3735929c8c"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/best.png",
+    "sha256": "abfdeabf1f7430e8e9e0c9bd3936e8136b72217897857e46c0ae921029f4631c"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/billy.png",
+    "sha256": "7db7ee5f2d9474270c8a80007209ea1ba861abc4a54686faab09a169007a1e67"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/bowling.png",
+    "sha256": "afe4bcbb28de35e0242a9b827a757ae46e329ae21af7c983fc452fb607b90c8a"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/bret.png",
+    "sha256": "2e14367cb7be735f3148d47f9745f10869ceb5d364e7d8f4970e6e8c1d6d27c8"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/cal.png",
+    "sha256": "5dac65483c207403d288dc93f6cdc18b4ed524b53613e3afc6ba3d8e63169d0b"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/cards.png",
+    "sha256": "57f7c64ec74e42cc51b9c7d908ba79292b29ab7b4786406e48d58908bf35531a"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/cartel.png",
+    "sha256": "d179be2de3b51ffce4d12241b3273b6bc8e9869467be906bef744c20efcdf1eb"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/cash.png",
+    "sha256": "5a5c0607b8dd175744e9c4af683407b845976391fcfd2ebc7b7c16dabbd32fd0"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/ch1.png",
+    "sha256": "42b3c41a84f9263c16c910f10cca6299911af50a3fddfa46d550d9c73925366f"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/ch2.png",
+    "sha256": "4ec45efe21ae55b5230066f4c7210368641bf8797d1a72c3833e96b8e2bd093f"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/ch3.png",
+    "sha256": "b64d8bdc85db8f2e5209319ad7bc5615a38bb7423b80b6befa8bdf703c2712be"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/ch4.png",
+    "sha256": "4d29c5cfd6cc175e9f6d30079e826d7091d240f289adf774363594e3065488e6"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/challenges.png",
+    "sha256": "47a3a1cfd79e2001344f26b7eb8d9dedd82a231b3960db72b343bb285aa2a95d"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/child.png",
+    "sha256": "215184de45d4127bff2bfa38f5a70f8571e6efed3cb99fa894d6337fe2eaa874"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/cocktail.png",
+    "sha256": "8dc7d0fd62872d267c7de6a153f2f0856a8d9b7515092cdfdd85ba8eb3521e6f"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/dime.png",
+    "sha256": "fba27d78c05dfe59be82736b4842c04bb4760cd4258e99ad3cf8a4771b364d93"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/drone.png",
+    "sha256": "a342814f2436020782d159cd6132fcc2dc8402bc861afd59366050bf880ac62d"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/final.png",
+    "sha256": "91ae6d0a66d5cc42919106242093be9ef88d430ab662b64f0f42bd92ea8f2de8"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/fishing.png",
+    "sha256": "313b858bdbf641365002b9313efb88e25841ff41fe444aaee52dc713fc9710eb"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/flight.png",
+    "sha256": "17b48cd8cf29662dea5b18203e677e6c967d411bc85000dbbbc31e0117380529"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/focus.png",
+    "sha256": "4f15ce266a185e27efa420490110df284dd02bfbf8ffe410aed99c0be2e61781"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/gangs.png",
+    "sha256": "54c80c5f653f280fbba470d4c879d0416aa32ba03e7eb752fb438279dbb25549"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/garages.png",
+    "sha256": "d611b6419c625e4b0c2a71ca8d77995a74ee3c47c78f1e70ffb6639cd1afc928"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/headliners.png",
+    "sha256": "c2319480e43d8407a99ae282cab29270e7ba0f8eb1d712a9b49755c18a42be4b"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/hot.png",
+    "sha256": "bf8f42110e8759b9a52caf1d0bd8ca8a2336a378de6dddb56e161c5b3bbc4dcf"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/kenton.png",
+    "sha256": "e61c0c3d31e52384e5fee4ab4273cf437e33ca9f191f8d74e2f52e7e5ee564d1"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/legend.png",
+    "sha256": "3ec35ee853061e07016e7978f086fa1935ac8eda5f0ca09a604e1f1a19235a90"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/luck.png",
+    "sha256": "a36b6dde1093e19bb6a8c69229f372dcc4b484eb49a19edf7ea5b534cf286535"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/map.png",
+    "sha256": "f9c66a66f0a716990377c1bdea017699113b733258ed095920d0b71734d44dbc"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/meditate.png",
+    "sha256": "39b29433e265089defcfa196fcf43fda97e97fdec519740b35639c7959aae3a6"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/races.png",
+    "sha256": "901a239e1698f05fe2fb07060a8247d891d6433633652fbc2e1f0b6c41869d91"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/randy.png",
+    "sha256": "d2695f3fe9285c0a1696d2c2d3314ef5c078c80cb515e0f9214ae194d794e004"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/range.png",
+    "sha256": "7e51174828b510dd3f2dab002b4a9ae52df18f4a04f8fcf33c7e926d720a1a04"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/rides.png",
+    "sha256": "ec829d58d7aa75a5fc75b8cea7e44951f156ee44556354680e52ddfcfb0da5e4"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/road.png",
+    "sha256": "57b31616c397630f0132c3631ceaef6f6512c4c4ba10dce18613f5b743976f95"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/scan.png",
+    "sha256": "6459291c4d8eb77eff49d084ace73495d768595db4163ca4985fa4fe40bae2f0"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/scooter.png",
+    "sha256": "6f2ce950b7f2d8441ee6f9910fc22d35790af40b26345381420104b3fb81e24d"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/shops.png",
+    "sha256": "277be193786b4cf1ae60191e1375718b705605885a8c0b41c4ef1010bcd68697"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/showroom.png",
+    "sha256": "867e5ffe0000bdb94852c50a5e27f593988a43c63fa1153e5cb67db2c2a57f10"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/sneak.png",
+    "sha256": "ffd594c92b3c27d8f590dbbd302f24295cf343b010de6fd42c4f12f00ebe8217"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/spend.png",
+    "sha256": "9bd0ef64f8f0973dde400e1d16dd6c70d51a44fe080695a19196ade9d74f1802"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/storm.png",
+    "sha256": "d1b6d89094486fbcf17c02b86c06c8bd7163e498a9c6c4b90c0cde54181c7862"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/strangers.png",
+    "sha256": "feae87a235b35cc77e1b53ac9ef074a6fc4c9c331fbfcb7c767a5101bf3ce2e1"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/stunts.png",
+    "sha256": "4051b36b86f8b63a30e42838baac0fff2c2dc55dc80f7b202bac2a8e34bf72a9"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/tank.png",
+    "sha256": "c4ca5c51d5fae5c9a0af2f3d92a6378bf0e14487b1865d8b229946ce4e30ac61"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/ten.png",
+    "sha256": "0c66750e1d5356fe6230db87aac80312951163a717e666cb7b43dda9b381e537"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/trust.png",
+    "sha256": "7b51033c6c21d3e8dfb7db377fa61ae7430c9fb0c644cfadb4fd79c8be311672"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/truth.png",
+    "sha256": "cf9f317fc41169da313b4c672ccb51eca436f98c964c9f113cef04349eab550c"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/tyrone.png",
+    "sha256": "f2f51066c5c8904576b0b63cc949c08d0cfc5ae01e900425d2ae3a22936f483a"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/vault.png",
+    "sha256": "24688b776dc3807a9bde689d3117cfdb6c6931821547c3a17e7bb5e5924e6423"
+  },
+  {
+    "file": "src/achievements/Assets/Awards/vcia.png",
+    "sha256": "344d69b9f8f90138726ba7f80097f32e01d1d2534238710214bafca05f9ffa18"
+  },
+  {
+    "file": "src/achievements/Assets/Barlow-Condensed-OFL.txt",
+    "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+  },
+  {
+    "file": "src/achievements/Assets/Barlow.ttf",
+    "sha256": "ff18170d8eced97e48fd5b9d48f9a475efc0186e2c5058a3c87e6008864d371c"
+  },
+  {
+    "file": "src/achievements/Assets/boulevard.jpg",
+    "sha256": "993773bb658c0e2a54fb223c85ae2d7a05c5d7eca95fce48c3dd711863bbfd20"
+  },
+  {
+    "file": "src/achievements/Assets/brand.png",
+    "sha256": "c2ead958ef2b1542d7c1177b2addda5fe3f3e9b74bde4fcd52973f1346fd2d62"
+  },
+  {
+    "file": "src/achievements/Assets/catalog.txt",
+    "sha256": "083b1711dd09309839e1761702879da3b3fc675038e9fa9a7b111e889f28f967"
+  },
+  {
+    "file": "src/achievements/Assets/Duo.png",
+    "sha256": "a0f09ee8199ca6a155b80eb9a2f09f72726126827d9d9fc45a1868a231141ca7"
+  },
+  {
+    "file": "src/achievements/Assets/icons.txt",
+    "sha256": "8ccb65f29f9af18086fc89bed00e3e39cc921f6b2d8fc7cb2d75c2556ff2110c"
+  },
+  {
+    "file": "src/achievements/Assets/keys.jpg",
+    "sha256": "274f51461fbaf47de705136e3f3c1f6ee2b4a14b55d483ac4a2109875d1f1f39"
+  },
+  {
+    "file": "src/achievements/Assets/Legend.wav",
+    "sha256": "73513306914ec62448d9393c325b86f9120af06035a07a766c4fd425954a5312"
+  },
+  {
+    "file": "src/achievements/Assets/Leonida.png",
+    "sha256": "cf7984db6049d4f5e95210a912fb456226f4efb9d7043c42ba7150d9c35dec8e"
+  },
+  {
+    "file": "src/achievements/Assets/Lucide-LICENSE.txt",
+    "sha256": "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc"
+  },
+  {
+    "file": "src/achievements/Assets/lucide.ttf",
+    "sha256": "74a530d8ab7c8ec09b27283fb64d2971d7804af1029f576336ee07a8ddd05af7"
+  },
+  {
+    "file": "src/achievements/Assets/Prime.ico",
+    "sha256": "d307c5c618efb4071047a5f86aa854f283c9c5f38595f0d6ad88fbd2b6c351ec"
+  },
+  {
+    "file": "src/achievements/Assets/profile.png",
+    "sha256": "0a5ddf0a17cb99a6722e5cb818974fff357c0db79661f9916f44789dc9f762b9"
+  },
+  {
+    "file": "src/achievements/Assets/skyline.jpg",
+    "sha256": "803cdfd3a0344287f3e4385571becd4ab93c00c3563b4915eead0f05a9c642ea"
+  },
+  {
+    "file": "src/achievements/Assets/sounds.json",
+    "sha256": "829168e7a9de1403b3c1f440a808691f1d718d78caa51f5961e3fde4d3f3fabf"
+  },
+  {
+    "file": "src/achievements/Assets/Unlock.wav",
+    "sha256": "16c8ab1d1a390eef98fbae905bfd49acc75e35bc4527d9aac7723f3e0b215cab"
+  },
+  {
+    "file": "src/achievements/Assets/VI.png",
+    "sha256": "0dc6a5c740bf4a6c96e69c07aba7d124561c73b0ae4af853f8aaa6264aad9bb5"
+  },
+  {
+    "file": "src/achievements/Ceremony.cs",
+    "sha256": "36bc59745b75b9142901855040ebd0aa2e0c06eb9e7f64b3a83a96f23c22d1cb"
+  },
+  {
+    "file": "src/achievements/Desk.xaml",
+    "sha256": "2891076ce12000c789719938af3c6a7534af1afed395fbf743342167b6e92fbb"
+  },
+  {
+    "file": "src/achievements/Desk.xaml.cs",
+    "sha256": "62bce672b2cc1f76b17ef893b7cafda9a05bd6758b2b8cc6941f0e036eed15b2"
+  },
+  {
+    "file": "src/achievements/Model.cs",
+    "sha256": "fc1561d1321d2d6c3d609b5c0e18d6dd6f23b27b462e2571484d9d9265c5c83c"
+  },
+  {
+    "file": "src/achievements/Program.cs",
+    "sha256": "bd2ff311a7b9d215dc7f16b0e392bb707c239c82c6b685844527039f86299cd0"
+  },
+  {
+    "file": "src/project-iv-mods/Packs/iv_stance.dll",
+    "sha256": "e59b09b57886e7454e7219753f60bc5622f4317e1f5a693831a598a78e797332"
+  },
+  {
+    "file": "src/project-iv-mods/Packs/IVLine.luau",
+    "sha256": "b0e5e91c2239eff8f9b289cb2b646b894523fced8e7be94bcca4d9f16842c775"
+  },
+  {
+    "file": "src/project-iv-mods/Packs/Jack-LICENSE.txt",
+    "sha256": "b2ba6b9a8b58b6893bb399b5cfa8b56e53652842404f36734fc02580e855e72f"
+  },
+  {
+    "file": "src/project-iv-mods/Packs/jack.toml",
+    "sha256": "f5a40939c1346b3c7c4bb4ae3ff9b55849756a57ded2626161cc57e3423449f8"
+  },
+  {
+    "file": "src/project-iv-mods/Packs/Kerosene-0.11.0-alpha-larp.zip",
+    "sha256": "62445e2197a55662655d963144290cd380a122e01d7e3689a072107523ceb257"
+  },
+  {
+    "file": "src/project-iv-mods/Packs/mod.toml",
+    "sha256": "9e19bf27460f5ace1566131938fe0c6f65265a0c1942b181fea1d004f9df7642"
+  },
+  {
+    "file": "src/project-iv-mods/Packs/modsdk-1.6.0-runtime.zip",
+    "sha256": "09083ed5ac00f4313b378c985bd2da3fd760260c4ea7ed14da81c75cf6a1c551"
+  },
+  {
+    "file": "src/project-iv-mods/Packs/modsdk-1.6.0-sdk.zip",
+    "sha256": "092d563f89aca1d01b6f97cc59331467a46e577962ac125edb9b5777c2748d4a"
+  },
+  {
+    "file": "src/project-iv-mods/Packs/NeoTeam-IVLine2.zip",
+    "sha256": "d4683183194cd113b681887d21ac7bf3aad9ff2419d0397a09ae79d8e9f408df"
+  },
+  {
+    "file": "src/project-iv-mods/Packs/Rubik-OFL.txt",
+    "sha256": "472cbe7c25441df63e9c7864b43eb3c0f4b3df950c66a76224e6cfe1eae843fb"
+  },
+  {
+    "file": "src/project-iv-mods/Packs/sdk_trainer.dll",
+    "sha256": "eed16e530325dd63020eb44a61431ab67ac5308174608d82c29c2725512f3a25"
+  },
+  {
+    "file": "src/project-iv-mods/Packs/ui_kit_atlas.png",
+    "sha256": "492f7661b6018aa6ab474756f26409f8c026851d50ac730126201fc172321f7e"
+  },
+  {
+    "file": "src/project-iv-mods/Packs/ui_kit_font.luau",
+    "sha256": "cd9455878abf4b056ca654f0a9c457481704449ffe719a50f6d520b536455ef1"
+  },
+  {
+    "file": "src/project-iv-mods/Packs/ViceHook-0.3.2.zip",
+    "sha256": "b8afc0b6759130c00207a39602c1535b7ff3e21768f4b8afcac63ad3743ffaea"
+  },
+  {
+    "file": "src/project-iv-mods/Packs/vicetwice-0.4.0.asi",
+    "sha256": "fd5c650036500957ba6f92e64fb9e995f32c9fc48a9a862535dbd63655f6a14c"
+  },
+  {
+    "file": "src/project-iv-mods/Packs/VISE-Developer-SDK-0.4.0-windows-x64.zip",
+    "sha256": "0fa9f5b25f99ddac9d0cf1f3411d77c92d2d36ce146cb70a66e65a405f5cc001"
+  },
+  {
+    "file": "src/project-iv-mods/Packs/VISE-Runner-Bundle-0.4.0-windows-x64.zip",
+    "sha256": "63ff34f61f2b126630fc43480197d867b86408a5a78d6c2753c1d1d8a7e20e6e"
+  },
+  {
+    "file": "src/project-iv-mods/Web/catalog.js",
+    "sha256": "d07aa7a8b9235247e214a5e0d22c953e7ce38447a71bef54c702519da20a6c6b"
+  },
+  {
+    "file": "src/project-iv-mods/Web/catalog.json",
+    "sha256": "cedb8e91a139a1e42d877ff6c7a824b09dce31785c771bc703fe37ba12d9a2a3"
+  },
+  {
+    "file": "src/project-iv-mods/Web/studio.css",
+    "sha256": "839213498ee5642856d2596c1670cc54179003356583222b4f19afeb96b85777"
+  },
+  {
+    "file": "src/project-iv-mods/Web/studio.js",
+    "sha256": "8dbd462f675d13bc1033ec01fabec10a89a6820ae72b44b0f6ce8aab2d6977c5"
+  }
+]

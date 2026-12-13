@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Project IV Mods</title>
+<link rel="stylesheet" href="fonts/fonts.css"><link rel="stylesheet" href="fonts/icons.css">
+<link rel="stylesheet" href="studio.css"><script defer src="studio.js"></script><script defer src="catalog.js"></script>
+</head>
+<body>
+<aside>
+ <div class="brand"><img src="media/project-iv.png" alt="Project IV"><div>MODS</div></div>
+ <nav aria-label="Разделы">
+ <button data-tab="library"><i class="ico icon-layout-grid"></i>Мои моды</button>
+ <button data-tab="catalog"><i class="ico icon-list-filter"></i>Каталог</button>
+ <button data-tab="line"><i class="ico icon-zap"></i>IV Line</button>
+ <button data-tab="story"><i class="ico icon-book-open"></i>Сюжет и хаос</button>
+ <button data-tab="beta"><i class="ico icon-clapperboard"></i>Архив беты</button>
+ <button data-tab="coop"><i class="ico icon-users-round"></i>Вдвоём</button>
+ <button data-tab="sdk"><i class="ico icon-code-xml"></i>Мастерская</button>
+ <button data-tab="log"><i class="ico icon-square-terminal"></i>Консоль</button>
+ </nav>
+ <div class="bottom">
+ <button data-folder="instances"><i class="ico icon-folder"></i>Папки модов</button>
+ <button data-folder="saves"><i class="ico icon-save"></i>Сейвы модов</button>
+ <button data-source="team" class="team"><img src="media/avatar.png" alt=""><span>NeoTeam<small>GenryTheFox</small></span><i class="ico icon-arrow-up-right"></i></button>
+ </div>
+</aside>
+<header><div class="build"><i class="ico icon-layers"></i><select aria-label="Сборка" id="build"></select><select id="device" aria-label="Режим LarpCity" hidden><option value="series-x">Series X</option><option value="series-s">Series S</option></select></div>
+ <button id="master" class="switch" aria-pressed="false"><span id="masterLabel">Моды выключены</span><b></b></button></header>
+<main>
+<section id="library">
+ <div class="billboard"><div>
+ <div class="kicker"><i></i> NEOTEAM   /   2.0</div>
+ <h1>IV <em>LINE</em></h1>
+ <p>Бессмертие, машины, арсенал и репутация. Собери свою миссию прямо на улицах Леониды.</p>
+ <div class="row"><button id="pin" class="primary">Включить IV Line</button><button data-tab="line" class="glass">Возможности <i class="ico icon-arrow-up-right"></i></button></div>
+ </div><span class="edition">PROJECT IV &nbsp; / &nbsp; 01</span></div>
+ <div class="heading"><h2>Библиотека</h2><div class="filters"><button data-filter="all">Все</button><button data-filter="tools">Трейнеры</button><button data-filter="scripts">Скрипты</button><button data-filter="checked">Выбрано</button></div></div>
+ <div id="cards"></div>
+ <p class="fine">Профили хранятся отдельно. При первом запуске с модами создаётся копия текущих сохранений. При выключенных модах используется основной прогресс.</p>
+</section>
+<section id="catalog" hidden>
+ <div class="heading"><h2>Каталог</h2><span id="catalogHits">Kerosene · GTA VI Explorer</span></div>
+ <div class="catalogSearch"><input id="pattern" placeholder="Поиск по названию, модели или району" aria-label="Поиск в каталоге"><select id="group" aria-label="Тип записи"></select></div>
+ <div class="bar" id="pickers"><button id="pins">Избранное</button><button id="recents">Недавние</button><button id="crawl">Лёжа · переходы</button><button id="useKer">Выбрать Kerosene</button><button id="mix">Для IV Line</button></div>
+ <div id="mixBox" class="config" hidden><div class="heading"><h3 id="mixStatus"></h3><button class="glass" id="runLine">Выбрать IV Line</button></div><div id="basket" class="bar"></div><p>До 8 поз на сборку. Сценарий может требовать подходящее место или персонажа. Изменения видны после перезапуска игры.</p></div>
+ <p id="catalogHelp" class="fine"></p><div id="results"></div>
+ <div class="bar"><button id="prev">← Назад</button><span id="counter"></span><button id="next">Вперёд →</button></div>
+</section>
+<section id="line" hidden>
+ <div class="billboard detail"><div><div class="kicker"><i></i> NEOTEAM · НА БАЗЕ KEROSENE</div>
+ <h1>IV <em>LINE</em></h1>
+ <p><kbd data-k="menu">N</kbd> Меню &nbsp; <kbd data-k="quick">U</kbd> Быстрый выбор</p>
+ <div class="row"><button id="launchLine" class="primary">Играть с IV Line 2.0</button><button id="pin2" class="glass">Включить IV Line</button></div>
+ </div>
+ <div class="classic"><strong>IV LINE</strong><small>NEOTEAM <b>2.0</b></small><span>Быстрые действия</span><span>Игрок и бессмертие</span><span>Создать транспорт</span><span>Арсенал</span><span>Репутация</span><span>Розыск</span><span>Транспорт и тюнинг</span><span>Деньги</span><span>Отношения</span><span>Миссии NeoTeam</span></div>
+ </div>
+ <div class="heading"><h2>Клавиши модов</h2><span>Отдельно для каждой сборки</span></div>
+ <div class="modkeys"><label>IV Line и Kerosene<select id="menu" aria-label="Меню тренера"></select></label><label>Быстрый доступ<select id="quick" aria-label="Быстрый выбор"></select></label><label>Смена героя<select id="swap" aria-label="Сменить героя"></select></label></div>
+ <div class="heading"><h2>Миссии NeoTeam</h2><button class="glass" id="openMissions">Открыть папку</button></div>
+ <p>В игре нажми N → Миссии NeoTeam. Встань на старт, выбери цель и добавь точку. Повтори для следующих этапов. Задай лимит времени и запиши маршрут в один из пяти слотов. Файлы .ivm можно передавать друзьям.</p>
+ <div class="heading"><h2>Под рукой</h2><span>IV Line 2.0 · сюжетный режим</span></div>
+ <div class="features">
+ <article><i class="ico icon-gauge"></i><h3>Создать транспорт</h3><p>Найди модель по названию или классу. Enter создаёт машину, стрелка вправо добавляет её в избранное. Повтор доступен в быстрых действиях.</p></article>
+ <article><i class="ico icon-users"></i><h3>Репутация</h3><p>Запомни оценки обоих. Выбери «Профессионал» или «Психопат». Можно изменить каждого героя отдельно или закрепить значения. Снимок хранится до выхода из игры.</p></article>
+ <article><i class="ico icon-camera"></i><h3>Второй дубль</h3><p>Три слота для времени, погоды, волн и последней анимации. Заезды на разгон идут в отдельный зачёт.</p></article>
+ </div>
+ <p class="fine">LB + вправо на геймпаде. Клавиши в меню — стрелки, Enter и Backspace. Изменения счёта и репутации могут сохраниться в ветке «Хаос».</p>
+ <div class="heading"><h2>IV Line Classic</h2><span>Редактор Luau · VISE</span></div>
+ <div class="bar"><button id="remix">Изменить код Classic</button><button id="mixOpen">Подборка анимаций Classic ↗</button></div>
+</section>
+<section id="story" hidden>
+ <div class="heading"><h2>Сюжет и хаос</h2><span id="branch"></span></div>
+ <div class="config"><h3>Сохрани точку перед важным выбором</h3>
+ <p>«Сюжет» использует основные сейвы. «Хаос» начинает с копии при первой подготовке модов. Дальше прогресс хранится раздельно. Перед копированием выйди из игры.</p>
+ <div class="bar"><input id="saveName" placeholder="Например, перед финалом" aria-label="Имя точки" maxlength="60"><button id="pointMain">Снять копию сюжета</button><button id="pointMods">Снять копию хаоса</button></div>
+ <div id="points"></div></div>
+ <div class="heading"><h2>Игровой профиль</h2><button class="primary" id="startKer">Выбрать Kerosene</button></div>
+ <div class="features">
+ <article><i class="ico icon-badge-check"></i><h3>Профессионал</h3><p><kbd data-k="menu">N</kbd> → Игрок → Джейсон и Лусия → Психологический портрет. Выбери «Профессионал» для каждого и подтверди. «Зафиксировать портрет» удерживает оценку. Исход финала зависит и от других условий.</p></article>
+ <article><i class="ico icon-users"></i><h3>Смена персонажа</h3><p><kbd data-k="menu">N</kbd> → Игрок → Смена модели → Выбрать модель. Для возврата используй «Вернуть исходного персонажа». Экспериментируй вне миссий.</p></article>
+ <article><i class="ico icon-clapperboard"></i><h3>Поза для съёмки</h3><p><kbd data-k="menu">N</kbd> → Игрок → Анимации → Лёжа. Выход через «Остановить анимацию». Эта поза подходит для постановочного кадра.</p></article>
+ </div>
+ <p class="fine">Ранг водителя в IV Line относится только к заездам. Изменения игровых характеристик в Kerosene затрагивают отдельную копию. Чтобы оставить основной сюжет без изменений, восстанови точку в «Хаос».</p>
+</section>
+<section id="beta" hidden>
+ <div class="heading"><h2>Архив беты</h2><span>Движение · 01</span></div>
+ <div class="billboard testPose"><div><div class="kicker"><i></i> ЭКСПЕРИМЕНТ · PROJECT IV RUNTIME</div>
+ <h1>LOW <em>PROFILE</em></h1>
+ <p>Пешком нажми Ctrl для приседа. Удерживай полсекунды для попытки лечь. Нажми ещё раз, чтобы встать.</p>
+ <div class="row"><button id="betaStance" class="primary">Выбрать мод на Ctrl</button><button id="betaClips" class="glass">Весь набор ↗</button></div></div></div>
+ <div class="heading"><h2>Переходы и движение</h2><span>3D-просмотр на six.mics.dev</span></div>
+ <div class="features">
+ <article><h3>Присесть → лечь</h3><p>Переход из приседа на месте.</p><button class="glass" data-clip="transition@crouch_to_prone">Посмотреть ↗</button></article>
+ <article><h3>Движение лёжа</h3><p>В словаре ходьбы 41 клип. Боковые движения и движение назад вынесены отдельно.</p><button class="glass" data-clip="walk">Посмотреть ↗</button></article>
+ <article><h3>Лечь → присесть</h3><p>Обратный переход в положении без движения.</p><button class="glass" data-clip="transition@prone_to_crouch">Посмотреть ↗</button></article>
+ </div>
+ <p class="fine">Мод запрашивает у игры нужную позу через ModSDK. Удержание Ctrl проверено отдельно. Переходы и передвижение в открытом мире ждут проверки. Совместим с Jack Trainer. Для возврата к обычному управлению выключи мод и перезапусти игру.</p>
+</section>
+<section id="coop" hidden>
+ <div class="billboard road"><div><div class="kicker"><i></i> ЭКСПЕРИМЕНТ · 2 ИГРОКА</div><h1>VICE<em>TWICE</em></h1><p>Версия 0.4.0 · ViceHook 0.3.2<br>Для двух ПК в одной сети. Сюжет ведёт хозяин игры.</p>
+ <div class="row"><button id="pair" class="primary">Выбрать ViceTwice</button><button data-source="coop" class="glass">Автор <i class="ico icon-external-link"></i></button></div></div></div>
+ <div class="heading"><h2>Параметры сеанса</h2><span>Меню в игре &nbsp; <kbd>End</kbd></span></div>
+ <div class="config"><label>Режим<select id="net"><option value="echo">Эхо · проверка в одиночку</option><option value="off">Без соединения</option><option value="host">Ведущий в локальной сети</option><option value="join">Подключиться к другу</option></select></label>
+ <label id="addressLine" hidden>IPv4 ведущего<input id="address" placeholder="192.168.1.10" maxlength="15"></label>
+ <p id="netNote"></p></div>
+ <p class="fine">Обоим нужна версия 0.4.0 и игра 1.0.2.1. Для совместимости оверлея генерация кадров будет выключена только в этом профиле. У ViceTwice нет опубликованной контрольной суммы. Сеть и правила брандмауэра лаунчер не меняет.</p>
+</section>
+<section id="sdk" hidden>
+ <div class="heading"><h2>Мастерская</h2><button class="glass" id="sdkInstall">Распаковать SDK</button></div>
+ <p>VISE 0.4.0, ViceHook 0.3.2 и ModSDK 1.6.0 beta. Создай проект на Luau или сделай свою версию IV Line.</p>
+ <div class="bar"><button id="new">Новый</button><button id="example">Исходник IV Line</button><button id="restore">Мой проект</button><button data-folder="project">Папка</button><button data-source="sdk">VISE ↗</button></div>
+ <div class="editor"><div><input id="title" maxlength="60" aria-label="Имя мода" value="Мой первый мод"><span>main.luau</span></div>
+ <textarea spellcheck="false" id="code" aria-label="Код Luau"></textarea>
+ <div class="tools"><button id="check">Проверить</button><button id="write">Сохранить</button><button id="pack">Собрать ZIP</button><button id="activate">Включить мой скрипт</button></div></div>
+ <p class="fine" id="report" role="status">При сохранении предыдущая копия останется в папке проекта. Проверка компилирует код без запуска.</p>
+</section>
+<section id="log" hidden><div class="heading"><h2>Консоль</h2><button id="clear" class="glass">Очистить окно</button></div>
+<input id="search" placeholder="Поиск по событиям" aria-label="Фильтр событий"><pre id="output" tabindex="0"></pre></section>
+</main>
+<footer><span id="status">Читаю профили…</span><button class="glass" id="stage">Подготовить</button><button class="primary" id="play"><i class="ico icon-play"></i> Играть</button></footer>
+<div id="toast" role="status"></div>
+</body></html>

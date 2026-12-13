@@ -1,0 +1,122 @@
+/* Solaris timing, using the launcher palette. The scenic image stays stationary. */
+.rail { isolation: isolate; }
+#navGlow {
+  position: absolute;
+  left: clamp(12px,1.08vw,21px);
+  right: clamp(12px,1.08vw,21px);
+  border-radius: 12px;
+  pointer-events: none;
+  z-index: -1;
+  background: linear-gradient(105deg, #ff647b36, #ff459219 95%);
+  box-shadow: inset 0 0 0 1px #ff799334;
+}
+#navGlow::before {
+  content: "";
+  position: absolute;
+  height: 50%;
+  left: 0;
+  top: 25%;
+  width: 3px;
+  background: var(--sunset);
+  border-radius: 3px;
+  box-shadow: 0 0 13px #ff5489af;
+}
+.mini-start { display: flex; align-items: center; gap: 20px; margin-right: auto; }
+#miniPlay { min-width: 133px; }
+#miniName { color: #c9c1d9; font-weight: 500; }
+#miniName:hover { color: #ff9aab; }
+body:is([data-page="home"],[data-page="heroes"],[data-page="builds"]) .mini-start { display: none; }
+#lights { position: absolute; overflow: hidden; inset: 0 0 var(--dock); }
+#lights i { pointer-events: none; position: absolute; display: block; opacity: 0; }
+.light-ring {
+  bottom: -30px;
+  aspect-ratio: 1;
+  animation: rise var(--rise) linear var(--delay) infinite;
+}
+.light-ring::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 100%;
+  border: 1.5px solid #ffbdc3;
+  box-shadow: 0 0 6px #ff5b86b3, inset 0 0 4px #ff80b4a1;
+  animation: turn var(--turn) ease-in-out infinite alternate;
+}
+.light-ring:nth-of-type(3n)::before { border-color: #9adeff; box-shadow: 0 0 6px #489cffe0; }
+.light-streak {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #ff9baa 76%, transparent);
+  animation-name: streak;
+  animation-timing-function: ease-in;
+  animation-iteration-count: infinite;
+}
+.light-streak:nth-of-type(even) { background: linear-gradient(90deg, transparent, #a5eaff 75%, transparent); }
+@keyframes rise {
+  0% { transform: translate3d(0,0,0); opacity: 0; }
+  20% { opacity: var(--peak); }
+  40% { transform: translate3d(var(--sway),-44vh,0); }
+  70% { opacity: var(--peak); }
+  100% { transform: translate3d(calc(-1 * var(--sway)),-108vh,0); opacity: 0; }
+}
+@keyframes turn { from { transform: scaleX(1); } to { transform: scaleX(-1); } }
+@keyframes streak {
+  0% { transform: translate3d(-105%,0,0) rotate(-8deg); opacity: 0; }
+  5% { opacity: .46; }
+  13%,100% { transform: translate3d(95vw,-11vh,0) rotate(-8deg); opacity: 0; }
+}
+body:not([data-page="home"],[data-page="heroes"]) #lights,
+body:is(.revealing,.in-game,.minimized,.quiet) #lights { display: none; }
+.brand button::after { animation-duration: 6s; }
+#play kbd { animation: enter-pulse 1.4s ease-in-out infinite alternate; }
+@keyframes enter-pulse { from { opacity: .56; } to { opacity: 1; background: #ffeede44; } }
+.scene-card.chosen::before, .cast-chip.chosen::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  box-shadow: inset 0 0 17px #ff7e9c9c;
+  border-radius: inherit;
+  animation: selection-glow 1.6s ease infinite alternate;
+}
+@keyframes selection-glow { from { opacity: .12; } to { opacity: .8; } }
+.opening { position: relative; }
+.opening::before {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg,transparent,#ff719b 22%,#fff5ff,#78e9ff 78%,transparent);
+  box-shadow: 0 0 15px #fd78af;
+  animation: panel-line .36s var(--open-delay) ease-out both;
+}
+@keyframes panel-line {
+  from { transform: scale(0,15); opacity: 0; }
+  26% { transform: scale(.9,6); opacity: 1; }
+  to { transform: scale(1,1); opacity: 0; }
+}
+body:is(.quiet,.in-game,.minimized) #app *,
+body:is(.quiet,.in-game,.minimized) #app *::before,
+body:is(.quiet,.in-game,.minimized) #app *::after { animation-play-state: paused; }
+body.quiet #app *, body.quiet #app *::before, body.quiet #app *::after { animation: none; transition-duration: 0s; }
+body.quiet .opening::before { content: none; }
+@media (max-width: 1000px) {
+  #miniName { display: none; }
+  #miniPlay { min-width: 107px; }
+  .console-tools { gap: 8px; }
+  .workspace .console-tools select { width: 152px; }
+}
+@media (max-height: 850px) {
+  .sheet { padding-bottom: 16px; }
+  .sheet .switch { min-height: 42px; }
+  .sheet .backgrounds button { min-height: 69px; }
+}
+@media (max-height: 680px) {
+  .sheet .switch { min-height: 37px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #lights { display: none; }
+}

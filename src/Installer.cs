@@ -25,7 +25,13 @@ internal static class Installer
     [STAThread]
     private static int Main(string[] args)
     {
-        bool english = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName != "ru";
+        if(args.Length>=2 && args[0]=="--lang"){
+            int choice=Array.FindIndex(SetupLanguage.Codes,c=>String.Equals(args[1],c,StringComparison.OrdinalIgnoreCase));
+            if(choice<0)return 2;
+            SetupLanguage.Selected=choice;
+            string[] rest=new string[args.Length-2]; Array.Copy(args,2,rest,0,rest.Length);args=rest;
+        }
+        bool english = SetupLanguage.Selected!=0;
         if (args.Length != 0 && args[0] == "--extract")
         {
             if ((args.Length != 2 && args.Length != 4) || (args.Length == 4 && args[2] != "--game")) return 2;
@@ -43,6 +49,9 @@ internal static class Installer
             var window = new SetupWindow(new InstallPackage(), english);
             if (args.Length == 2 && args[0] == "--render-preview")
             {
+                int selected=SetupLanguage.Selected;
+                for(int i=0;i<SetupLanguage.Codes.Length;i++)window.ChangeLanguage(i);
+                window.ChangeLanguage(selected);
                 window.RenderPreview(args[1]);
                 return 0;
             }
@@ -110,7 +119,16 @@ internal static class Installer
             _destination.TextChanged += ValidateSoon;
             _game.TextChanged += ValidateSoon;
             _validate.Tick += delegate { _validate.Stop(); RefreshOptions(); };
-            _language.Click += delegate { _english = !_english; Render(); };
+            _language.Click += delegate {
+                var menu=new ContextMenu {PlacementTarget=_language, Placement=PlacementMode.Bottom};
+                for(int i=0;i<SetupLanguage.Codes.Length;i++){
+                    int selection=i;
+                    var row=new MenuItem{Header=SetupLanguage.Labels[i],IsChecked=SetupLanguage.Selected==i};
+                    row.Click+=delegate {ChangeLanguage(selection);};
+                    menu.Items.Add(row);
+                }
+                menu.IsOpen=true;
+            };
             _wiki.Click += delegate { OpenTarget("https://github.com/GenryTheFox0/Project-IV/wiki"); };
             _primary.Click += async delegate { await RunPrimaryAction(); };
             _secondary.Click += delegate { if (_result != null) OpenTarget(_result.Destination); };
@@ -239,12 +257,21 @@ internal static class Installer
             _root.Children.Add(footer);
         }
 
+        internal void ChangeLanguage(int selection){
+            if(_working)return;
+            SetupLanguage.Selected=selection;
+            _english=selection!=0;
+            _message="";
+            Render();
+        }
+
         private void Render()
         {
             _heroCaption.Text = "XBOX SERIES X  //  DIRECT3D 12";
             _heroTitle.Text = T("GTA VI\nНА WINDOWS", "GTA VI\nON WINDOWS");
-            _language.Content = T("EN", "RU");
-            AutomationProperties.SetName(_language, T("Интерфейс на английском", "Switch to Russian"));
+            _language.Content=SetupLanguage.Labels[SetupLanguage.Selected]+"  ▾";
+            _language.MinWidth=145;
+            AutomationProperties.SetName(_language,SetupLanguage.Labels[SetupLanguage.Selected]);
             _wiki.Content = "Wiki ↗";
             _exit.Content = _working ? T("ОТМЕНА", "CANCEL") : T("ВЫХОД", "EXIT");
             _exit.IsEnabled = !_applying;
@@ -252,6 +279,14 @@ internal static class Installer
             _secondary.Visibility = _result == null ? Visibility.Collapsed : Visibility.Visible;
             _secondary.Content = T("ПАПКА", "FOLDER");
             _status.Text = _message;
+            // Detached cards still own their WPF controls. Detach the
+            // reusable inputs before placing them on a new step or locale.
+            foreach (var element in new FrameworkElement[] { _game, _destination, _gameStatus, _disk, _payloadStatus, _shortcut, _launch, _progress, _progressText, _progressDetail }) {
+                var parent=element.Parent as Panel;
+                if(parent!=null)parent.Children.Remove(element);
+                var border=element.Parent as Border;
+                if(border!=null)border.Child=null;
+            }
             _content.Children.Clear();
             RenderSteps(_result != null ? 2 : _working ? 1 : 0);
             if (_result != null) RenderDone();

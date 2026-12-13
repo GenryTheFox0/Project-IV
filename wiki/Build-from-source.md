@@ -1,20 +1,22 @@
-# Build from source
+## Build from source
 
-Source for Setup is under `src/InstallPackage.cs` and `src/Installer.cs`. Launcher code and the classic interface live under `src/Launcher`. `runtime/` contains the compatibility layer and its upstream credits. Each release links to a corresponding source tag. [Project IV repository](https://github.com/GenryTheFox0/Project-IV)
+Use the Rust version in [rust-toolchain.toml](https://github.com/GenryTheFox0/Project-IV/blob/v0.6.3.12/runtime/rust-toolchain.toml), MSVC x64 Build Tools with the Windows SDK, DXC on PATH or in the DXC environment variable, the .NET 9 SDK and PowerShell 7. Build outside a running installation. The tested developer build uses x86-64-v3. Match the CPU target to your hardware.
 
-On Windows, install the .NET 9 SDK, Rust version from `runtime/rust-toolchain.toml`, and Visual Studio C++ Build Tools. The final installer is compiled with the Windows .NET Framework C# compiler.
-
-```powershell
+~~~powershell
+$env:VODKA_BUILD_ID = 'dbaf59c4-IV06312'
+$env:RUSTFLAGS = '-C target-cpu=x86-64-v3'
+$env:CARGO_PROFILE_RELEASE_LTO = 'fat'
+$env:CARGO_PROFILE_RELEASE_CODEGEN_UNITS = '1'
 Push-Location runtime
-cargo build --release --locked -p victory
+cargo build --locked --release --target x86_64-pc-windows-msvc -p larp --bin vodka
 Pop-Location
-.\Build-Release.ps1 -RuntimeExe .\runtime\target\release\victory.exe
-```
+if ($LASTEXITCODE) { throw 'Runtime build failed' }
+.\Build-Release.ps1 -RuntimeExe .\runtime\target\x86_64-pc-windows-msvc\release\vodka.exe
+~~~
 
-The output contains the portable ZIP, standalone Setup EXE, and `SHA256SUMS.txt`. To test the same installer engine without creating a shortcut, use `--extract` with a disposable directory.
+The build script verifies the runtime version, packages the DXC outputs and launcher, then embeds the payload filename, download URL, byte count and SHA-256 into Setup. The installer uses the .NET Framework compiler available on Windows. Do not commit generated files, caches, personally configured bindings or game data.
 
-```powershell
-.\dist\Project-IV-Setup-0.1.0-preview.4.exe --extract 'E:\Test\Project IV'
-```
 
-An Xbox build is used for local play testing. Keep it outside the source checkout and the package. Run the installed launcher through its normal entry point with your own files. [First launch guide](Install-and-first-launch)
+## Prime resource check
+
+The packaging script compares 182 reference files with SHA-256 values in the manifest. Use an unmodified clone for a reference build. The packaged trainer is the existing IV Line 2.0 bundle in the Prime workshop. The separate src/IVLine project is the development source for the native plug-in. It is not compiled by the launcher packaging script.

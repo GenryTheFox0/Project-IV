@@ -1,0 +1,55 @@
+legend|0|0|0|trophy|Vice Got a Price!|Собери остальные 54 достижения Леониды.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488979-vice-got-a-price
+fishing|1|5|1|fish|Just Like Paradise|Заверши задание Gone Fishing.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488925-just-like-paradise
+ch1|1|20|1|sunset|Paradise Lost|Пройди первую главу.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488926-paradise-lost
+ch2|1|20|1|banknote|T**s Ass Drug Money|Пройди вторую главу.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488927-ts-ass-drug-money
+ch3|1|20|1|tree-palm|Vice City, Baby!|Пройди третью главу.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488928-vice-city-baby
+ch4|1|20|1|mountain|Top Of The World, Ma|Пройди четвёртую главу.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488929-top-of-the-world-ma
+final|1|50|1|flag|You Gotta Know When to Get Off|Заверши последнюю сюжетную миссию.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488930-you-gotta-know-when-to-get-off
+trust|1|10|1|coffee|Trust|Заверши задание Breakfast Run.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488931-trust
+cartel|1|25|1|landmark|Break the Bank|Заверши задание The Cartel Heist.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488932-break-the-bank
+child|1|15|1|heart|Family Matters|Заверши задание Child’s Play.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488933-family-matters
+headliners|1|15|1|mic|DWNFALL|Заверши задание Headliners.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488934-dwnfall
+vcia|1|25|1|plane|Hi-Jacked|Заверши задание VCIA Takedown.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488935-hi-jacked
+storm|1|25|1|snowflake|Snow Storm|Заверши задание Operation Savage Glory.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488936-snow-storm
+road|2|100|0|route|A Long Road|Доведи общее прохождение до 100%.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488937-a-long-road
+stunts|2|40|0|bike|Cunning Stunts|Выполни 250 трюков.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488938-cunning-stunts
+all|2|20|0|shapes|Master of None|Попробуй каждый вид активности хотя бы раз.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488939-master-of-none
+range|2|40|0|target|The Shootist|Получи золото во всех испытаниях тира.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488940-the-shootist
+drone|2|15|0|wind|Top Fun|Выиграй по гонке дронов на всех площадках Top Fun.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488941-top-fun
+races|2|20|0|gauge|Earn Cash, Not Kudos|Выиграй 20 разных гонок.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488942-earn-cash-not-kudos
+cal|2|10|0|waves|Baited My Tackle|Победи Кэла в рыбацком испытании.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488943-baited-my-tackle
+arcade|2|10|0|gamepad-2|Stick Fiddler|Пройди любую аркадную игру.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488944-stick-fiddler
+meditate|2|10|0|flower-2|Positive Mental Attitude|Помедитируй в каждой точке Леониды.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488951-positive-mental-attitude
+cards|2|30|0|layers|Don't Touch My Deck|Собери три полных набора карточек.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488953-dont-touch-my-deck
+scan|2|30|0|scan|You WAiNKer!|Отсканируй 100 мест с помощью WAiNK.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488954-you-wainker
+challenges|2|5|0|list-checks|One Last Thing|Заверши 50 испытаний.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488955-one-last-thing
+andy|3|15|1|sunrise|Road to Rehabilitation|Пройди последнее задание Энди.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488945-road-to-rehabilitation
+kenton|3|15|1|anchor|This Was No Boat Accident|Заверши линию Кентона.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488946-this-was-no-boat-accident
+billy|3|15|1|compass|The Lone Rider|Пройди последнее задание Билли.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488947-the-lone-rider
+strangers|3|30|0|users|Strangers & Freaks|Заверши восемь линий незнакомцев.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488948-strangers-freaks
+randy|3|20|1|car|Supply & Demand|Заверши линию Рэнди.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488949-supply-demand
+tyrone|3|15|1|disc-3|Spin On This!|Заверши линию Тайрона.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488950-spin-on-this
+bret|3|15|1|paw-print|Fair Game|Выполни заказ Брета на уникальное животное.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488952-fair-game
+hot|4|20|0|flame|Hot Together|Вместе с напарником уйди от четырёх звёзд розыска.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488956-hot-together
+shops|4|20|0|shopping-bag|Retail Therapy|Вместе с напарником ограбь три магазина подряд за один розыск.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488957-retail-therapy
+rides|4|20|0|car-front|Whip It Good|Открой 100 разных автомобилей.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488958-whip-it-good
+focus|4|10|0|focus|Gunslinger|Победи пятерых противников за одну концентрацию.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488959-gunslinger
+flight|4|10|1|plane-takeoff|Catch Me If You Can|Соверши внеплановый вылет из VCIA.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488960-catch-me-if-you-can
+tank|4|10|1|thermometer|Challenging Tank|В этих Rhino жарковато.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488961-challenging-tank
+sneak|4|10|0|gem|Sneakthief|Ограбь ювелирный магазин незаметно.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488962-sneakthief
+vault|4|40|0|vault|Maximum Withdrawal|Успешно заверши пять ограблений банковских хранилищ.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488963-maximum-withdrawal
+cash|4|10|0|truck|A Classic Blitz Play|Скройся после ограбления инкассатора.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488964-a-classic-blitz-play
+gangs|4|20|0|map-pin|Pest Control|Ограбь по одной нелегальной операции каждой банды.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488966-pest-control
+dime|4|20|0|coins|Dime on the Dollar|Получи 250 000 долларов за меченые купюры.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488975-dime-on-the-dollar
+map|5|20|0|map|The Goodtime State|Исследуй всю карту Леониды.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488965-the-goodtime-state
+spend|5|15|0|wallet|Treat Yo Self|Потрать в магазинах 100 000 долларов.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488976-treat-yo-self
+garages|5|15|0|warehouse|Little Boxes|Купи все гаражи.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488977-little-boxes
+scooter|5|15|0|key-round|On the Spot|Зарегистрируй десять машин в Scooter Bros.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488978-on-the-spot
+cocktail|6|5|1|martini|In The Beginning…|Выпей коктейль с видом на Ocean Beach.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488967-in-the-beginning%e2%80%a6
+showroom|6|5|1|store|Capital Offense|Забери машину из салона по классике.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488968-capital-offense
+bowling|6|5|1|circle-dot|Let's Go Bowling|Доведи бросок в боулинге Kolt & Associates.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488969-let%e2%80%99s-go-bowling
+best|6|5|1|dumbbell|Personal Best|Партнёрство на широкую аудиторию.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488970-personal-best
+actions|6|5|1|scale|Actions Speak Louder|Выбор сделан. К лучшему или к худшему.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488971-actions-speak-louder
+luck|6|5|1|dices|Bad Luck, I Guess|Со второго раза получилось.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488972-bad-luck-i-guess
+truth|6|5|1|orbit|The Truth Is Out There|Что это только что было?|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488973-the-truth-is-out-there
+ten|6|5|1|waypoints|Ten Pin|Выполни особый приём ближнего боя из транспорта.|https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488974-ten-pin

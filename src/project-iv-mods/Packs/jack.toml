@@ -1,0 +1,7 @@
+id = "sdk_trainer"
+name = "Trainer"
+version = "0.4.0"
+api = 1
+entry = "sdk_trainer.dll"
+# The game functions, the weather table and the async ped spawn are for this build.
+games = ["1794606036"]

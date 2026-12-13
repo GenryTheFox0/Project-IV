@@ -1,0 +1,18 @@
+[
+  {
+    "file": "Unlock.wav",
+    "title": "Xbox achievement notification, community recording",
+    "source": "https://gist.github.com/TripleSeeker1/7fb78233ba83eca048b27edae3a449d4",
+    "duration": 0.36,
+    "sample_rate": 44100,
+    "sha256": "16c8ab1d1a390eef98fbae905bfd49acc75e35bc4527d9aac7723f3e0b215cab"
+  },
+  {
+    "file": "Legend.wav",
+    "title": "Xbox X/S Rare Achievement Sound, RooneyDonal21",
+    "source": "https://tuna.voicemod.net/sound/7c998a6b-a745-4ba5-bca3-5c936c8117c7",
+    "duration": 6.526,
+    "sample_rate": 48000,
+    "sha256": "73513306914ec62448d9393c325b86f9120af06035a07a766c4fd425954a5312"
+  }
+]

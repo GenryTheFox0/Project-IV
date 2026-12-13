@@ -1,9 +1,13 @@
 {
-  "release": "0.1.0-preview.4",
-  "classicLauncherSha256": "2E1EAD8A0A804800CFB22905590EC13585FA05E653F2CD2DE659F5DA6D49FA47",
-  "classicLauncherBuild": "2026-11-22T19:25:39+03:00",
-  "baseCommit": "5257062436936cf22b725a12c48a5f7ff55d8a56",
-  "basePatchSha256": "BA5C111030910A39ED209D4EC549279D640E587164B77648E29BEBF2A3FB6283",
-  "runtimeSha256": "468DE7DC29E9AE749396E7C6133FA27D3AFCA7C1F604DF566EB79AFDAD7DD927",
-  "target": "x86_64-pc-windows-msvc"
+  "release": "0.6.3.12",
+  "launcher": "Prime 3.2.0",
+  "sourceDate": "2026-12-12",
+  "launcherSourceSHA256": "1524adc8a82aa445525502d81524d43787676072274eee13611ca4268a606e14",
+  "upstream": "skuza-oss/vodka",
+  "baseCommit": "dbaf59c4e3e979c12c11649022edfbea8aa40e93",
+  "backports": "ad61e45734ef790fe2de3f16e425eb566e48fc2d",
+  "runtimeSha256": "43f3fb7fe226fda5420c25532852a03b23ff5620b293898366ef77f4f17a0acf",
+  "target": "x86_64-pc-windows-msvc",
+  "trainerPackageSHA256": "d4683183194cd113b681887d21ac7bf3aad9ff2419d0397a09ae79d8e9f408df",
+  "assets": "assets/prime-source.json"
 }

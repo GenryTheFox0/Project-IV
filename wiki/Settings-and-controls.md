@@ -1,24 +1,30 @@
-# Settings and controls
+## Prime and settings
 
-## Launcher and game language
+V2 keeps Prime's original startup film, scene selector, eight character dossiers, five locations and video backgrounds. Open **Медиа** for music, replay and interface effects. The default soundtrack comes from the trailer mix. A local recording can be selected in the player or placed in the Music folder.
 
-The **RU / EN** switch changes the launcher. **Settings → Game language** changes the language requested from the game on the next launch. The list comes from the manifest in the Xbox folder you selected. The test package declared 39 locale and region entries. French was verified on the title screen. Text and audio resources come from the supplied Xbox build.
+**Настройки** holds display, upscaling, camera, effects, CPU/GPU, language and controller options. The default targets 1920 × 1080 with DLAA at 1:1, hardware RT and frame generation off. Apply changes before starting the game. **Управление** includes device selection, key editing and conflict hints. Keyboard and mouse combine native handling and controller-compatible game actions.
 
-## Input modes
+| Default | Action |
+|---|---|
+| WASD | Movement |
+| V | Switch camera |
+| Ctrl | Crouch |
+| Esc | Pause |
+| M | Map |
+| Enter | Confirm |
+| N / U | IV Line menu / quick menu in a modded session |
 
-| Mode | Behavior |
-| --- | --- |
-| Auto | Mixed input |
-| Keyboard and mouse | Uses the PC keyboard and mouse bindings |
-| Gamepad | Controller-only mode, with XInput and native Sony input when available |
-| DualSense / Edge | Uses the runtime's native Sony HID path |
+## Mods and workshop
 
-**Capture the mouse** applies to Auto and keyboard and mouse. **Edit key bindings** opens your editable `State\bindings.ini`. Defaults include WASD to move, M for map and Esc for the game menu. F1 opens runtime settings. [Runtime settings reference](https://github.com/GenryTheFox0/Project-IV/blob/main/runtime/docs/settings.md)
+**Моды** opens the bundled Project IV Mods application. Select IV Line 2.0, enable mods and start from that window. **Project IV Line.exe** is a shortcut for the same trainer profile. The default gamepad menu shortcut is LB + D-pad right. A regular start from the main launcher leaves mods off. The mod manager creates a separate copy of the story data on first use. Later progress remains separate.
 
-## Frame generation
+![Workshop](https://raw.githubusercontent.com/GenryTheFox0/Project-IV/v0.6.3.12/assets/workshop-v2.png)
 
-The launcher offers Off and 2×–6×. The NVIDIA driver caps the available multiplier for your GPU. Use **FPS** for the game's rendered rate and **FG** for the displayed rate with generated frames. Record performance with FG off when comparing builds.
+The catalog has 72,734 reference rows including 60,778 dictionaries and 1,424 animation entries. Availability varies by build. The workshop supports a Luau project, syntax checks, SDK extraction, IV Line Classic source and ZIP export. The beta archive and local co-op options are experimental. Only enable native plug-ins you trust.
 
-## Media
+## Local achievements
 
-The launcher has the original Together, Lucia and Jason scene controls. It can show official online clips, a local photo or video, or the `media` and `cast` folders you choose with **Settings → Classic media folder**. The soundtrack panel opens the artist's Bandcamp player on demand and can also play an audio file you select from your PC. [Official Justice single](https://etjusticepourtous.bandcamp.com/album/flower-in-a-hurricane-feat-tame-impala-sza-king-gizzard-the-lizard-wizard-from-gtavi)
+![Gallery with a sample profile](https://raw.githubusercontent.com/GenryTheFox0/Project-IV/v0.6.3.12/assets/awards-v2.png)
+
+**Достижения** opens 55 goals, 28 hidden entries and up to 1,000 local G. Save-title recognition covers 15 goals, including early milestones inferred from later chapters. A missing or unrecognized title can leave a goal locked. Bookmarks and notification previews are separate from confirmed progress. This tracker has no Xbox Network connection. The story launch starts a watcher for the duration of the game.
+

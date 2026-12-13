@@ -1,0 +1,6 @@
+id = "iv_stance"
+name = "Project IV | Hold Ctrl"
+version = "0.1.0"
+api = 1
+entry = "iv_stance.dll"
+games = ["1794606036"]

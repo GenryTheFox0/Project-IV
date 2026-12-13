@@ -1,49 +1,82 @@
-<p align="center"><img src="assets/cover.png" alt="Project IV" width="960"></p>
+# Project IV V2 · 0.6.3.12
 
-# Project IV
+[Русское руководство](README.ru.md) · [Download V2](https://github.com/GenryTheFox0/Project-IV/releases/tag/v0.6.3.12) · [Release notes](RELEASE_NOTES.md) · [Report a run](https://github.com/GenryTheFox0/Project-IV/issues/new/choose)
 
-[Русский](README.ru.md) · [Wiki](https://github.com/GenryTheFox0/Project-IV/wiki) · [Downloads](https://github.com/GenryTheFox0/Project-IV/releases)
+![Prime launcher](assets/launcher-v2.png)
 
-[Telegram](https://t.me/neoteamgenrythefox) · [Team GenryTheFox Discord (Project 2099 server)](https://discord.gg/2Yy45gJap3)
+Project IV is an experimental Windows x64 compatibility project for a user-supplied, unpacked Xbox Series 1.0.2.1 copy of Grand Theft Auto VI. V2 brings the Prime 3.2 launcher, Project IV Runtime 0.6.3.12, Project IV Mods 1.2, IV Line 2.0 and Achievements 2.1 into one installation. Game binaries, RPF files, keys, saves and machine caches are excluded.
 
-Project IV is an experimental, open-source Windows x64 compatibility build for a user-supplied Xbox Series copy of GTA VI, version 1.0.2.1. I'm sharing the first community preview to help people trying to get it running on everyday hardware. Testing on other PCs and looking at the source will help us reach **30 rendered FPS** with a readable HUD, clean textures and stable audio.
+## First launch
 
-## Play
+1. Download **Project-IV-Setup-0.6.3.12.exe**. It finds the matching ZIP beside it or downloads the ZIP from GitHub and verifies its size and SHA-256. For a portable installation extract **Project-IV-0.6.3.12-win-x64.zip** to a writable folder.
+2. Setup offers Russian, English, German, French, Spanish and Brazilian Portuguese. Prime and its companion apps use their original Russian UI. Game text has its own language option. The included Windows builds carry .NET. Use a DirectX 12 GPU, an x86-64-v3 capable CPU and Microsoft Edge WebView2 Runtime.
+3. Open **Project IV.exe**. In **Файлы игры → Выбрать папку игры** (Game files → Choose game folder), select the folder with `game_scarlett_master.exe` and `appdata0.rpf` if you skipped this in Setup.
+4. Open **Система → Компоненты → Установить обязательные** (System → Components → Install required). The default profile uses Direct3D 12 Agility SDK, SDL3, DLSS and Streamline. Wait for **4 из 4**. Each row also accepts a local folder through **Из папки**. Optional packages have their own section.
+5. Press **Играть** to launch the story profile. Allow shader preparation to finish. You can also prepare shaders from **Система**. The first run may take substantially longer than a warm run.
 
-1. Download Setup and choose where to install Project IV. Setup downloads and verifies the matching Project IV ZIP. For offline installation, put the ZIP for that release beside Setup or select it in the package card. You can also extract it to use the portable launcher. [Project IV releases](https://github.com/GenryTheFox0/Project-IV/releases)
-2. Open `Project IV.exe`. If you skipped the game folder, choose it under **Build**. The folder should contain `game_scarlett_master.exe` and `appdata0.rpf`. The launcher runs `Runtime\victory.exe` against that folder.
-3. Use **Install DLSS** on the Build tab to get the libraries from NVIDIA. The launcher UI uses Microsoft Edge WebView2. [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)
-4. Open **Settings** to choose the game language, controls and frame generation. Press **Play** when ready. The first run may spend time building shaders.
+## Prime and settings
 
-The preview targets Windows 11 with NVIDIA RTX. The current profile runs Series X at 1920 × 1080 with DLAA. Frame generation is optional and starts off. The Project IV ZIP contains the launcher, runtime and Project IV artwork. The Media tab uses the artist's Bandcamp player or a local audio file you choose. The home screen restores the original November 22 launcher layout. It uses official online clips or the classic `media` and `cast` folders you provide under Settings.
+V2 keeps Prime's original startup film, scene selector, eight character dossiers, five locations and video backgrounds. Open **Медиа** for music, replay and interface effects. The default soundtrack comes from the trailer mix. A local recording can be selected in the player or placed in the Music folder.
 
-Use the **RU / EN** switch to change the launcher interface. Game language choices come from your Xbox package manifest. The input menu offers Auto, keyboard and mouse, gamepad, and native DualSense / DualSense Edge. Setup can update an existing Project IV folder while carrying over `State` and `Music`. [Updates, settings and controls](https://github.com/GenryTheFox0/Project-IV/wiki)
+**Настройки** holds display, upscaling, camera, effects, CPU/GPU, language and controller options. The default targets 1920 × 1080 with DLAA at 1:1, hardware RT and frame generation off. Apply changes before starting the game. **Управление** includes device selection, key editing and conflict hints. Keyboard and mouse combine native handling and controller-compatible game actions.
 
-## Our test PC
+| Default | Action |
+|---|---|
+| WASD | Movement |
+| V | Switch camera |
+| Ctrl | Crouch |
+| Esc | Pause |
+| M | Map |
+| Enter | Confirm |
+| N / U | IV Line menu / quick menu in a modded session |
 
-| Component | Test system |
-| --- | --- |
-| CPU | Intel Core i5-11400F |
-| GPU | GeForce RTX 5060, 8 GB |
-| RAM | 32 GB |
-| Storage tested | ADATA SU630 and Samsung Portable SSD T7 |
+## Mods and workshop
 
-Open-world rendering varied around **10–15 FPS without frame generation**. In one DLSS 2× run, the counter showed **about 31 displayed FPS from 16 rendered FPS**. These are observations from this test PC. If you have a different setup, send the scene, hardware and FPS with FG off. [Issue tracker](https://github.com/GenryTheFox0/Project-IV/issues)
+**Моды** opens the bundled Project IV Mods application. Select IV Line 2.0, enable mods and start from that window. **Project IV Line.exe** is a shortcut for the same trainer profile. The default gamepad menu shortcut is LB + D-pad right. A regular start from the main launcher leaves mods off. The mod manager creates a separate copy of the story data on first use. Later progress remains separate.
 
-## Credits
+![Workshop](assets/workshop-v2.png)
 
-- **VIctory** by Marvisak and contributors provided the loader, Xbox runtime services, D3D12 backend and shader translation. [VIctory](https://github.com/Marvisak/VIctory)
-- **foxhound** by readmet3xt-lab and **VIctory-NVIDIA** by trustno1-coder and contributors developed the NVIDIA line with DLSS and Streamline. [foxhound](https://github.com/readmet3xt-lab/foxhound) · [VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA)
-- **VIctory-SandBar** by SandBar-developer and contributors is the runtime base for this release. Its memory work builds on earlier community contributions documented upstream, including Belobug's work and the approach explored in VIctory-xmem. [VIctory-SandBar](https://github.com/SandBar-developer/VIctory-SandBar)
-- **Project IV** by GenryTheFox adds the E06 native 1080p and HUD changes, frame preparation, texture and audio work, and the launcher and installer. The launcher layout grew out of the author's Solaris project. Darner and TUFF were used for comparison during development.
+The catalog has 72,734 reference rows including 60,778 dictionaries and 1,424 animation entries. Availability varies by build. The workshop supports a Luau project, syntax checks, SDK extraction, IV Line Classic source and ZIP export. The beta archive and local co-op options are experimental. Only enable native plug-ins you trust.
+
+## Local achievements
+
+![Gallery with a sample profile](assets/awards-v2.png)
+
+**Достижения** opens 55 goals, 28 hidden entries and up to 1,000 local G. Save-title recognition covers 15 goals, including early milestones inferred from later chapters. A missing or unrecognized title can leave a goal locked. Bookmarks and notification previews are separate from confirmed progress. This tracker has no Xbox Network connection. The story launch starts a watcher for the duration of the game.
+
+## Runtime and measured performance
+
+The first preview used VIctory-SandBar. V2 is based on VODKA 0.6.3 with [selected changes from 0.7.0](benchmarks/BACKPORTS.md). The project includes D3D12 scheduling work, compact geometry pages, changes to command recording and resource tracking, and bounded reader buffers. See [runtime source](runtime), [the test route](benchmarks/TESTING.md) and [numeric results](benchmarks/RESULTS.md).
+
+A development build on an i5-11400F, RTX 5060 8 GB and 32 GB RAM with IV Line active recorded **20.84 FPS** across 13,667 qualifying frames over 655.669 seconds. Windows at or above 7,000 draws averaged 19.58 FPS. Render and output were 1920 × 1080, DLAA and hardware RT on, frame generation off. These figures describe a development run. A sustained 30 FPS remains a goal.
+
+**Known issue.** Enter may miss NPC greetings or farewells while the secondary mouse button is held. When reporting, mention which prompt was shown and which input devices were connected.
+
+## Updates
+
+Close all Project IV apps before updating. Setup preserves `State` and `Music` on recognized installations and keeps the previous program folder alongside. Use **Система → Перенести сейвы** for manual save imports. Keep a backup before moving progress. Story saves live in `State/PC/Play/data/7952987A/saves`, the cache in `State/PC/cache`, the primary log in `State/PC/Logs`, and mod profiles under `State/Mods/Play`. The gallery stores local progress in `State/PC/Achievements/profile-2.1.json`.
 
 ## Build from source
 
-The `runtime/` folder contains the source corresponding to the released runtime. Launcher and installer code is under `src/`. Use the Rust version in `runtime/rust-toolchain.toml`, Visual Studio Build Tools with C++, and the .NET 9 SDK. [License](LICENSE) · [Third-party notices](THIRD-PARTY.md)
+Use the Rust version in [rust-toolchain.toml](runtime/rust-toolchain.toml), MSVC x64 Build Tools with the Windows SDK, DXC on PATH or in the DXC environment variable, the .NET 9 SDK and PowerShell 7. Build outside a running installation. The tested developer build uses x86-64-v3. Match the CPU target to your hardware.
 
-```powershell
+~~~powershell
+$env:VODKA_BUILD_ID = 'dbaf59c4-IV06312'
+$env:RUSTFLAGS = '-C target-cpu=x86-64-v3'
+$env:CARGO_PROFILE_RELEASE_LTO = 'fat'
+$env:CARGO_PROFILE_RELEASE_CODEGEN_UNITS = '1'
 Push-Location runtime
-cargo build --release --locked -p victory
+cargo build --locked --release --target x86_64-pc-windows-msvc -p larp --bin vodka
 Pop-Location
-.\Build-Release.ps1 -RuntimeExe .\runtime\target\release\victory.exe
-```
+if ($LASTEXITCODE) { throw 'Runtime build failed' }
+.\Build-Release.ps1 -RuntimeExe .\runtime\target\x86_64-pc-windows-msvc\release\vodka.exe
+~~~
+
+The build script verifies the runtime version, packages the DXC outputs and launcher, then embeds the payload filename, download URL, byte count and SHA-256 into Setup. The installer uses the .NET Framework compiler available on Windows. Do not commit generated files, caches, personally configured bindings or game data.
+
+## Community
+
+[NeoTeam Telegram](https://t.me/neoteamgenrythefox) · [Team Discord](https://discord.gg/2Yy45gJap3) · [First preview archive](https://github.com/GenryTheFox0/Project-IV/releases/tag/v0.1.0-preview.4)
+
+This independent community project is unaffiliated with Rockstar Games, Take-Two or Microsoft. See [LICENSE](LICENSE).
+

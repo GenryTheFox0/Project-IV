@@ -1,0 +1,237 @@
+[
+  {
+    "id": "agility",
+    "title": "Direct3D 12 Agility SDK 1.620.2",
+    "folder": "D3D12",
+    "url": "https://api.nuget.org/v3-flatcontainer/microsoft.direct3d.d3d12/1.620.2/microsoft.direct3d.d3d12.1.620.2.nupkg",
+    "baseUrl": "",
+    "pin": "",
+    "members": [
+      {
+        "name": "D3D12Core.dll",
+        "entry": "build/native/bin/x64/D3D12Core.dll",
+        "hash": "70A6D47D335B4A15180544C01A35B84474522A369DC582D85FE057313A3AEAA0"
+      },
+      {
+        "name": "LICENSE.txt",
+        "entry": "LICENSE.txt",
+        "hash": "C30B054818F141F016901BBB6260069BED3BDB0EE30BBAD52F389258EC1A50AF"
+      }
+    ]
+  },
+  {
+    "id": "sdl",
+    "title": "SDL3 3.4.20",
+    "folder": "",
+    "url": "https://github.com/libsdl-org/SDL/releases/download/release-3.4.20/SDL3-3.4.20-win32-x64.zip",
+    "baseUrl": "",
+    "pin": "",
+    "members": [
+      {
+        "name": "SDL3.dll",
+        "entry": "SDL3.dll",
+        "hash": "66844F10251CC1C10619ED5D8E4E3224F564900EE6D69BA87D63DE782ADDAE40"
+      },
+      {
+        "name": "LICENSE.txt",
+        "entry": "LICENSE.txt",
+        "hash": "1C040B8271B37E5076359F8FD54240E371114112924D2DF81EF87C7D6A1DFDFD"
+      }
+    ]
+  },
+  {
+    "id": "dlss",
+    "title": "NVIDIA DLSS 310.9.16",
+    "folder": "dlss",
+    "url": "",
+    "baseUrl": "https://github.com/NVIDIA/DLSS/raw/9981c6350dc58c0ce21f024fd65e31e851c31689/lib/Windows_x86_64/rel",
+    "pin": "",
+    "members": [
+      {
+        "name": "nvngx_dlss.dll",
+        "entry": "",
+        "hash": "D00B5B0AB29C3CA101B70C3A5ECB3A01B7EF33766A3383A28A18623083E6123E"
+      }
+    ]
+  },
+  {
+    "id": "dlss-rr",
+    "title": "NVIDIA DLSS Ray Reconstruction 310.9.16",
+    "folder": "dlss",
+    "url": "",
+    "baseUrl": "https://github.com/NVIDIA/DLSS/raw/9981c6350dc58c0ce21f024fd65e31e851c31689/lib/Windows_x86_64/rel",
+    "pin": "",
+    "members": [
+      {
+        "name": "nvngx_dlssd.dll",
+        "entry": "",
+        "hash": "B49435AE346F227FEAFE7BBE937D88277EA0EE7323975EC06488F377FDB46CEE"
+      }
+    ]
+  },
+  {
+    "id": "dlss-int8",
+    "title": "DLSS INT8 Accelerator 0.4.3-bugfix2",
+    "folder": "dlss-int8",
+    "url": "https://github.com/sdli1995/dlssg_for_sm86/releases/download/0.4.3-bugfix2/dlssg-release-0.4.3-bugfix2-x64.zip",
+    "baseUrl": "",
+    "pin": "032735c063d372d52961ca4583d449fa2f800be74d5d6373da3ee9b574bc0860",
+    "members": [
+      {
+        "name": "dlssg_sm86.dll",
+        "entry": "version.dll",
+        "hash": "898190FE1521027CD6B3A2A881A2558A993BE7DBF9C94EC90C6128E36F634A56"
+      },
+      {
+        "name": "dlssg_sm86/backend/sm86_backend.dll",
+        "entry": "dlssg_sm86/backend/sm86_backend.dll",
+        "hash": "2E73FF16DB16CF75BD9AECFDBE918520C112DB4595572602BAB0BE311E472FDB"
+      },
+      {
+        "name": "dlssg_sm86/kernels/fg_kernels.dll",
+        "entry": "dlssg_sm86/kernels/fg_kernels.dll",
+        "hash": "1B98A185873EDEFBFAC0FBC2874B1DA85289B84C963D340F87C7CC5E7EAFF7B3"
+      },
+      {
+        "name": "dlssg_sm86/runtime/nvngx_dlssg.dll",
+        "entry": "dlssg_sm86/runtime/nvngx_dlssg.dll",
+        "hash": "CADEE1AA6DB3907BABDC3285DA2AEBC4553D92B89C38BA3EAE8ABD8BBA1BEA72"
+      },
+      {
+        "name": "dlssg_sm86/sr/nvngx_dlss.dll",
+        "entry": "dlssg_sm86/sr/nvngx_dlss.dll",
+        "hash": "858CCFF96360C3098DB9264CD6F13D04A027E09B6CE7AD5BBC297570E824B4F2"
+      },
+      {
+        "name": "dlssg_sm86/sr/sr_kernels.dll",
+        "entry": "dlssg_sm86/sr/sr_kernels.dll",
+        "hash": "DA77FB2EE39137145545511B68A179C85942B32615DDC615DCC4807A9C48801C"
+      },
+      {
+        "name": "dlssg_sm86/rr/nvngx_dlssd.dll",
+        "entry": "dlssg_sm86/rr/nvngx_dlssd.dll",
+        "hash": "8BE37E0DA7A04852A84E45315F7D231CA59A3C3C71F6B4EA9680E883966B3CBF"
+      },
+      {
+        "name": "dlssg_sm86/rr/rr_kernels.dll",
+        "entry": "dlssg_sm86/rr/rr_kernels.dll",
+        "hash": "66450C1E516C8341323ADB95EB4B872B8165EE6BEC0EDC0C7919368C94D4CC7A"
+      },
+      {
+        "name": "THIRD_PARTY_NOTICES.txt",
+        "entry": "THIRD_PARTY_NOTICES.txt",
+        "hash": "4963071AAD4988B4B2323A35EB36AE0FBB23FABA3D50BE03CF0D85313F5206B9"
+      }
+    ]
+  },
+  {
+    "id": "fsr",
+    "title": "AMD FidelityFX 2.4.0",
+    "folder": "fsr",
+    "url": "",
+    "baseUrl": "https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK/raw/7539ae8b6568ad29ed78a753404351daf3b5cca7/Kits/FidelityFX/signedbin",
+    "pin": "",
+    "members": [
+      {
+        "name": "amd_fidelityfx_loader_dx12.dll",
+        "entry": "",
+        "hash": "E2191D3C0828BE45EB8AFFD4E3EC0378F2293ADC345B772A7170EDCF3B021ECB"
+      },
+      {
+        "name": "amd_fidelityfx_upscaler_dx12.dll",
+        "entry": "",
+        "hash": "AAD4FCCCCB29084A655F9A4F9F613BD22C8C03FB4A0F8840148CC6543B4CCACE"
+      },
+      {
+        "name": "amd_fidelityfx_framegeneration_dx12.dll",
+        "entry": "",
+        "hash": "E6843252F58B0341A0D80F6A20BC0D840643EE95BC48C22CAC08745344577BB6"
+      }
+    ]
+  },
+  {
+    "id": "xess",
+    "title": "Intel XeSS 3.0.2",
+    "folder": "xess",
+    "url": "https://github.com/intel/xess/releases/download/v3.0.2/XeSS_SDK_3.0.2.zip",
+    "baseUrl": "",
+    "pin": "88b8a373f30e33f3558a77a93e634f11b8132fc3047ea1a8edeead32b8471990",
+    "members": [
+      {
+        "name": "libxess.dll",
+        "entry": "bin/libxess.dll",
+        "hash": "251659DD84A3E84DE67C886A4186E01F3ECA49B00641906FE38BB6B807E5D5B7"
+      },
+      {
+        "name": "libxess_fg.dll",
+        "entry": "bin/libxess_fg.dll",
+        "hash": "EC5E0C65E075570C6EDE72618BB666D0BE0C2E10B2EA9762C0FE8CB8E375AB27"
+      },
+      {
+        "name": "libxell.dll",
+        "entry": "bin/libxell.dll",
+        "hash": "D2030DCD694FDA8F2EC7E044B13E6DB8F0B56D4BA9113A5EFAD334E3F3DED8C7"
+      },
+      {
+        "name": "LICENSE.txt",
+        "entry": "LICENSE.txt",
+        "hash": "784BE42C39A4A4D03CF85D88E15E59D75828FCA773CE45B8DBFFFBD7EAF208DF"
+      }
+    ]
+  },
+  {
+    "id": "streamline",
+    "title": "NVIDIA Streamline 2.14.16",
+    "folder": "streamline",
+    "url": "https://github.com/NVIDIA-RTX/Streamline/releases/download/v2.14.16/streamline-sdk-v2.14.16.zip",
+    "baseUrl": "",
+    "pin": "32041e51db0cab709a271b72a352281b690c2abbd669a827809401a5dd23956b",
+    "members": [
+      {
+        "name": "sl.interposer.dll",
+        "entry": "bin/x64/sl.interposer.dll",
+        "hash": "B1D7395AEBD7B9722841D64DCF7433680020B6A8E421F851C16D5BA0C2182EDF"
+      },
+      {
+        "name": "sl.common.dll",
+        "entry": "bin/x64/sl.common.dll",
+        "hash": "38EEA3B4209AFC455636EA372B5933D65FCC13BECEC6C84D101DCFC4D8648F75"
+      },
+      {
+        "name": "sl.dlss_g.dll",
+        "entry": "bin/x64/sl.dlss_g.dll",
+        "hash": "3ED9538DF724993BEA8A050195A6A78B9C8C8A566D5B05ADE477AAB3C390E90F"
+      },
+      {
+        "name": "sl.reflex.dll",
+        "entry": "bin/x64/sl.reflex.dll",
+        "hash": "443577E869352436FF7EC8F4D9C90418D3E95368436CE219261E0F4F07A38122"
+      },
+      {
+        "name": "sl.pcl.dll",
+        "entry": "bin/x64/sl.pcl.dll",
+        "hash": "5698C38E722318681F215C9FE68E45B9BEDD51378ACC699D8EEE26E961E57770"
+      },
+      {
+        "name": "nvngx_dlssg.dll",
+        "entry": "bin/x64/nvngx_dlssg.dll",
+        "hash": "8D59D49B36410DD6B62FEF2503A5871D347415BD85D943FA0848563A95DD50C7"
+      }
+    ]
+  },
+  {
+    "id": "mfg",
+    "title": "Universal MFG-Unlocker 1.7.3",
+    "folder": "mfg",
+    "url": "https://github.com/dashdogy/MFG-Unlocker/releases/download/v1.7.3/MFGUnlocker-v1.7.3.zip",
+    "baseUrl": "",
+    "pin": "004a22747fd00aa0ea906b5d9a6f2f7ef35578631b7f3849da73cba811cd1222",
+    "members": [
+      {
+        "name": "MFGUnlocker.dll",
+        "entry": "MFGUnlocker.dll",
+        "hash": "AE31D1D40AD47C017E7A61C94B40EE828475EBC544BF4A84711C70B7FA46DB7C"
+      }
+    ]
+  }
+]

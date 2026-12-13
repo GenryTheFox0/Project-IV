@@ -3,17 +3,49 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:shell="clr-namespace:System.Windows.Shell;assembly=PresentationFramework"
         xmlns:web="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
-        Icon="Web/media/avatar.png" Title="Project IV" Width="1370" Height="810"
-        MinWidth="800" MinHeight="570" UseLayoutRounding="True" Background="#0C0816"
+        Icon="Web/media/avatar.png" Title="Project IV Prime" Width="1380" Height="820"
+        MinWidth="850" MinHeight="550" UseLayoutRounding="True" Background="#0D0B14"
         WindowStyle="None" ResizeMode="CanResize" WindowStartupLocation="CenterScreen">
     <shell:WindowChrome.WindowChrome>
         <shell:WindowChrome CaptionHeight="0" GlassFrameThickness="0" ResizeBorderThickness="6"
                             CornerRadius="0" UseAeroCaptionButtons="False"/>
     </shell:WindowChrome.WindowChrome>
     <Grid>
+        <Grid x:Name="BootArt" Background="#060414" ClipToBounds="True">
+            <Image Source="Web/media/city.jpg" Stretch="UniformToFill" Opacity=".13" RenderOptions.BitmapScalingMode="HighQuality">
+                <Image.Triggers>
+                    <EventTrigger RoutedEvent="FrameworkElement.Loaded">
+                        <BeginStoryboard>
+                            <Storyboard>
+                                <DoubleAnimation Storyboard.TargetProperty="Opacity" From=".13" To=".45" Duration="0:0:0.65"/>
+                            </Storyboard>
+                        </BeginStoryboard>
+                    </EventTrigger>
+                </Image.Triggers>
+            </Image>
+            <Rectangle Height="3" VerticalAlignment="Center" RenderTransformOrigin=".5,.5">
+                <Rectangle.Fill>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                        <GradientStop Color="#00EF3099" Offset="0"/>
+                        <GradientStop Color="#FFFF4FB0" Offset=".35"/>
+                        <GradientStop Color="#FFFFFFFF" Offset=".5"/>
+                        <GradientStop Color="#FF58DAFF" Offset=".65"/>
+                        <GradientStop Color="#0058DAFF" Offset="1"/>
+                    </LinearGradientBrush>
+                </Rectangle.Fill>
+                <Rectangle.RenderTransform><ScaleTransform ScaleX="0"/></Rectangle.RenderTransform>
+                <Rectangle.Triggers>
+                    <EventTrigger RoutedEvent="FrameworkElement.Loaded">
+                        <BeginStoryboard><Storyboard>
+                            <DoubleAnimation Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" From="0" To=".86" Duration="0:0:0.68" AutoReverse="True" RepeatBehavior="3x"/>
+                        </Storyboard></BeginStoryboard>
+                    </EventTrigger>
+                </Rectangle.Triggers>
+            </Rectangle>
+        </Grid>
         <TextBlock x:Name="StartupStatus" HorizontalAlignment="Center" VerticalAlignment="Center"
                    MaxWidth="640" TextWrapping="Wrap" TextAlignment="Center" FontSize="18"
-                   FontFamily="Segoe UI" Foreground="#F2C8E7" Text="Project IV"/>
+                   FontFamily="Segoe UI" Foreground="#F2C8E7" />
         <web:WebView2 x:Name="Browser" />
     </Grid>
 </Window>

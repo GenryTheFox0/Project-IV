@@ -1,0 +1,442 @@
+[
+  {
+    "key": "fishing",
+    "xbox_id": "1",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/13dbe8dd.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488925-just-like-paradise",
+    "sha256": "313b858bdbf641365002b9313efb88e25841ff41fe444aaee52dc713fc9710eb"
+  },
+  {
+    "key": "ch1",
+    "xbox_id": "2",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/35e1d8e8.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488926-paradise-lost",
+    "sha256": "42b3c41a84f9263c16c910f10cca6299911af50a3fddfa46d550d9c73925366f"
+  },
+  {
+    "key": "ch2",
+    "xbox_id": "3",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/77eb68e1.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488927-ts-ass-drug-money",
+    "sha256": "4ec45efe21ae55b5230066f4c7210368641bf8797d1a72c3833e96b8e2bd093f"
+  },
+  {
+    "key": "ch3",
+    "xbox_id": "4",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/4037j83d.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488928-vice-city-baby",
+    "sha256": "b64d8bdc85db8f2e5209319ad7bc5615a38bb7423b80b6befa8bdf703c2712be"
+  },
+  {
+    "key": "ch4",
+    "xbox_id": "5",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/6d64e864.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488929-top-of-the-world-ma",
+    "sha256": "4d29c5cfd6cc175e9f6d30079e826d7091d240f289adf774363594e3065488e6"
+  },
+  {
+    "key": "final",
+    "xbox_id": "6",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/b80dbjj7.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488930-you-gotta-know-when-to-get-off",
+    "sha256": "91ae6d0a66d5cc42919106242093be9ef88d430ab662b64f0f42bd92ea8f2de8"
+  },
+  {
+    "key": "trust",
+    "xbox_id": "7",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/gjeb866j.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488931-trust",
+    "sha256": "7b51033c6c21d3e8dfb7db377fa61ae7430c9fb0c644cfadb4fd79c8be311672"
+  },
+  {
+    "key": "cartel",
+    "xbox_id": "8",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/dg57d330.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488932-break-the-bank",
+    "sha256": "d179be2de3b51ffce4d12241b3273b6bc8e9869467be906bef744c20efcdf1eb"
+  },
+  {
+    "key": "child",
+    "xbox_id": "9",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/j0j78dd5.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488933-family-matters",
+    "sha256": "215184de45d4127bff2bfa38f5a70f8571e6efed3cb99fa894d6337fe2eaa874"
+  },
+  {
+    "key": "headliners",
+    "xbox_id": "10",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/13dbe88j.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488934-dwnfall",
+    "sha256": "c2319480e43d8407a99ae282cab29270e7ba0f8eb1d712a9b49755c18a42be4b"
+  },
+  {
+    "key": "vcia",
+    "xbox_id": "11",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/35e1d884.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488935-hi-jacked",
+    "sha256": "344d69b9f8f90138726ba7f80097f32e01d1d2534238710214bafca05f9ffa18"
+  },
+  {
+    "key": "storm",
+    "xbox_id": "12",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/77eb688g.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488936-snow-storm",
+    "sha256": "d1b6d89094486fbcf17c02b86c06c8bd7163e498a9c6c4b90c0cde54181c7862"
+  },
+  {
+    "key": "road",
+    "xbox_id": "13",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/55401881.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488937-a-long-road",
+    "sha256": "57b31616c397630f0132c3631ceaef6f6512c4c4ba10dce18613f5b743976f95"
+  },
+  {
+    "key": "stunts",
+    "xbox_id": "14",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/00g4688g.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488938-cunning-stunts",
+    "sha256": "4051b36b86f8b63a30e42838baac0fff2c2dc55dc80f7b202bac2a8e34bf72a9"
+  },
+  {
+    "key": "all",
+    "xbox_id": "15",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/8jgdb888.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488939-master-of-none",
+    "sha256": "b7e33d5eb1ea4b0ce649a511840129e24e0405a4b1824667758cf4c3b0c6ab84"
+  },
+  {
+    "key": "range",
+    "xbox_id": "16",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/ee40j77b.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488940-the-shootist",
+    "sha256": "7e51174828b510dd3f2dab002b4a9ae52df18f4a04f8fcf33c7e926d720a1a04"
+  },
+  {
+    "key": "drone",
+    "xbox_id": "17",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/4037j88d.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488941-top-fun",
+    "sha256": "a342814f2436020782d159cd6132fcc2dc8402bc861afd59366050bf880ac62d"
+  },
+  {
+    "key": "races",
+    "xbox_id": "18",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/6d64e884.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488942-earn-cash-not-kudos",
+    "sha256": "901a239e1698f05fe2fb07060a8247d891d6433633652fbc2e1f0b6c41869d91"
+  },
+  {
+    "key": "cal",
+    "xbox_id": "19",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/b80dbj57.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488943-baited-my-tackle",
+    "sha256": "5dac65483c207403d288dc93f6cdc18b4ed524b53613e3afc6ba3d8e63169d0b"
+  },
+  {
+    "key": "arcade",
+    "xbox_id": "20",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/gjeb86dj.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488944-stick-fiddler",
+    "sha256": "c6064a8521b4acb011961bd06fe0f572e096573225cbc275cc2a3f3735929c8c"
+  },
+  {
+    "key": "andy",
+    "xbox_id": "21",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/dg57d360.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488945-road-to-rehabilitation",
+    "sha256": "c5b9179fc8a2a18bc7e43b41194f7740d0e2679da1b6130e4b39049d8f89df63"
+  },
+  {
+    "key": "kenton",
+    "xbox_id": "22",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/j0j78d35.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488946-this-was-no-boat-accident",
+    "sha256": "e61c0c3d31e52384e5fee4ab4273cf437e33ca9f191f8d74e2f52e7e5ee564d1"
+  },
+  {
+    "key": "billy",
+    "xbox_id": "23",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/13dbe84j.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488947-the-lone-rider",
+    "sha256": "7db7ee5f2d9474270c8a80007209ea1ba861abc4a54686faab09a169007a1e67"
+  },
+  {
+    "key": "strangers",
+    "xbox_id": "24",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/35e1d8b4.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488948-strangers-freaks",
+    "sha256": "feae87a235b35cc77e1b53ac9ef074a6fc4c9c331fbfcb7c767a5101bf3ce2e1"
+  },
+  {
+    "key": "randy",
+    "xbox_id": "25",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/77eb681g.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488949-supply-demand",
+    "sha256": "d2695f3fe9285c0a1696d2c2d3314ef5c078c80cb515e0f9214ae194d794e004"
+  },
+  {
+    "key": "tyrone",
+    "xbox_id": "26",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/554018d1.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488950-spin-on-this",
+    "sha256": "f2f51066c5c8904576b0b63cc949c08d0cfc5ae01e900425d2ae3a22936f483a"
+  },
+  {
+    "key": "meditate",
+    "xbox_id": "27",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/00g4685g.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488951-positive-mental-attitude",
+    "sha256": "39b29433e265089defcfa196fcf43fda97e97fdec519740b35639c7959aae3a6"
+  },
+  {
+    "key": "bret",
+    "xbox_id": "28",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/8jgdb838.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488952-fair-game",
+    "sha256": "2e14367cb7be735f3148d47f9745f10869ceb5d364e7d8f4970e6e8c1d6d27c8"
+  },
+  {
+    "key": "cards",
+    "xbox_id": "29",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/ee40j7bb.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488953-dont-touch-my-deck",
+    "sha256": "57f7c64ec74e42cc51b9c7d908ba79292b29ab7b4786406e48d58908bf35531a"
+  },
+  {
+    "key": "scan",
+    "xbox_id": "30",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/4037j8gd.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488954-you-wainker",
+    "sha256": "6459291c4d8eb77eff49d084ace73495d768595db4163ca4985fa4fe40bae2f0"
+  },
+  {
+    "key": "challenges",
+    "xbox_id": "31",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/6d64e8j4.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488955-one-last-thing",
+    "sha256": "47a3a1cfd79e2001344f26b7eb8d9dedd82a231b3960db72b343bb285aa2a95d"
+  },
+  {
+    "key": "hot",
+    "xbox_id": "32",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/b80dbj17.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488956-hot-together",
+    "sha256": "bf8f42110e8759b9a52caf1d0bd8ca8a2336a378de6dddb56e161c5b3bbc4dcf"
+  },
+  {
+    "key": "shops",
+    "xbox_id": "33",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/gjeb864j.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488957-retail-therapy",
+    "sha256": "277be193786b4cf1ae60191e1375718b705605885a8c0b41c4ef1010bcd68697"
+  },
+  {
+    "key": "rides",
+    "xbox_id": "34",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/dg57d3e0.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488958-whip-it-good",
+    "sha256": "ec829d58d7aa75a5fc75b8cea7e44951f156ee44556354680e52ddfcfb0da5e4"
+  },
+  {
+    "key": "focus",
+    "xbox_id": "35",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/j0j78dg5.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488959-gunslinger",
+    "sha256": "4f15ce266a185e27efa420490110df284dd02bfbf8ffe410aed99c0be2e61781"
+  },
+  {
+    "key": "flight",
+    "xbox_id": "36",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/13dbe86j.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488960-catch-me-if-you-can",
+    "sha256": "17b48cd8cf29662dea5b18203e677e6c967d411bc85000dbbbc31e0117380529"
+  },
+  {
+    "key": "tank",
+    "xbox_id": "37",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/35e1d8g4.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488961-challenging-tank",
+    "sha256": "c4ca5c51d5fae5c9a0af2f3d92a6378bf0e14487b1865d8b229946ce4e30ac61"
+  },
+  {
+    "key": "sneak",
+    "xbox_id": "38",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/77eb683g.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488962-sneakthief",
+    "sha256": "ffd594c92b3c27d8f590dbbd302f24295cf343b010de6fd42c4f12f00ebe8217"
+  },
+  {
+    "key": "vault",
+    "xbox_id": "39",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/554018j1.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488963-maximum-withdrawal",
+    "sha256": "24688b776dc3807a9bde689d3117cfdb6c6931821547c3a17e7bb5e5924e6423"
+  },
+  {
+    "key": "cash",
+    "xbox_id": "40",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/00g468eg.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488964-a-classic-blitz-play",
+    "sha256": "5a5c0607b8dd175744e9c4af683407b845976391fcfd2ebc7b7c16dabbd32fd0"
+  },
+  {
+    "key": "map",
+    "xbox_id": "41",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/8jgdb878.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488965-the-goodtime-state",
+    "sha256": "f9c66a66f0a716990377c1bdea017699113b733258ed095920d0b71734d44dbc"
+  },
+  {
+    "key": "gangs",
+    "xbox_id": "42",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/ee40j75b.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488966-pest-control",
+    "sha256": "54c80c5f653f280fbba470d4c879d0416aa32ba03e7eb752fb438279dbb25549"
+  },
+  {
+    "key": "cocktail",
+    "xbox_id": "43",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/4037j8dd.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488967-in-the-beginning%e2%80%a6",
+    "sha256": "8dc7d0fd62872d267c7de6a153f2f0856a8d9b7515092cdfdd85ba8eb3521e6f"
+  },
+  {
+    "key": "showroom",
+    "xbox_id": "44",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/6d64e814.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488968-capital-offense",
+    "sha256": "867e5ffe0000bdb94852c50a5e27f593988a43c63fa1153e5cb67db2c2a57f10"
+  },
+  {
+    "key": "bowling",
+    "xbox_id": "45",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/b80dbjd7.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488969-let%e2%80%99s-go-bowling",
+    "sha256": "afe4bcbb28de35e0242a9b827a757ae46e329ae21af7c983fc452fb607b90c8a"
+  },
+  {
+    "key": "best",
+    "xbox_id": "46",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/gjeb86bj.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488970-personal-best",
+    "sha256": "abfdeabf1f7430e8e9e0c9bd3936e8136b72217897857e46c0ae921029f4631c"
+  },
+  {
+    "key": "actions",
+    "xbox_id": "47",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/dg57d370.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488971-actions-speak-louder",
+    "sha256": "3cf241fea794f68dc29d6a937c542218c27f3441ab3bcba648162023406fa54c"
+  },
+  {
+    "key": "luck",
+    "xbox_id": "48",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/j0j78d75.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488972-bad-luck-i-guess",
+    "sha256": "a36b6dde1093e19bb6a8c69229f372dcc4b484eb49a19edf7ea5b534cf286535"
+  },
+  {
+    "key": "truth",
+    "xbox_id": "49",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/13dbe8bj.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488973-the-truth-is-out-there",
+    "sha256": "cf9f317fc41169da313b4c672ccb51eca436f98c964c9f113cef04349eab550c"
+  },
+  {
+    "key": "ten",
+    "xbox_id": "50",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/35e1d814.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488974-ten-pin",
+    "sha256": "0c66750e1d5356fe6230db87aac80312951163a717e666cb7b43dda9b381e537"
+  },
+  {
+    "key": "dime",
+    "xbox_id": "51",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/77eb68bg.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488975-dime-on-the-dollar",
+    "sha256": "fba27d78c05dfe59be82736b4842c04bb4760cd4258e99ad3cf8a4771b364d93"
+  },
+  {
+    "key": "spend",
+    "xbox_id": "52",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/55401801.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488976-treat-yo-self",
+    "sha256": "9bd0ef64f8f0973dde400e1d16dd6c70d51a44fe080695a19196ade9d74f1802"
+  },
+  {
+    "key": "garages",
+    "xbox_id": "53",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/00g4684g.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488977-little-boxes",
+    "sha256": "d611b6419c625e4b0c2a71ca8d77995a74ee3c47c78f1e70ffb6639cd1afc928"
+  },
+  {
+    "key": "scooter",
+    "xbox_id": "54",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/8jgdb8d8.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488978-on-the-spot",
+    "sha256": "6f2ce950b7f2d8441ee6f9910fc22d35790af40b26345381420104b3fb81e24d"
+  },
+  {
+    "key": "legend",
+    "xbox_id": "55",
+    "width": 240,
+    "url": "https://m.exophase.com/xbox/awards/l/ee40j70b.png",
+    "page": "https://www.exophase.com/achievement/grand-theft-auto-vi-xbox/488979-vice-got-a-price",
+    "sha256": "3ec35ee853061e07016e7978f086fa1935ac8eda5f0ca09a604e1f1a19235a90"
+  }
+]
